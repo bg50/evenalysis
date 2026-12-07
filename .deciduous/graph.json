@@ -163,6 +163,16 @@
       "to_change_id": "0df67f87-2ae0-46c2-8790-d328582b8929",
       "weight": 1.0
     },
+    "58fdbafc94f91651fc63": {
+      "author": "Bobby Grayson",
+      "created_at": "2026-12-07T14:17:16.261032-05:00",
+      "edge_id": "58fdbafc94f91651fc63",
+      "edge_type": "leads_to",
+      "from_change_id": "bc2dec51-3de6-4596-a8f8-ac7887614829",
+      "rationale": "Follow-up fixes after verification",
+      "to_change_id": "4e77f8b9-e0e8-4fd9-bfe9-d77f7d7b6e5c",
+      "weight": 1.0
+    },
     "595cbb68cdef9dbd0a7c": {
       "author": "Bobby Grayson",
       "created_at": "2026-12-07T17:15:54.227498Z",
@@ -263,6 +273,16 @@
       "from_change_id": "067f091b-2876-4041-8db0-a3418c09a465",
       "rationale": "Observed during work",
       "to_change_id": "629edc45-aad5-45c4-bde8-49ace283aa4b",
+      "weight": 1.0
+    },
+    "947d594dbcf9d17c0bfe": {
+      "author": "Bobby Grayson",
+      "created_at": "2026-12-07T14:13:15.745964-05:00",
+      "edge_id": "947d594dbcf9d17c0bfe",
+      "edge_type": "leads_to",
+      "from_change_id": "a61cccd9-76e2-4072-9a7d-adc4f2b4ccc4",
+      "rationale": "Commit and artifact for the draft",
+      "to_change_id": "bc2dec51-3de6-4596-a8f8-ac7887614829",
       "weight": 1.0
     },
     "9640b998c06cda0920b3": {
@@ -696,6 +716,20 @@
       "title": "Read the EVE source articles for the economics analysis",
       "updated_at": "2026-12-07T16:49:05.738972Z"
     },
+    "4e77f8b9-e0e8-4fd9-bfe9-d77f7d7b6e5c": {
+      "author": "Bobby Grayson",
+      "change_id": "4e77f8b9-e0e8-4fd9-bfe9-d77f7d7b6e5c",
+      "created_at": "2026-12-07T14:17:11.792650-05:00",
+      "metadata": {
+        "branch": "main",
+        "commit": "6f4c0e7dba5988ff469c57e85c51b59a50f7ba6f",
+        "confidence": 85
+      },
+      "node_type": "outcome",
+      "status": "completed",
+      "title": "Verification corrections applied to 13 power ledger rows; artifact republished; follow-up committed",
+      "updated_at": "2026-12-07T14:17:11.792650-05:00"
+    },
     "4ef739da-0ed3-4119-83f7-61c759c09e6d": {
       "author": "Bobby Grayson",
       "change_id": "4ef739da-0ed3-4119-83f7-61c759c09e6d",
@@ -1112,6 +1146,20 @@
       "status": "completed",
       "title": "Assemble the article page: build script, prose draft, seven charts, source cards",
       "updated_at": "2026-12-07T19:02:07.602655Z"
+    },
+    "bc2dec51-3de6-4596-a8f8-ac7887614829": {
+      "author": "Bobby Grayson",
+      "change_id": "bc2dec51-3de6-4596-a8f8-ac7887614829",
+      "created_at": "2026-12-07T14:13:09.334081-05:00",
+      "metadata": {
+        "branch": "main",
+        "commit": "011eed18604e3cfef35770ab74f81d86d79a1aaa",
+        "confidence": 90
+      },
+      "node_type": "action",
+      "status": "completed",
+      "title": "Committed power article draft and published it as a private artifact",
+      "updated_at": "2026-12-07T14:13:15.976001-05:00"
     },
     "bc6e747b-54cb-4df8-9b3c-69c9b0b9fd60": {
       "author": "Bobby Grayson",
