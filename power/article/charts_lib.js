@@ -76,7 +76,7 @@ function barChart(svg, s) {
     el("path", { d: path(pts), fill: "none", stroke: ln.color || ACC, "stroke-width": 2.4, "stroke-dasharray": ln.dash || "" }, svg);
     pts.forEach((p, i) => { if (p) hover(el("circle", { cx: p[0], cy: p[1], r: 4, fill: ln.color || ACC, stroke: "#fff", "stroke-width": 1.5 }, svg), "<b>" + String(s.cats[i]).replace("|", " ") + "</b>" + ln.name + ": " + (s.yf || nf)(val(p[2])) + (s.unit ? " " + s.unit : "") + srcTip(p[2])); });
   }
-  for (const h of s.hlines || []) { const yy = y(val(h.v)); el("line", { x1: L, x2: Rr, y1: yy, y2: yy, stroke: h.color || ACC, "stroke-width": 1.5, "stroke-dasharray": "5 4" }, svg); el("text", { class: "note", x: Rr, y: yy - 6, "text-anchor": "end" }, svg, h.label); }
+  for (const h of s.hlines || []) { const yy = y(val(h.v)); el("line", { x1: L, x2: Rr, y1: yy, y2: yy, stroke: h.color || ACC, "stroke-width": 1.5, "stroke-dasharray": "5 4" }, svg); el("text", { class: "note", x: h.left ? L + 6 : Rr, y: yy - 6, "text-anchor": h.left ? "start" : "end" }, svg, h.label); }
   if (s.legend !== false) legend(svg, s.series.map(se => ({ name: se.name, color: se.color || INK, opacity: se.opacity })).concat((s.lines || []).map(l => ({ name: l.name, color: l.color || ACC, line: true, dash: l.dash }))), L, B + (s.legy || 62));
 }
 

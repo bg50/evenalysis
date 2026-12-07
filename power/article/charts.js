@@ -38,7 +38,7 @@ CH.vint = (svg, step) => {
   const show = [1, 3, 4, 5][step];
   ed.slice(0, show).forEach(([name, start, col], j) => {
     const first = name === "2026" ? 2026 : 2025, n = name === "2026" ? 5 : 6;
-    series.push({ name: name + " edition", color: col, width: j === show - 1 ? 2.8 : 1.8, label: name, pts: Array.from({ length: n }, (_, i) => [first + i, K("A2V" + String(start + i).padStart(3, "0"))]) });
+    series.push({ name: name + " edition", color: col, width: j === show - 1 ? 2.8 : 1.8, label: name, labdy: name === "2026" ? 13 : name === "2025" ? -3 : 0, pts: Array.from({ length: n }, (_, i) => [first + i, K("A2V" + String(start + i).padStart(3, "0"))]) });
   });
   lineChart(svg, { x0: 2019, x1: 2030, y0: 140, y1: 190, yt: [140, 150, 160, 170, 180, 190], xt: [2019, 2021, 2023, 2025, 2027, 2029, 2030], series, unit: "GW", ytitle: "PJM summer peak, gigawatts", yf: v => nf(Math.round(v * 10) / 10) });
 };
@@ -67,13 +67,13 @@ CH.stack = (svg, step) => {
     "Step 4 of 4. If new gas plants must fill the gap, the last block is priced at what a new plant needs, not at what an old one costs to run."][step]);
   let bl = blocks.slice(), demand, cross = [];
   if (step === 0) { demand = [{ label: "Average hour, 2026: " + nf(Math.round(avg)) + " GW", lo: avg - 1, hi: avg + 1, color: BLUE }]; const b = crossAt(bl, avg); cross = [{ x: avg, y: (b.lo + b.hi) / 2, label: "Crossing: $" + nf(Math.round(b.lo)) + " to $" + nf(Math.round(b.hi)) }]; }
-  if (step === 1) { demand = [{ label: "2026 peak: normal weather to actual", lo: VL("A2V050") / 1000, hi: V("A2V050") / 1000, anchor: "end", at: V("A2V050") / 1000 }]; cross = [{ x: total, y: 200, left: true, label: "Stack ends at " + nf(Math.round(total)) + " GW|Beyond it: imports, demand|response, scarcity prices" }]; }
+  if (step === 1) { demand = [{ label: "2026 peak: normal weather to actual", lo: VL("A2V050") / 1000, hi: V("A2V050") / 1000, anchor: "end", at: V("A2V050") / 1000 }]; cross = [{ x: total, y: 240, left: true, dy: -26, label: "Stack ends at " + nf(Math.round(total)) + " GW|Beyond it: imports, demand|response, scarcity prices" }]; }
   if (step >= 2) {
     bl.splice(4, 0, { name: "Fast-tracked projects (PJM Reliability Resource Initiative, accredited)", short: "", gw: V("B2-006") / 1000, lo: VL("C-031"), hi: VH("C-031"), color: FUEL.storage, src: "B2-006" });
     const t2 = total + V("B2-006") / 1000;
     demand = [{ label: "2030 peak: low, base, high", lo: VL("A2D006"), hi: VH("A2D006"), anchor: "end", at: VH("A2D006") }, { label: "", lo: V("A2D006") - 0.4, hi: V("A2D006") + 0.4, opacity: 0.5 }];
-    if (step === 2) cross = [{ x: t2, y: 200, left: true, label: "Stack ends at " + nf(Math.round(t2)) + " GW|Base forecast: " + nf(Math.round(V("A2D006"))) + " GW" }];
-    if (step === 3) { bl.push({ name: "New gas combined cycle, all-in cost a new plant must recover", short: "New build", gw: V("A2D006") - t2, lo: VL("C-109"), hi: VH("C-109"), color: INK, ghost: true, src: "C-109 (inference)" }); cross = [{ x: V("A2D006"), y: V("C-109"), left: true, dy: -40, label: "Crossing if new build sets it:|$" + nf(Math.round(VL("C-109"))) + " to $" + nf(Math.round(VH("C-109"))) + " per MWh, all-in" }]; }
+    if (step === 2) cross = [{ x: t2, y: 240, left: true, dy: -12, label: "Stack ends at " + nf(Math.round(t2)) + " GW|Base forecast: " + nf(Math.round(V("A2D006"))) + " GW" }];
+    if (step === 3) { bl.push({ name: "New gas combined cycle, all-in cost a new plant must recover", short: "New build", gw: V("A2D006") - t2, lo: VL("C-109"), hi: VH("C-109"), color: INK, ghost: true, src: "C-109 (inference)" }); cross = [{ x: V("A2D006"), y: V("C-109"), left: true, dy: -150, label: "Crossing if new build sets it:|$" + nf(Math.round(VL("C-109"))) + " to $" + nf(Math.round(VH("C-109"))) + " per MWh, all-in" }]; }
   }
   stackChart(svg, { blocks: bl, xmax: 200, ymax: 280, yt: [0, 50, 100, 150, 200, 250], xt: [0, 25, 50, 75, 100, 125, 150, 175, 200], demand, cross });
 };
@@ -165,7 +165,7 @@ CH.prices = (svg, step) => {
   } else if (step === 1) {
     const cats = ["2019/20", "2020/21", "2021/22", "2022/23", "2023/24", "2024/25", "2025/26", "2026/27", "2027/28", "2028/29"];
     barChart(svg, { cats, series: [{ name: "Clearing price, whole grid, dollars per megawatt-day", color: INK, vals: cats.map((_, i) => "E-0" + (19 + i)) }], lines: [{ name: "Simulated with no cap", color: ACC, dash: "2 4", vals: [null, null, null, null, null, null, null, "E-034", "E-035", "E-036"] }],
-      y0: 0, y1: 600, yt: [0, 100, 200, 300, 400, 500, 600], yf: v => "$" + nf(Math.round(v)), labels: true, unit: "per MW-day", ytitle: "Dollars per megawatt-day", hlines: [{ v: "E-029", label: "Cap, about $325" }] });
+      y0: 0, y1: 600, yt: [0, 100, 200, 300, 400, 500, 600], yf: v => "$" + nf(Math.round(v)), labels: true, unit: "per MW-day", ytitle: "Dollars per megawatt-day", hlines: [{ v: "E-029", label: "Cap, about $325", left: true }] });
   } else if (step === 2) {
     const cap = ["E-011", "E-013", "E-015"], all = ["E-010", "E-012", "E-014"];
     barChart(svg, { cats: ["2024", "2025", "2026, Jan to Oct"], stacked: true, pad: 0.28, series: [{ name: "Energy, transmission and other", color: G2, vals: all.map((a, i) => V(a) - V(cap[i])) }, { name: "Capacity", color: ACC, vals: cap }],

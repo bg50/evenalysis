@@ -151,6 +151,9 @@ def main():
 
     art = re.search(r"<article[\s\S]*</article>", body)
     words = len(re.sub(r"<[^>]+>", " ", html.unescape(art.group(0) if art else body)).split())
+    wc = lambda t: len(re.sub(r"<[^>]+>", " ", html.unescape(t)).split())
+    aside = sum(wc(x) for x in re.findall(r'<div class="tbl[\s\S]*?</table>', art.group(0))) + sum(wc(x) for x in re.findall(r'<div class="fig-f">[\s\S]*?</div>', art.group(0)))
+    print(f"  of which tables and chart footnotes: about {aside}; prose, chart steps and case lists: about {words - aside}")
     print(f"index.html written: {len(out) / 1024:.0f} KB, about {words} words, {len(cited)} cited rows "
           f"of {total} ledger rows ({npass} verified pass), "
           f"{len(re.findall('data-open=', body))} not-yet-known cards, {len(re.findall('data-fix=', body))} correction cards")
