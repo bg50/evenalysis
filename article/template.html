@@ -1,0 +1,886 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Who Owns a Spaceship?</title>
+<style>
+:root{
+  --ink:#121212; --paper:#fff; --wash:#f7f7f5; --rule:#e2e2df;
+  --accent:#b5371f; --accent-soft:#e9c9c1; --blue:#2a6f97;
+  --data-1:#121212; --data-2:#8c8c8c; --data-3:#c8c8c8;
+  --col:600px; --wide:1000px; --margin:250px;
+  --serif:"Source Serif 4","Source Serif Pro",Charter,"Iowan Old Style",Georgia,serif;
+  --sans:"Libre Franklin","Helvetica Neue",Helvetica,Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--serif);font-size:19px;line-height:1.6}
+a{color:inherit}
+.draft{font-family:var(--sans);font-size:13px;line-height:1.4;background:var(--ink);color:#fff;padding:9px 16px;text-align:center;position:sticky;top:0;z-index:50}
+.draft b{color:#f3b8a9}
+header.top{max-width:var(--wide);margin:0 auto;padding:72px 20px 28px}
+.kicker{font-family:var(--sans);font-size:13px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent)}
+h1{font-size:clamp(40px,7vw,76px);line-height:1.02;margin:.25em 0 .3em;font-weight:700;letter-spacing:-.015em}
+.dek{font-size:clamp(20px,2.4vw,25px);line-height:1.4;max-width:760px;margin:0 0 22px;color:#333}
+.byline{font-family:var(--sans);font-size:13px;color:#666;border-top:1px solid var(--ink);padding-top:10px;max-width:760px}
+article{padding:0 20px}
+.col{max-width:calc(var(--col) + var(--margin) + 40px);margin:0 auto;position:relative;padding-right:calc(var(--margin) + 40px)}
+.col>p,.col>h2,.col>h3,.col>ul,.col>ol,.col>.sechead,.col>blockquote{max-width:var(--col)}
+.part{max-width:var(--wide);margin:110px auto 0;border-top:3px solid var(--ink);padding-top:12px;font-family:var(--sans)}
+.part .n{font-size:13px;font-weight:700;letter-spacing:.09em;text-transform:uppercase}
+.part .t{font-size:28px;font-weight:700;margin-top:2px}
+.part .y{font-size:14px;color:#666}
+.sechead{margin-top:76px}
+.sechead .yr{font-family:var(--sans);font-size:13px;font-weight:700;letter-spacing:.09em;color:var(--accent)}
+h2{font-size:34px;line-height:1.12;margin:.15em 0 .6em;letter-spacing:-.01em}
+h3{font-family:var(--sans);font-size:17px;margin:2em 0 .4em}
+p{margin:0 0 1.05em}
+.col>p.lead::first-line{font-variant-caps:small-caps;letter-spacing:.03em}
+ul{padding-left:1.2em}
+li{margin-bottom:.45em}
+.gloss{font-style:italic}
+/* cited phrases and margin cards */
+.a{background:linear-gradient(transparent 62%,var(--accent-soft) 62%);cursor:pointer;border-radius:1px}
+.a.open{background:linear-gradient(transparent 62%,#e3e3e0 62%)}
+.a.fix{background:linear-gradient(transparent 62%,#cfe0ea 62%)}
+.a.hot{background:var(--accent-soft)}
+.card{font-family:var(--sans);font-size:12.5px;line-height:1.42;color:#333;border-top:2px solid var(--accent);padding:6px 0 0;width:var(--margin)}
+.card.open{border-top-color:var(--data-2)}
+.card.fix{border-top-color:var(--blue)}
+.card .k{font-weight:700;font-size:10.5px;letter-spacing:.09em;text-transform:uppercase;color:var(--accent)}
+.card.open .k{color:#666}.card.fix .k{color:var(--blue)}
+.card .q{font-family:var(--serif);font-size:14px;font-style:italic;color:var(--ink);margin:2px 0 3px;display:block}
+.card .l{display:block}
+.card .links{display:block;margin-top:2px;color:#666}
+.card .links a{margin-right:10px}
+.card .row{color:#999;font-size:10.5px}
+.card.hot{background:var(--wash);outline:6px solid var(--wash)}
+.col>.card{position:absolute;right:0}
+.card.inline{position:static;width:auto;margin:6px 0 4px;display:none}
+.card.inline.show{display:block}
+/* figures */
+figure{margin:0}
+.fig-h{font-family:var(--sans);max-width:var(--wide);margin:0 auto}
+.fig-h .ft{font-size:21px;font-weight:700;line-height:1.2}
+.fig-h .fs{font-size:14px;color:#555;margin-top:3px;min-height:2.8em}
+.fig-f{font-family:var(--sans);font-size:12px;color:#666;max-width:var(--wide);margin:4px auto 0;line-height:1.4}
+.legend{font-family:var(--sans);font-size:12.5px;color:#333;display:flex;flex-wrap:wrap;gap:4px 16px;margin-top:6px}
+.legend span{display:inline-flex;align-items:center;gap:5px}
+.legend svg{flex:none}
+svg.chart{display:block;width:100%;height:auto;font-family:var(--sans);overflow:visible}
+svg.chart text{fill:#555;font-size:13px}
+svg.chart .lab{fill:var(--ink);font-size:13px;font-weight:600}
+svg.chart .note{fill:#444;font-size:12.5px}
+svg.chart .grid{stroke:#ecece9;stroke-width:1}
+svg.chart .base{stroke:#999;stroke-width:1}
+.scrolly{position:relative;max-width:var(--wide);margin:56px auto 0}
+.scrolly figure{position:sticky;top:44px;padding:14px 0 10px;background:var(--paper);min-height:70vh;display:flex;flex-direction:column;justify-content:center}
+.steps{position:relative;z-index:5;pointer-events:none;margin-top:-30vh;padding-bottom:28vh}
+.step{pointer-events:auto;width:330px;max-width:86vw;background:rgba(255,255,255,.96);border:1px solid var(--ink);padding:14px 16px 6px;margin:0 0 78vh 8px;font-size:16.5px;line-height:1.48;box-shadow:4px 4px 0 var(--wash)}
+.step:last-child{margin-bottom:0}
+.step p{margin:0 0 .6em}
+.step.right{margin-left:auto;margin-right:8px}
+.static{max-width:var(--wide);margin:56px auto}
+.tip{position:fixed;z-index:60;pointer-events:none;background:var(--ink);color:#fff;font-family:var(--sans);font-size:12.5px;line-height:1.4;padding:7px 9px;max-width:300px;opacity:0;transition:opacity .08s}
+.tip b{display:block;font-weight:700}
+.tip i{font-style:normal;color:#c9c9c9}
+/* rule text panels */
+.diffs{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px;margin-top:14px}
+.diff{font-family:var(--sans);border-top:2px solid var(--ink);padding-top:8px}
+.diff .dt{font-size:13px;font-weight:700}
+.diff .dd{font-size:12px;color:#666;margin-bottom:8px}
+.diff .tx{font-family:var(--serif);font-size:15.5px;line-height:1.45}
+.diff .was{color:#777}
+.diff ins{background:var(--accent-soft);text-decoration:none}
+.diff .lbl{font-size:10.5px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:#666;margin-top:8px}
+.verdict{max-width:var(--wide);margin:40px auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:28px;font-family:var(--sans)}
+.verdict>div{border-top:3px solid var(--ink);padding-top:8px}
+.verdict h3{margin:0 0 .5em;font-size:15px;letter-spacing:.06em;text-transform:uppercase}
+.verdict li{font-size:15px;line-height:1.45}
+.end{background:var(--wash);margin-top:100px;padding:50px 20px 80px}
+.end .col{padding-right:0;max-width:820px}
+.end .col>*{max-width:none}
+.end p,.end li{font-size:16.5px}
+.end table{border-collapse:collapse;font-family:var(--sans);font-size:13.5px;width:100%}
+.end td,.end th{border-top:1px solid var(--rule);padding:6px 8px 6px 0;text-align:left;vertical-align:top}
+code{font-family:ui-monospace,Menlo,monospace;font-size:.86em}
+@media (max-width:980px){
+  body{font-size:18px}
+  .col{padding-right:0;max-width:var(--col)}
+  .col>.card{position:static;width:auto;margin:6px 0 10px;display:none}
+  .col>.card.show{display:block}
+  .step{margin-left:auto;margin-right:auto}
+}
+@media print{.draft{position:static}.scrolly figure{position:static;min-height:0}.steps{margin-top:0;padding-bottom:0}.step{margin:10px 0;width:auto;box-shadow:none}}
+</style>
+</head>
+<body>
+<div class="draft"><b>Draft, 7 December 2026.</b> Assembled from the research ledgers before independent verification. Nothing here is published. Source cards show the ledger row behind each claim.</div>
+
+<header class="top">
+  <div class="kicker">EVE Online, 2003 to 2026</div>
+  <h1>Who Owns a Spaceship?</h1>
+  <p class="dek">For 23 years one company has decided, case by case, when taking another player's ship is play and when it is a wrong. The decisions follow a line. It is not the line between honest and dishonest. It is the line where the game touches money.</p>
+  <div class="byline">Twelve chapters, seven charts. Every highlighted phrase opens the source behind it: a rule, a ruling, a court judgment or a data series. Grey highlights mark what is not yet known. Blue marks a correction to a figure that circulates.</div>
+</header>
+
+<article>
+
+<div class="part"><div class="n">Part I</div><div class="t">The rule before the money</div><div class="y">2003 to 2007</div></div>
+
+<div class="col">
+<div class="sechead"><div class="yr">2005</div><h2>A corporation is robbed and nobody is punished</h2></div>
+
+<p class="lead">On or about 18 April 2005 the chief executive of Ubiqua Seraph loses a ship, then an escape pod, to a pilot the corporation trusts. Ubiqua Seraph is a corporation, the game's word for a company of players. The pilot works for the Guiding Hand Social Club, a corporation of hired infiltrators. <span class="a" data-s="ev:E001">A news item on the operator's own site</span> puts the haul at 25 to 40 billion ISK, the game's currency. The agent has spent months earning officer rights. On the day, the corporation's valuables are already gone.</p>
+
+<p>Nobody is banned. Nothing is returned. <span class="a open" data-open="No operator statement on the Guiding Hand heist was found. The ledger records the response as none known, which is not the same as approved.">No statement from the operator is on record.</span> Some players call it despicable. Others start checking who holds the keys to their own hangars.</p>
+
+<p>Three kinds of law govern a game like this. The legal scholar Lawrence Lessig gives the first its name: <span class="a" data-s="law:sch-lessig-code">code</span>. Code is what the software lets you do. If a director can empty a hangar, the code permits it. The second is contract: the licence and the rules of conduct each player accepts. The third is custom: what players themselves think is fair. This article sorts 23 years of cases by those three.</p>
+
+<p>In 2005 the contract is blunt about ownership. The licence in force since launch says every character, item and unit of currency is <span class="a" data-s="rule:A-EULA-000">the sole and exclusive property of CCP</span>, the Icelandic company that runs the game. A second clause says a player has <span class="a" data-s="rule:A-EULA-001">no interest in the value of time spent playing</span>. The rule on scams is just as blunt. Where lying betrays "a simple trust", the earliest recovered policy says, <span class="a" data-s="rule:A-REIMB-000">support cannot intervene</span>.</p>
+
+<p>So the answer to the title is easy in 2005. CCP owns the spaceship. The players hold it at one another's mercy. The first recorded ruling, from June 2003, already says so. A staff member calls a market scam <span class="a" data-s="enf:ENF-001">underhanded, but not one we can interfere with</span>. In the same post a different trick, one that abuses a broken mission system, is declared an exploit and <span class="a" data-s="enf:ENF-002">the victims are repaid</span>. The distinction is there from the third month. Use the game as built and the loss stands. Break the game and it does not.</p>
+
+<div class="sechead"><div class="yr">2006</div><h2>The banker keeps the deposits</h2></div>
+
+<p class="lead">In August 2006 a player called Cally closes the EVE Intergalactic Bank, keeps the deposits and announces it in a video. <span class="a" data-s="ev:E002">Guinness World Records</span> later lists it as the largest virtual theft in an online game and says Cally got away with it because the licence allows it.</p>
+
+<p><span class="a fix" data-fix="Sources disagree on the size. Guinness says 790 billion ISK and about 29,000 dollars. Engadget in 2008 says 671 billion. The Guardian in 2006 says in excess of 100 billion. No operator figure exists. The estimator matters: none of these names a method.">The figure most often quoted is 790 billion ISK.</span> No operator document about the bank was found. The claim that it was allowed rests on Guinness.</p>
+
+<p>The operator is not silent about everything that year. It is loud about cash. In June 2005 it bans <span class="a" data-s="enf:ENF-012">over 80 accounts</span> in what it calls the largest ISK-selling ring found so far. In January 2006 a game master writes that <span class="a" data-s="enf:ENF-016">buying your way ahead is cheating, pure and simple</span>, and sets out the penalty: sellers banned, buyers stripped of the ISK even if their wallets go negative.</p>
+
+<p>The two positions sit side by side. A player may take 790 billion ISK from other players by lying. A player may not sell one billion for dollars. The first is a loss inside the game. The second moves value out of it, past the company.</p>
+
+<p>The company has its own route in mind. In September 2004 it starts selling <span class="a" data-s="com:E006">time codes</span>, strings of 16 characters worth a block of game time, pitched as a way to pay for a friend. Players begin trading them for ISK. By about the end of 2006 the operator runs <span class="a" data-s="com:E010">a secure system</span> for exactly that trade. In September 2007 trading a code for ISK anywhere else <span class="a" data-s="com:E013">becomes an offence</span>. Money can now enter the game and become ISK. It can do so through one door.</p>
+
+<div class="sechead"><div class="yr">2007</div><h2>The company catches itself</h2></div>
+
+<p class="lead">On 9 February 2007 the operator publishes a confession. A developer who posts as CCP t20 admits to obtaining blueprints improperly. Blueprints are the in-game licences needed to build ships. The post says <span class="a" data-s="enf:ENF-018">the blueprints will be returned to CCP</span>. Not to a player. The thing taken belonged to the company all along.</p>
+
+<p>The same day the chief executive, posting as CCP Hellmar, promises a unit <span class="a" data-s="enf:ENF-019">similar to the Internal Affairs divisions</span> of police forces. Four days later its first director writes: <span class="a" data-s="enf:ENF-020">EVE is a sandbox, but it's not our sandbox.</span></p>
+
+<p>This is the first time the operator binds itself. The licence says it owns everything. Internal Affairs says its staff may not act like owners. In November it publishes a plan for a council <span class="a" data-s="enf:ENF-030">elected by the players</span>. <span class="a open" data-open="The t20 confession and the Internal Affairs posts do not mention a player council. Whether the council was created because of the scandal is not stated in any operator text found. The two events are nine months apart.">It is often said that the scandal produced the council. No operator text found says so.</span></p>
+
+<p>By the end of 2007 the shape is set. Between players, the code decides. Between a player and cash, the contract decides. Between the company and its own staff, a promise decides. Then the company puts a price on the door.</p>
+</div>
+
+<div class="part"><div class="n">Part II</div><div class="t">The price appears</div><div class="y">2008 to 2011</div></div>
+
+<div class="col">
+<div class="sechead"><div class="yr">2008</div><h2>Game time becomes cargo</h2></div>
+
+<p class="lead">On 3 November 2008 a developer who posts as CCP Oveur announces that a time code can be turned into two items inside the game, each called a <span class="a" data-s="com:E016">30 Day Pilot's License Extension</span>. Players shorten it to PLEX. A PLEX sits in a hangar like ammunition. It sells on the in-game market for ISK. Whoever buys it can add 30 days to an account.</p>
+
+<p>From that day ISK has an exchange rate, and the operator sets one side of it. Two PLEX cost <span class="a" data-s="com:E017">34.99 dollars</span>. The market sets the other side. On 15 November 2008 one PLEX sells for <span class="a" data-s="data:plex">290 million ISK</span>.</p>
+
+<p><strong>Every dollar figure in this article is an equivalence of that kind.</strong> It is an ISK amount priced at what the operator charged for game time that month. It is not cash. The rate runs one way: dollars become ISK, and the rules forbid the return trip. It is also an upper bound, because bulk packs and sales are cheaper. That one-way door is the argument of this piece, so it is said once here and used throughout.</p>
+</div>
+
+<section class="scrolly" data-chart="plex">
+  <figure>
+    <div class="fig-h"><div class="ft">A month of play costs eight times as many ISK as it did in 2008</div><div class="fs" id="plex-sub"></div></div>
+    <svg class="chart" viewBox="0 0 1000 500" role="img" aria-label="Line chart of the ISK price of 30 days of game time, monthly, November 2008 to November 2026"></svg>
+    <div class="fig-f">One observation a month, on or near the 15th. Jita region until mid-2025, then the global PLEX market. From May 2017 the price is for 500 of the new, smaller PLEX. Before November 2008 game time traded for ISK through the forums and no price series exists. Data: <code>data/ledgers/economy_monthly.csv</code>.</div>
+  </figure>
+  <div class="steps">
+    <div class="step" data-step="0"><p><strong>November 2008.</strong> The first month a price exists. One PLEX, 30 days of play, costs 290 million ISK.</p></div>
+    <div class="step" data-step="1"><p><strong>July 2010.</strong> The operator lets PLEX leave the station. It can now be carried, and <span class="a" data-s="com:E019">destroyed when the ship carrying it explodes</span>. Game time is cargo.</p></div>
+    <div class="step" data-step="2"><p><strong>May 2017.</strong> One PLEX is split into 500. The store's own currency is retired and <span class="a" data-s="com:E033">everything is priced in PLEX</span>.</p></div>
+    <div class="step" data-step="3" id="t-plex"><p><strong>November 2026.</strong> Thirty days cost 2,442 million ISK. That is 8.4 times the first price and six times the price in June 2009.</p></div>
+    <div class="step right" data-step="4"><p><strong>Turn it over.</strong> The same series as dollars per billion ISK, at list price. A billion ISK is equivalent to about 60 dollars in 2008 and about 10 in 2026. ISK has lost five-sixths of its dollar equivalent.</p></div>
+  </div>
+</section>
+
+<div class="col">
+<p>Seven months after PLEX, on 22 June 2009, the operator bans <span class="a" data-s="enf:ENF-042">a little over 6,200 paying accounts</span> in one sweep. It calls the operation Unholy Rage. The accounts farm ISK to sell for cash. The post explaining it sets PLEX against them. Buy from us, it says, and <span class="a" data-s="enf:ENF-043">your money is channeled into making EVE greater</span>.</p>
+
+<p>Two weeks earlier the two rules meet in one player. A player called Ricdic runs EBANK, the largest bank the players have built. Ricdic takes about 200 billion ISK of deposits, roughly 8,600 dollars at <span class="a" data-s="data:valued">that month's rate</span>. Taking it breaks no rule. Ricdic then sells some of it for real money. The bank's chairman tells the press <span class="a" data-s="ev:E005">Ricdic has been banned for real-money trading</span>. Not for the embezzlement. <span class="a open" data-open="The ban is reported second-hand by the chairman of the bank, the victim's side. No operator statement on EBANK was found. A figure of 5,000 dollars cashed out circulates, but it is not in the source usually cited for it.">The operator itself says nothing on the record.</span></p>
+
+<div class="sechead"><div class="yr">2009</div><h2>Two alliances vanish. One comes back.</h2></div>
+
+<p class="lead">A few hours after midnight on 5 February 2009 the alliance Band of Brothers ceases to exist. An alliance is a league of corporations; this one holds more territory than almost any other. A director called Haargoth Agamar has defected to its enemy, GoonSwarm. The director uses those rights to <span class="a" data-s="ev:E004">dissolve the alliance from the inside</span>. Its claim to its space dissolves with it. The enemy registers the empty name.</p>
+
+<p>On 28 October the same thing happens to Curatores Veritatis Alliance. Someone with a senior account disbands it. This time the founders say the account was hacked, and the news item on the operator's site mentions <span class="a" data-s="ev:E006">possible unauthorised access</span>. By the next morning, the press reports, <span class="a" data-s="enf:ENF-044">the alliance and its territory are restored</span>.</p>
+
+<p>The code allowed both. The button is the same button. What differs is the contract. A director who changes sides is using their own account. An intruder is not. One loss is play. The other is reversed.</p>
+
+<p><span class="a open" data-open="No operator statement was found for either disbanding. Engadget reported on the day that CCP had not commented on Band of Brothers. The CVA restoration is known only from press reports, which read it as confirmation of a hack.">The operator explains neither decision in public.</span> The pattern is an inference from two outcomes. It is the same pattern as June 2003: built as intended, the loss stands.</p>
+
+<div class="sechead"><div class="yr">2011</div><h2>A monocle and a trillion ISK</h2></div>
+
+<p class="lead">On 12 August 2011 two players who call themselves Eddie Lampert and Mordor Exuel close an investment scheme named Phaser Inc. They have promised five percent a week. They have paid early investors with later deposits. Engadget, working from the scheme's own published figures, reports that <span class="a" data-s="ev:E009">they keep 1,034 billion ISK</span>. At that month's rate it is equivalent to about 48,900 dollars.</p>
+
+<p><span class="a fix" data-fix="Engadget converts the sum at 51,677.50 dollars, counting game-time codes. A later academic account gives about 38,000. The 48,900 here uses the list price of PLEX that month. All three are equivalences, not cash. The book could not be retrieved to check its figure.">Three different dollar figures circulate for it.</span> Engadget calls it the biggest scam recorded in the game. No operator response is known. Four months earlier the reimbursement policy has been rewritten. Where the 2003 text said support "cannot intervene", the 2011 text says <span class="a" data-s="rule:A-REIMB-012">in-game scams are allowed and considered a valid tactic</span>. A game master adds a description of the place: <span class="a" data-s="enf:ENF-046">a semi lawless, hyper capitalistic universe</span>.</p>
+
+<p>That summer the anger in the game is about something else. On 21 June the operator opens a shop selling clothes for characters, paid for in a currency <span class="a" data-s="com:E020">made by breaking up a PLEX</span>. One item is a monocle. <span class="a fix" data-fix="The monocle is widely reported as costing 70 dollars. That figure appears only in press headlines. The sourced price is 12,000 Aurum, with one PLEX worth 3,500 Aurum.">It costs more than three months of play.</span> Three days later an internal newsletter leaks. Its theme, the operator confirms, is <span class="a" data-s="com:E021">"Greed is good?"</span></p>
+
+<p>The protest that follows is large enough that the company flies the elected council to Reykjavik. It comes out promising the shop <span class="a" data-s="com:E022">will sell vanity items only</span>. In October it cuts <span class="a" data-s="com:E024">about a fifth of its staff</span>.</p>
+
+<p>Set the two stories together. Players accept that a stranger can take a trillion ISK from them. They do not accept that the company might sell advantage for cash. Custom, the third law, is stricter on the operator than on the thief.</p>
+</div>
+
+<div class="part"><div class="n">Part III</div><div class="t">Written lines</div><div class="y">2012 to 2017</div></div>
+
+<div class="col">
+<div class="sechead"><div class="yr">2013</div><h2>The rules learn to say what a scam is</h2></div>
+
+<p class="lead">On 9 September 2013 the operator adds one sentence to its rules of conduct. A player may no longer <span class="a" data-s="rule:A-TOS-012">falsely present themselves as a representative of another player</span> or group. Pretending to be a rival's recruiter is one of the oldest tricks in the game. Players read the sentence as a ban on it and object. Eleven days later a senior game master writes that nothing has changed, and that the team will <span class="a" data-s="enf:ENF-064">take a deeper look at what we should and should not be enforcing</span>.</p>
+
+<p>It is a rare case of the contract moving against a kind of taking. The others are narrow. In 2007, scams that abuse <span class="a" data-s="enf:ENF-029">a faulty loan contract</span>. In 2015, scams that show the victim <span class="a" data-s="enf:ENF-078">faked wallet data</span>; the same notice says no other scams are being outlawed. In 2016, scams that <span class="a" data-s="enf:ENF-082">use a charity</span>.</p>
+
+<p>The help-centre article on scams gathers the exceptions in one list. A scam is tolerated unless it involves a paid character transfer, a fake version of the operator's services, an exploit, the operator's charity drive, or <span class="a" data-s="rule:A-SCAM-001">encouraging the victim to purchase PLEX</span>. <span class="a open" data-open="The earliest archived copy of this list is from August 2017. The article carries a date of May 2015, which may be a last-edit date. When each exception was first written is not known.">When each item joined the list is not known.</span></p>
+
+<p>Every item on it is a point where the trick leaves the game: through the operator's payment page, its support desk or its name. Inside the game the old rule holds. In March 2014 a community manager writes it down as principle: <span class="a" data-s="enf:ENF-066">the freedom to scam and commit piracy, espionage, and extortion are all fundamental</span>.</p>
+
+<p>The cash rule hardens in the same years. In April 2012 the security team seizes <span class="a" data-s="enf:ENF-051">about 4.2 trillion ISK in assets</span> from sellers and writes that <span class="a" data-s="enf:ENF-050">the only legal seller of PLEX is CCP</span>. Buyers are treated differently. Their wallets are emptied but their accounts stay open, so that <span class="a" data-s="enf:ENF-052">they stay loyal customers</span>.</p>
+</div>
+
+<div class="static">
+  <figure>
+    <div class="fig-h"><div class="ft">Three clauses, before and after</div><div class="fs">The rule on taking between players was restated, not reversed. The new text arrives at the edge where the game meets money or the operator's own name.</div></div>
+    <div class="diffs">
+      <div class="diff"><div class="dt">Scams, reimbursement policy</div><div class="dd">2003 text, replaced by April 2011</div>
+        <div class="lbl">Before</div><div class="tx was">In cases where lying or withholding information betrays a simple trust [...] we cannot intervene.</div>
+        <div class="lbl">After</div><div class="tx"><ins>Generally in-game scams are allowed and considered a valid tactic as long as they are done via normal game mechanics.</ins></div></div>
+      <div class="diff"><div class="dt">Impersonation, rules of conduct</div><div class="dd">9 September 2013</div>
+        <div class="lbl">Before</div><div class="tx was">You may not impersonate or present yourself to be a representative of CCP or an EVE Online volunteer.</div>
+        <div class="lbl">After</div><div class="tx">You may not impersonate or present yourself to be a representative of CCP or an EVE Online volunteer. <ins>You may not impersonate or falsely present yourself to be a representative of another player, group of players, character or NPC entity.</ins></div></div>
+      <div class="diff"><div class="dt">Gambling, licence agreement</div><div class="dd">12 October 2016</div>
+        <div class="lbl">Before</div><div class="tx was">No clause.</div>
+        <div class="lbl">After</div><div class="tx"><ins>You may not use, transfer or assign any game assets for games of chance operated by third parties.</ins></div></div>
+    </div>
+    <div class="fig-f">Text recovered from Internet Archive captures of the operator's policy pages and compared. Square brackets mark an omission. Data: <code>data/ledgers/rules.csv</code>, rows A-REIMB-012, A-TOS-012, A-EULA-030.</div>
+  </figure>
+</div>
+
+<section class="scrolly" data-chart="enf">
+  <figure>
+    <div class="fig-h"><div class="ft">Between players, the loss stands. Where cash is involved, the operator acts.</div><div class="fs" id="enf-sub"></div>
+      <div class="legend">
+        <span><svg width="12" height="12"><circle cx="6" cy="6" r="4.5" fill="none" stroke="#121212" stroke-width="2"/></svg>Lets the loss stand</span>
+        <span><svg width="12" height="12"><circle cx="6" cy="6" r="5" fill="#b5371f"/></svg>Bans, seizes or declares an exploit</span>
+        <span><svg width="12" height="12"><rect x="1.5" y="1.5" width="9" height="9" fill="#2a6f97"/></svg>Restores what was lost</span>
+        <span><svg width="12" height="12"><circle cx="6" cy="6" r="3" fill="#c8c8c8"/></svg>States a rule or reports numbers</span>
+      </div></div>
+    <svg class="chart" viewBox="0 0 1000 470" role="img" aria-label="Dot plot of 134 operator rulings by year and type of conduct"></svg>
+    <div class="fig-f">Each mark is one ruling in the enforcement ledger: 134 public statements and actions, June 2003 to October 2026, 129 of them from the operator's own posts. The ledger is what could be found, not a census; private rulings on support tickets are invisible. Data: <code>data/ledgers/enforcement.csv</code>.</div>
+  </figure>
+  <div class="steps">
+    <div class="step" data-step="0"><p><strong>134 rulings.</strong> Each mark is a public decision by the operator. Rows sort them by what the player did. Shape and colour show what the operator did about it.</p></div>
+    <div class="step" data-step="1"><p><strong>Taking between players.</strong> Scams, insider theft, impersonation. Of 22 rulings, 10 let the loss stand, one punishes and one restores. Ten state a rule, and five of those carve out a narrow exception.</p><p>The first is from 2003. The latest says <span class="a" data-s="enf:ENF-122">it is not an exploit to remove assets belonging to a corporation</span>.</p></div>
+    <div class="step" data-step="2" id="t-enf"><p><strong>Real money.</strong> ISK selling and gambling. Of 32 rulings, 11 are bans or seizures and 17 state or tighten a rule. The four that let a loss stand are all refusals to compensate, or the operator promoting a lottery it later banned.</p></div>
+    <div class="step" data-step="3"><p><strong>Restoring.</strong> Four rulings give something back. Two repay victims of a fault in the game. One restores a hacked alliance. One is the operator <span class="a" data-s="enf:ENF-101">reversing its own ban</span> with an apology.</p></div>
+  </div>
+</section>
+
+<div class="col">
+<div class="sechead"><div class="yr">2015</div><h2>The switch that turned off betrayal</h2></div>
+
+<p class="lead">In March 2015 a player called Non Erata finishes six months of work. They have run five extra accounts inside a corporation named Vanguard Frontiers until one of them is a director. Then they take what the corporation owns, about 600 billion ISK. The press notes that <span class="a" data-s="ev:E015">the player has not been banned</span>. Some players say the operator should clamp down. It does not.</p>
+
+<p>A month earlier it has clamped down on something else. Until 2015 any member of a corporation can open fire on any other member, anywhere, and the game's police do not react. Players call joining a corporation in order to kill its members awoxing. <span class="a open" data-open="The date of the change, 17 February 2015, comes from the operator's release notes as read earlier in this project. It is not yet a row in the rules ledger and has not been re-verified from the source.">From 17 February 2015</span> a chief executive can switch that off.</p>
+
+<p>This is the one change in 23 years that takes a form of betrayal out of the code. It is also the one change whose effect can be measured, because every kill leaves a public record.</p>
+</div>
+
+<section class="scrolly" data-chart="ff">
+  <figure>
+    <div class="fig-h"><div class="ft">After the switch, kills by corporation mates in policed space fell by about 85 percent</div><div class="fs" id="ff-sub"></div></div>
+    <svg class="chart" viewBox="0 0 1000 470" role="img" aria-label="Bar chart of same-corporation kills per 10,000 kills in high security space, by year, 2008 to 2026"></svg>
+    <div class="fig-f">Kills of ships with hulls worth at least 100 million ISK, by players in the victim's own corporation only, per 10,000 such kills. Sample: every 15th day from January 2008, 459 days. Yearly counts are small (4 of 1,623 in 2021). The measure also counts duels, tests and accidents. Theft and spying leave no kill record and are not measured. Data: <code>data/derived/same_corp_kills_yearly.csv</code>.</div>
+  </figure>
+  <div class="steps">
+    <div class="step" data-step="0"><p><strong>2008 to 2013.</strong> In policed space, 227 to 350 of every 10,000 kills of a valuable ship are by <span class="a" data-s="data:kills">members of the victim's own corporation</span>, acting alone.</p></div>
+    <div class="step" data-step="1"><p><strong>2015 onward.</strong> After the switch the rate is 40 to 51 through 2017, and 13 to 31 from 2021.</p><p>Against the easy reading: the rate had already halved in 2014, before the switch existed. Timing does not show cause, and something else was moving.</p></div>
+    <div class="step right" data-step="2"><p><strong>Where there is no switch.</strong> In player-held space the same measure rises, to 498 in 2026. That is not a wave of betrayal. In October 2026 half of those kills use the same hull on both sides. They look self-inflicted. Why is not yet known.</p></div>
+  </div>
+</section>
+
+<div class="col">
+<p>The operator narrowed the code here, not the contract, and only where new players live. Theft by a director is untouched. In 2026 the company writes a further rule for a corner of the game where friendly fire persists: players who <span class="a" data-s="enf:ENF-127">repeatedly attack friendly militia characters</span> are expelled by the software itself.</p>
+
+<div class="sechead"><div class="yr">2016</div><h2>The casino buys a war</h2></div>
+
+<p class="lead">On 28 March 2016 several thousand pilots fight over a station in a system called M-OEE8. One of the alliances attacking has been hired. Its leader tells the press it was <span class="a" data-s="ev:E016">paid 1.2 trillion ISK</span>, equivalent to about 18,700 dollars that month. The paymasters run a gambling website called I Want ISK, where players stake ISK on games of chance. The coalition under attack has accused them of selling ISK for cash.</p>
+
+<p>The operator has lived with such sites for years. In December 2012 it features a lottery site named SOMER Blink in <span class="a" data-s="enf:ENF-057">an official community spotlight</span>. In August 2014 it bans the site's founder for life, after a promotion that paid players ISK for buying PLEX with real money. The post says the site <span class="a" data-s="enf:ENF-071">overstepped the bounds of fair play</span>. Players with balances on the site <span class="a" data-s="enf:ENF-072">are not reimbursed</span>.</p>
+
+<p>On 12 October 2016 the operator shuts I Want ISK and a second site. <span class="a" data-s="enf:ENF-084">All ISK and assets have been confiscated</span>, the post says. A new clause enters the licence: <span class="a" data-s="rule:A-EULA-030">no game assets for games of chance</span> run by third parties. Depositors are <span class="a" data-s="enf:ENF-086">not reimbursed</span>.</p>
+
+<p><span class="a open" data-open="No document links the gambling ban to the war the casino funded. One contemporary report suggests outside legal pressure on gambling in games was the likelier reason. The operator's post cites breaches of its licence agreements and names no cause beyond that.">It is tempting to say the war caused the ban. No document says so.</span> What the record does show is what else changed that year. In February the operator starts selling <span class="a" data-s="com:E030">skill extractors</span>, which turn a character's training into a tradable item. In November the game <span class="a" data-s="com:E031">becomes free to start</span>. And in December 2019 the operator opens <span class="a" data-s="com:E039">a raffle system of its own</span>, with tickets it sells.</p>
+
+<p>Gambling with ISK was not ended. It was brought inside.</p>
+</div>
+
+<section class="scrolly" data-chart="time">
+  <figure>
+    <div class="fig-h"><div class="ft">New ways to turn money into ISK, and the rule changes beside them</div><div class="fs" id="time-sub"></div>
+      <div class="legend">
+        <span><svg width="12" height="12"><path d="M6 1 L11 10 L1 10 Z" fill="#b5371f"/></svg>Makes assets more convertible</span>
+        <span><svg width="12" height="12"><path d="M6 11 L11 2 L1 2 Z" fill="#121212"/></svg>Makes them less convertible</span>
+        <span><svg width="12" height="12"><rect x="2" y="2" width="8" height="8" fill="#121212"/></svg>Rule text changed: cash edge</span>
+        <span><svg width="12" height="12"><rect x="2" y="2" width="8" height="8" fill="none" stroke="#121212" stroke-width="2"/></svg>Rule text changed: taking between players</span>
+        <span><svg width="12" height="12"><rect x="3" y="3" width="6" height="6" fill="#c8c8c8"/></svg>Other rule change</span>
+      </div></div>
+    <svg class="chart" viewBox="0 0 1000 430" role="img" aria-label="Timeline of changes in convertibility and changes in rule text, 2003 to 2026"></svg>
+    <div class="fig-f">Top: 18 of the 51 entries in the commercialization ledger, those classified as changing how easily money becomes ISK or the reverse. The terms of the unreleased second game are left out. The classification is this project's own. Bottom: the {{N_RULES}} dated changes to rule text recovered from archived policy pages; baseline texts are left out. Proximity in time is not evidence of cause. Data: <code>data/ledgers/commercialization.csv</code>, <code>data/ledgers/rules.csv</code>.</div>
+  </figure>
+  <div class="steps">
+    <div class="step" data-step="0"><p><strong>Thirteen openings.</strong> Each red triangle is a new way for money to become something tradable in the game: time codes, PLEX, PLEX as loot, the shop, skill trading, raffles, one global PLEX market.</p></div>
+    <div class="step" data-step="1"><p><strong>Five closings.</strong> Each black triangle shuts a route the operator does not run: the 2005 seller bans, off-system code trades in 2007, Unholy Rage, the 2016 gambling clause.</p></div>
+    <div class="step" data-step="2"><p><strong>Rule text.</strong> Of {{N_RULES}} recovered changes, {{N_CASH}} concern cash: real-money trading, gambling, sale and transfer. {{N_TAKE}} concern taking between players, most of them impersonation. The reimbursement changes cut both ways.</p></div>
+    <div class="step right" data-step="3"><p><strong>What the hypothesis predicted.</strong> A narrowing of fair play after each opening. What the record shows is narrower: after each opening, a rule about the competing route. The rule on theft barely moves.</p></div>
+  </div>
+</section>
+
+<div class="col">
+<div class="sechead"><div class="yr">2017</div><h2>The diplomat takes the station</h2></div>
+
+<p class="lead">On 11 September 2017 a player known as The Judge, head diplomat of the alliance Circle of Two, empties its wallets. Its stations go to its enemies, and its flagship station is sold to the largest of them. The Judge puts <span class="a" data-s="ev:E017">the profit at around 1.5 trillion ISK</span>. At that month's rate it is equivalent to about 20,000 dollars.</p>
+
+<p><span class="a fix" data-fix="PC Gamer converts the sum to about 10,000 dollars and Kotaku to roughly 20,000. The ISK figure is the thief's own estimate. Sources also disagree on the station's sale price: 400 billion ISK in PC Gamer, 300 billion in a live Reddit thread.">The press cannot agree what that is in dollars.</span> The alliance's leader, a player called gigX, types a threat against The Judge's hands into the alliance chat channel. The next day <span class="a" data-s="enf:ENF-088">gigX is permanently banned for a real-life threat</span>. <span class="a open" data-open="The ban on gigX is known from press reports quoting the in-game notice. No operator document was found that addresses the theft itself. That it was allowed is an inference from the absence of any action.">The theft stands.</span></p>
+
+<p>The player who took everything keeps it. The player who lost everything is expelled, for a sentence. It is the cleanest statement of the rule in the whole record. What happens in the game is play. What reaches outside it is not. The operator's 2018 policy on threats uses the phrase <span class="a" data-s="enf:ENF-096">zero-tolerance</span>. Two years later the phrase is replaced by <span class="a" data-s="rule:A-HARASS-010">warnings and temporary suspension</span> for lesser cases.</p>
+
+<p>How large are these thefts? The dollar equivalents give a scale the ISK numbers hide.</p>
+</div>
+
+<section class="scrolly" data-chart="ev">
+  <figure>
+    <div class="fig-h"><div class="ft">At the operator's own prices, the biggest thefts are worth tens of thousands of dollars</div><div class="fs" id="ev-sub"></div>
+      <div class="legend">
+        <span><svg width="12" height="12"><circle cx="6" cy="6" r="5" fill="#121212"/></svg>Operator let it stand</span>
+        <span><svg width="12" height="12"><rect x="1.5" y="1.5" width="9" height="9" fill="#b5371f"/></svg>Operator punished</span>
+        <span><svg width="12" height="12"><circle cx="6" cy="6" r="4.5" fill="#fff" stroke="#8c8c8c" stroke-width="2"/></svg>No record of a response found</span>
+        <span><svg width="14" height="12"><path d="M7 1 L13 6 L7 11 L1 6 Z" fill="#c8c8c8" stroke="#8c8c8c"/></svg>Battle (ships destroyed)</span>
+      </div></div>
+    <svg class="chart" viewBox="0 0 1000 480" role="img" aria-label="Dot plot of thefts, scams and battles by date and dollar equivalent, 2009 to 2026"></svg>
+    <div class="fig-f">ISK figures are claims: most come from the thief, the victim or the press, and the tooltip names the estimator. Dollar equivalent is the ISK figure at the list price of PLEX that month, an upper bound, not cash. A vertical bar shows a range. Three events before November 2008 and seven with no ISK figure cannot be placed. Log scale. Data: <code>data/ledgers/events_valued.csv</code>.</div>
+  </figure>
+  <div class="steps">
+    <div class="step" data-step="0"><p><strong>Thefts, scams and betrayals.</strong> Fourteen from 2009 to 2026 have both an ISK figure and a price for that month. The operator's response is on record for six of them.</p></div>
+    <div class="step" data-step="1"><p><strong>2010 and 2011.</strong> Titans 4 U and Phaser Inc: 42,000 to 49,000 dollars each. In ISK they are a fifth the size of what comes later. In dollars they are not far from the top.</p></div>
+    <div class="step" data-step="2"><p><strong>2018 to 2023.</strong> The ISK figures grow fivefold. The dollar equivalents do not. Two exceed 60,000 dollars. Both rest on the takers' own valuations, and one is of prize ships with almost no market.</p></div>
+    <div class="step right" data-step="3"><p><strong>Battles.</strong> The two largest fights destroy ships equivalent to 308,000 and 437,000 dollars. The operator builds monuments to both and writes that the dollar figure is <span class="a" data-s="ev:E013">a conversion</span>, not money spent.</p></div>
+  </div>
+</section>
+
+<div class="col">
+<p>The scale explains something about the rule. A heist that makes headlines is equivalent to a used car. The largest is 0.44 percent of the ISK in all wallets that month, and most are under 0.2 percent. The operator can afford to let it stand. What it cannot afford is a second exchange window.</p>
+</div>
+
+<section class="scrolly" data-chart="ms">
+  <figure>
+    <div class="fig-h"><div class="ft">ISK in wallets grew sixfold. Its dollar equivalent did not double.</div><div class="fs" id="ms-sub"></div></div>
+    <svg class="chart" viewBox="0 0 1000 450" role="img" aria-label="Line chart, indexed to February 2012, of ISK in all wallets and its dollar equivalent"></svg>
+    <div class="fig-f">ISK held in all character and corporation wallets at month end, from the operator's economic reports; it excludes ships, stations and goods. Dollar equivalent at the list price of PLEX that month. Both indexed to February 2012 = 100. Data: <code>data/ledgers/economy_monthly.csv</code>.</div>
+  </figure>
+  <div class="steps">
+    <div class="step" data-step="0"><p><strong>ISK.</strong> In February 2012 all wallets hold <span class="a" data-s="data:mer">481 trillion ISK</span>. In October 2026 they hold 2,978 trillion.</p></div>
+    <div class="step right" data-step="1"><p><strong>Dollars.</strong> Priced through PLEX, that is 17.7 million dollars in 2012 and 31.5 million in 2026. From 2013 to 2024 it stays between 13 and 23 million.</p></div>
+  </div>
+</section>
+
+<div class="part"><div class="n">Part IV</div><div class="t">Owners and courts</div><div class="y">2018 to 2026</div></div>
+
+<div class="col">
+<div class="sechead"><div class="yr">2019</div><h2>The operator takes it back</h2></div>
+
+<p class="lead">On 8 April 2019 the operator announces that a member of the elected player council, who plays as Brisc Rubal, is <span class="a" data-s="enf:ENF-100">permanently banned</span>. Two other players are banned for a year and their assets are confiscated. Seventeen days later the operator says <span class="a" data-s="enf:ENF-101">its initial findings were incorrect</span>. It apologises, restores the accounts and returns the assets.</p>
+
+<p>The case cuts against a cynical reading of everything above. An operator that only protected itself would not publish its own error. It does the same thing in 2009 with the hacked alliance, and in 2004, when it <span class="a" data-s="enf:ENF-009">fully reimburses</span> players killed through a fault in the game. Holdings are protected, in one circumstance: when the loss came from outside the rules of play.</p>
+
+<p>The owner changes in these years. On 6 September 2018 the Korean publisher Pearl Abyss agrees to buy CCP for a base price of 225.9 million dollars, with <span class="a" data-s="com:E037">an earn-out capped at 200 million more</span>. <span class="a open" data-open="No primary source found says whether any of the earn-out was paid.">Whether the earn-out was paid is not on record.</span> The purchase <span class="a" data-s="com:E038">completes on 22 October</span>.</p>
+
+<p>Under the new owner the code widens what can be taken. From May 2020 a station left unfuelled becomes abandoned, and <span class="a" data-s="enf:ENF-110">its contents drop to whoever destroys it</span>. A week later a player called Sulley destroys one and collects what the press calls <span class="a" data-s="ev:E019">the single-biggest loot drop in the game's history</span>.</p>
+
+<div class="sechead"><div class="yr">2022</div><h2>The price of the door</h2></div>
+
+<p class="lead">On 17 May 2022 the monthly subscription rises from 14.95 dollars to 19.99. The operator's post says it is amending the rate <span class="a" data-s="com:E042">for the first time since 2004</span>. The same post reprices PLEX. Five hundred now cost 24.99.</p>
+</div>
+
+<section class="scrolly" data-chart="sub">
+  <figure>
+    <div class="fig-h"><div class="ft">In real dollars the subscription fell for 18 years, then was reset in a day</div><div class="fs" id="sub-sub"></div></div>
+    <svg class="chart" viewBox="0 0 1000 450" role="img" aria-label="Step chart of the monthly subscription price in nominal and real dollars, 2003 to 2026"></svg>
+    <div class="fig-f">List price of one month, United States. Real series in October 2026 dollars, deflated by the US consumer price index. The rise from 12.95 to 14.95 happened between August 2003 and February 2004; the day is not known. The 20.00 price from July 2025 is inferred from sale posts. Data: <code>data/ledgers/prices.csv</code>, <code>data/ledgers/economy_monthly.csv</code>.</div>
+  </figure>
+  <div class="steps">
+    <div class="step" data-step="0"><p><strong>The sticker.</strong> The game launches in May 2003 at <span class="a" data-s="com:E002">12.95 dollars a month</span>. Within a year it is 14.95. It stays there for 18 years.</p></div>
+    <div class="step" data-step="1"><p><strong>In today's money.</strong> Inflation does the cutting. By June 2021 the 14.95 is worth <span class="a" data-s="data:cpi">18.57 in 2026 dollars</span>, a third less than in 2004.</p></div>
+    <div class="step right" data-step="2"><p><strong>May 2022.</strong> The rise to 19.99 takes the real price to 22.77, about where it stood in 2011. By late 2026 inflation has taken it back to 20.</p></div>
+  </div>
+</section>
+
+<div class="col">
+<p>A player who does not want to pay dollars can pay ISK instead, by buying PLEX from someone who did. That is the bargain PLEX created in 2008. Every subscription is still paid for in dollars by somebody. The player who grinds for ISK is working for the player who buys it, and the operator collects either way.</p>
+
+<p>This is why the one-way door matters more than any theft. A stolen trillion stays in the game. It will buy PLEX from someone, sooner or later, and that PLEX was bought from the company. A trillion sold for cash on a website replaces a sale the company would have made.</p>
+
+<div class="sechead"><div class="yr">2023</div><h2>Old rule, new owners</h2></div>
+
+<p class="lead">On 30 March 2023 a player called Flam_Hill takes a corporation named Event Horizon Expeditionaries with a vote. Flam_Hill holds its founding shares, plants an agent, calls an election for chief executive and waits 72 hours while nobody objects. By the thief's own spreadsheet <span class="a" data-s="ev:E021">the haul is 2.23 trillion ISK</span>, equivalent to about 25,400 dollars. The operator <span class="a" data-s="enf:ENF-117">confirms to the press that it happened</span> and does nothing else.</p>
+
+<p>The help centre now says it in two sentences. <span class="a" data-s="enf:ENF-122">It is not an exploit to remove assets belonging to a corporation</span> through roles gained by normal means. And losses from granting those roles <span class="a" data-s="enf:ENF-123">are not eligible for reimbursement</span>. Twenty years after the first ruling the position is unchanged. It is only better written.</p>
+
+<p>In late 2023 the operator hands a tournament's prize ships to the winning team's executor. Minutes later a stranger sends the executor a contract that looks like the delivery. The executor accepts it. The team says three trillion ISK is gone and asks for it back. A staff member replies in public that the executor <span class="a" data-s="ev:E023">accepted a legitimate scam contract</span>. The phrase is not a contradiction in this game. It is the rule.</p>
+
+<p>The other rule is just as steady. In August 2026 a streamer gives ships to viewers who donate money to the channel. The items are removed and the streamer is suspended. A staff member says the streamer <span class="a" data-s="ev:E028">absolutely violated our giveaway policy</span>. In October the policy is rewritten to say giveaways are <span class="a" data-s="enf:ENF-133">not an avenue for monetization</span>. And since February 2026 the rule on bought ISK ends with advice. A player left with a negative wallet has <span class="a" data-s="rule:A-RMT-010">the option to buy PLEX from the EVE Online website</span>.</p>
+
+<p>The company itself has changed hands again. On 30 April 2026 Pearl Abyss discloses a sale: <span class="a" data-s="com:E049">100 million dollars in cash and 20 million in token rights</span>. On 6 May the company becomes <span class="a" data-s="com:E050">Fenris Creations</span>. The licence players accept <span class="a" data-s="rule:A-EULA-050">still names CCP hf.</span> Its ownership clause has not changed since 2003.</p>
+
+<p>The new owners are building a second game on a blockchain, where items are tokens a player holds outside the company's database. That would be a different answer to the title. For now its terms describe the tokens as <span class="a" data-s="com:E051">temporary, testnet-only, with no real-world value</span>. <span class="a open" data-open="EVE Frontier has not launched. The terms that will govern real tokens after launch, including who owns them and whether they can be sold, are not published.">What the terms will say at launch is not yet known.</span></p>
+
+<div class="sechead"><div class="yr">2026</div><h2>What a court says a gold piece is</h2></div>
+
+<p class="lead">On 13 January 2026 the Court of Appeal in London rules on gold pieces in another game, RuneScape. The question is whether they can be stolen. The court holds that they <span class="a" data-s="law:uk-lakeman-ewca-2026">are property which can be the subject of the offence of theft</span>. The game's terms say players own nothing. The court finds those terms do not settle the matter. On 8 June the Supreme Court <span class="a" data-s="law:uk-lakeman-uksc-pta-2026">refuses permission to appeal</span>.</p>
+
+<p>It is a criminal ruling about one game's currency, and the court says it is not deciding civil property rights. Two months later the European Union's top court looks at the same gold for tax purposes and relies on the same terms to reach the opposite emphasis: the products of the game <span class="a" data-s="law:eu-cjeu-c472-24-2026">do not belong to the players</span>. The courts have not agreed on what a gold piece is. They have agreed it is worth arguing about.</p>
+
+<p>The most useful judgment for EVE is older. In 2012 the Dutch Supreme Court upholds a conviction for forcing another player to hand over a virtual amulet and mask. It holds that <span class="a" data-s="law:nl-hr-runescape-2012">the virtual nature of the objects is no obstacle</span>. It also marks the limit: taking that the rules of the game provide for is not theft. That is the operator's line, drawn by a court. A director who empties a hangar plays the game. Someone who uses force outside it does not.</p>
+
+<p>Two philosophers stand behind the argument players make. John Locke holds that people own what they have <span class="a" data-s="law:theory-locke-ch5">mixed his labour with</span>. A pilot who mines for a year feels the ship is theirs in exactly this sense. The licence answers Locke directly: no interest in the value of your time.</p>
+
+<p>Jean-Jacques Rousseau doubts the whole idea. Property begins, he writes, with <span class="a" data-s="law:theory-rousseau-discourse-ii">the first man who enclosed a piece of ground</span> and found people simple enough to believe him. Later he gives the remedy. Under the social contract the state becomes <span class="a" data-s="law:theory-rousseau-social-contract-i9">master of all their goods</span>, and hands each holding back as a title everyone must respect. Read for EVE, the operator is Rousseau's sovereign. It owns everything, and what a player holds is whatever the rules of the place will defend. The application is this article's, not the philosophers'.</p>
+
+<p>EVE defends very little, on purpose. The scholar Marcus Carter, who has studied betrayal in the game, quotes the condition for it: it <span class="a" data-s="law:sch-carter-2022">has to be within the four walls of the game</span>. Inside the walls a holding is only as safe as the people you trust. That is not a failure of the property system. It is the product.</p>
+</div>
+
+<div class="part"><div class="n">Verdict</div><div class="t">What happened to the hypothesis</div></div>
+
+<div class="col">
+<p>The working hypothesis was this: each time in-game assets became more convertible to real money, the operator narrowed what counts as fair play, and the rules protect the operator's revenue and legal exposure more consistently than they protect players' holdings. The first half does not survive. The second half survives in a weaker form.</p>
+</div>
+
+<div class="verdict">
+  <div><h3>Evidence for</h3><ul>
+    <li>Every written exception to "scams are allowed" sits where a trick touches the operator's paid services, its charity or its name.</li>
+    <li>Each new route from money to ISK that the operator opened is matched by a rule against the route it does not run: off-system code trades (2007), unsanctioned PLEX sellers (2012), third-party gambling (2016), donation giveaways (2026).</li>
+    <li>ISK buyers are kept as customers while sellers are banned. A 2016 post says of buyers: "We like those."</li>
+    <li>Player-to-player losses are not reimbursed, including balances lost when the operator itself shut a service.</li>
+    <li>The 2026 rule on bought ISK points the sanctioned player to the operator's store.</li>
+  </ul></div>
+  <div><h3>Evidence against</h3><ul>
+    <li>Theft, scamming and betrayal between players have been allowed without a break since June 2003, through every change in convertibility. Fair play did not narrow there.</li>
+    <li>The one clear narrowing of betrayal, the 2015 friendly-fire switch, is a design change for new players, and the measured rate was already falling.</li>
+    <li>The operator reversed its own ban in 2019 with an apology, restored a hacked alliance in 2009 and reimbursed bug victims in 2004.</li>
+    <li>In 2020 it widened what can legitimately be taken.</li>
+    <li>Rules on threats and harassment protect people, not revenue.</li>
+    <li>Some rules loosened: ISK buyers moved from two strikes to three in 2023, and the 2020 harassment policy dropped "zero-tolerance".</li>
+    <li>The ownership clause and the ban on real-money sales are in the May 2003 text, before the operator sold anything convertible.</li>
+    <li>For 16 of 28 events no operator response is on record. Silence is not evidence either way.</li>
+  </ul></div>
+</div>
+
+<div class="col">
+<p>A better statement of what the record shows: the operator has held one rule on taking for 23 years, and has moved a second rule, on cash, every time the door between money and ISK changed shape. The first rule is the game. The second is the business. They have never been in conflict, because a theft inside the walls costs the company nothing.</p>
+
+<p>Who owns a spaceship? By contract, the company. By code, whoever can undock it. By custom, the player who built it, until someone they trusted takes it. And since January 2026, in one country and for one purpose, possibly a court.</p>
+</div>
+
+</article>
+
+<div class="end">
+<div class="col">
+<h2>Not researched</h2>
+<ul>
+  <li><strong>Private rulings.</strong> Support tickets are invisible. The enforcement ledger holds public statements only, so it under-counts both leniency and punishment.</li>
+  <li><strong>The price of game time before November 2008.</strong> Codes traded for ISK on forums from about late 2006. No price was found in the operator's posts or its early economic report.</li>
+  <li><strong>PLEX dollar prices from 2010 to 2014.</strong> Archived store pages need a login. The 2009 and 2015 prices match and the gap is assumed flat.</li>
+  <li><strong>Frequency of theft and spying.</strong> Neither leaves a public record. Only violent betrayal is measured, and only by proxy.</li>
+  <li><strong>The cause of the rise in same-corporation kills in player-held space.</strong> Insurance fraud is a guess and was not tested.</li>
+  <li><strong>The secondary market.</strong> No price series for ISK sold for cash was collected; this project did not visit sellers' sites. The planned chart of sanctioned against unsanctioned prices is not drawn for that reason.</li>
+  <li><strong>Books not retrieved.</strong> Carter's <em>Treacherous Play</em> is quoted from an open copy but its incident figures were not checked. Lehdonvirta and Castronova's <em>Virtual Economies</em> was not read.</li>
+  <li><strong>China and Korea.</strong> The 2003 Chinese case rests on press reports and the Korean reasoning on a law-firm summary.</li>
+  <li><strong>Events with no solid source.</strong> The 2013 Fountain War thefts, the collapse of Pandemic Horde in November 2025 and the 2026 station wars have no rows.</li>
+  <li><strong>The other servers.</strong> The Chinese server and the mobile game have their own rules and were not examined.</li>
+</ul>
+
+<h2>Charts not drawn</h2>
+<ul>
+  <li><strong>Sanctioned against unsanctioned ISK prices.</strong> No data, as above.</li>
+  <li><strong>The price of game time from 2003.</strong> The chart starts in November 2008 because no earlier series exists.</li>
+  <li><strong>Operator response by year.</strong> Planned as a share of events allowed, punished and reversed. With the response unknown for 16 of 28 events a share would mislead, so the events chart shows each case and marks the unknowns.</li>
+</ul>
+
+<h2>How to read the numbers</h2>
+<ul>
+  <li><strong>ISK values of thefts are claims.</strong> The chart tooltips and the ledger name who made each one. Thieves and victims both have reasons to inflate.</li>
+  <li><strong>Dollar equivalents</strong> use the list price of the smallest standard PLEX purchase in the month. They are an upper bound and they are not cash.</li>
+  <li><strong>Names.</strong> Players are referred to by character name only. The company is CCP until 6 May 2026 and Fenris Creations after; it was owned by Pearl Abyss from October 2018 to May 2026.</li>
+  <li><strong>Reddit</strong> posts were read through the Arctic Shift archive, and policy pages through the Internet Archive.</li>
+  <li><strong>Timing is not cause.</strong> Where two things happen close together and no document links them, the page says so.</li>
+</ul>
+
+<h2>Files</h2>
+<table>
+  <tr><th>File</th><th>Rows</th><th>What it holds</th></tr>
+  <tr><td><code>data/ledgers/rules.csv</code></td><td>57</td><td>Rule text, before and after, from archived policy pages</td></tr>
+  <tr><td><code>data/ledgers/enforcement.csv</code></td><td>134</td><td>Public rulings by the operator</td></tr>
+  <tr><td><code>data/ledgers/events.csv</code>, <code>events_valued.csv</code></td><td>28</td><td>Thefts, scams, betrayals and battles, with dollar equivalents</td></tr>
+  <tr><td><code>data/ledgers/commercialization.csv</code>, <code>prices.csv</code></td><td>51, 71</td><td>Changes in how the game is sold and owned; dated dollar prices</td></tr>
+  <tr><td><code>data/ledgers/law.csv</code></td><td>30</td><td>Cases, statutes, scholarship and theory</td></tr>
+  <tr><td><code>data/ledgers/economy_monthly.csv</code></td><td>283</td><td>Monthly prices, money supply and players, May 2003 to November 2026</td></tr>
+  <tr><td><code>data/derived/same_corp_kills_yearly.csv</code></td><td></td><td>Same-corporation kill rates from a 459-day sample</td></tr>
+</table>
+<p style="margin-top:1.4em;font-family:var(--sans);font-size:13px;color:#666">Status: draft. The independent verification pass, which re-opens every source and checks each quote, date and number, is running and its results are not yet applied. Column definitions are in <code>data/DATA_DICTIONARY.md</code>.</p>
+</div>
+</div>
+
+<div class="tip" id="tip"></div>
+
+<script>
+const DATA = /*__DATA__*/null;
+const CARDS = /*__CARDS__*/null;
+
+/* ---------- helpers ---------- */
+const NS = "http://www.w3.org/2000/svg";
+const INK = "#121212", ACC = "#b5371f", BLUE = "#2a6f97", G2 = "#8c8c8c", G3 = "#c8c8c8";
+function el(tag, attrs, parent, text) {
+  const e = document.createElementNS(NS, tag);
+  for (const k in attrs) e.setAttribute(k, attrs[k]);
+  if (text != null) e.textContent = text;
+  if (parent) parent.appendChild(e);
+  return e;
+}
+const T = s => { const a = s.split("-").map(Number); return a[0] + ((a[1] || 1) - 1) / 12 + ((a[2] || 1) - 1) / 365; };
+const lin = (d0, d1, r0, r1) => v => r0 + (v - d0) / (d1 - d0) * (r1 - r0);
+const logS = (d0, d1, r0, r1) => v => r0 + (Math.log(v) - Math.log(d0)) / (Math.log(d1) - Math.log(d0)) * (r1 - r0);
+const fmt = (n, d = 0) => n.toLocaleString("en-US", { maximumFractionDigits: d, minimumFractionDigits: d });
+const MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+const mname = m => MON[+m.slice(5, 7) - 1] + " " + m.slice(0, 4);
+const dname = d => (d.length > 7 ? +d.slice(8, 10) + " " : "") + mname(d);
+function path(pts) { let d = "", pen = false; for (const p of pts) { if (p == null) { pen = false; continue; } d += (pen ? "L" : "M") + p[0].toFixed(1) + " " + p[1].toFixed(1); pen = true; } return d; }
+function stepPath(pts) { let d = ""; pts.forEach((p, i) => { d += i ? "H" + p[0].toFixed(1) + "V" + p[1].toFixed(1) : "M" + p[0].toFixed(1) + " " + p[1].toFixed(1); }); return d; }
+const tipEl = document.getElementById("tip");
+function tip(html, ev) {
+  if (!html) { tipEl.style.opacity = 0; return; }
+  tipEl.innerHTML = html; tipEl.style.opacity = 1;
+  const w = tipEl.offsetWidth, h = tipEl.offsetHeight;
+  let x = ev.clientX + 14, y = ev.clientY + 14;
+  if (x + w > innerWidth - 6) x = ev.clientX - w - 14;
+  if (y + h > innerHeight - 6) y = ev.clientY - h - 14;
+  tipEl.style.left = Math.max(4, x) + "px"; tipEl.style.top = Math.max(4, y) + "px";
+}
+function hover(node, html) {
+  node.addEventListener("mousemove", ev => tip(typeof html === "function" ? html() : html, ev));
+  node.addEventListener("mouseleave", () => tip(null));
+}
+function axes(svg, o) {
+  const { x, y, x0, x1, yt, yf, xt, L, R, B } = o;
+  for (const v of yt) { const yy = y(v); el("line", { class: v === o.zero ? "base" : "grid", x1: L, x2: R, y1: yy, y2: yy }, svg); el("text", { x: L - 8, y: yy + 4, "text-anchor": "end" }, svg, yf(v)); }
+  for (const v of xt) { el("line", { class: "base", x1: x(v), x2: x(v), y1: B, y2: B + 5 }, svg); el("text", { x: x(v), y: B + 20, "text-anchor": "middle" }, svg, v); }
+  el("line", { class: "base", x1: L, x2: R, y1: B, y2: B }, svg);
+}
+/* crosshair for line charts: series = [{name, pts:[{t, v, m}], f}] */
+function crosshair(svg, o, series) {
+  const { x, L, R, Tp, B, x0, x1 } = o;
+  const g = el("g", { style: "display:none" }, svg);
+  const ln = el("line", { y1: Tp, y2: B, stroke: INK, "stroke-width": 1, "stroke-dasharray": "2 3" }, g);
+  const hit = el("rect", { x: L, y: Tp, width: R - L, height: B - Tp, fill: "transparent" }, svg);
+  hit.addEventListener("mousemove", ev => {
+    const r = svg.getBoundingClientRect(), px = (ev.clientX - r.left) / r.width * 1000;
+    const t = x0 + (px - L) / (R - L) * (x1 - x0);
+    let best = null, lines = "";
+    for (const s of series) { let b = null; for (const p of s.pts) if (b == null || Math.abs(p.t - t) < Math.abs(b.t - t)) b = p; if (b && Math.abs(b.t - t) < 0.2) { best = best || b; lines += "<br><i>" + s.name + "</i> " + s.f(b.v); } }
+    if (!best) { g.style.display = "none"; tip(null); return; }
+    g.style.display = ""; ln.setAttribute("x1", x(best.t)); ln.setAttribute("x2", x(best.t));
+    tip("<b>" + mname(best.m) + "</b>" + lines.slice(4), ev);
+  });
+  hit.addEventListener("mouseleave", () => { g.style.display = "none"; tip(null); });
+}
+function vmark(svg, o, t, label, opts = {}) {
+  const xx = o.x(t);
+  el("line", { x1: xx, x2: xx, y1: o.Tp, y2: o.B, stroke: G2, "stroke-width": 1, "stroke-dasharray": "3 3" }, svg);
+  const tx = el("text", { class: "note", x: xx + (opts.left ? -6 : 6), y: o.Tp + (opts.dy || 12), "text-anchor": opts.left ? "end" : "start" }, svg);
+  label.split("|").forEach((s, i) => el("tspan", { x: xx + (opts.left ? -6 : 6), dy: i ? 15 : 0 }, tx, s));
+}
+
+const E = DATA.econ.map(r => Object.assign({ t: T(r.m) }, r));
+const CH = {};
+
+/* ---------- chart 1: price of game time ---------- */
+CH.plex = (svg, step) => {
+  const usd = step === 4;
+  const sub = document.getElementById("plex-sub");
+  sub.textContent = usd ? "Dollars per billion ISK at the list price of PLEX, monthly. An upper bound on what a dollar buys." : "ISK needed to buy 30 days of game time on the in-game market, millions, monthly";
+  const L = 62, R = 930, Tp = 24, B = 440, x0 = 2008.5, x1 = 2027.2;
+  const x = lin(x0, x1, L, R), y = usd ? lin(0, 70, B, Tp) : lin(0, 3200, B, Tp);
+  const o = { x, y, x0, x1, L, R, Tp, B, zero: 0, yt: usd ? [0, 10, 20, 30, 40, 50, 60, 70] : [0, 500, 1000, 1500, 2000, 2500, 3000], yf: v => usd ? "$" + v : fmt(v), xt: [2009, 2011, 2013, 2015, 2017, 2019, 2021, 2023, 2025] };
+  axes(svg, o);
+  const cut = [2008.95, 2010.6, 2017.6, 2099, 2099][step];
+  const rows = E.filter(r => (usd ? r.usdbn : r.isk30) != null);
+  const pts = rows.map(r => ({ t: r.t, m: r.m, v: usd ? r.usdbn : r.isk30 }));
+  if (!usd) el("path", { d: path(pts.map(p => [x(p.t), y(p.v)])), fill: "none", stroke: G3, "stroke-width": 1.5 }, svg);
+  const shown = pts.filter(p => p.t <= cut);
+  el("path", { d: path(shown.map(p => [x(p.t), y(p.v)])), fill: "none", stroke: usd ? ACC : INK, "stroke-width": 2.2, "stroke-linejoin": "round" }, svg);
+  const last = shown[shown.length - 1];
+  el("circle", { cx: x(last.t), cy: y(last.v), r: 4.5, fill: usd ? ACC : INK, stroke: "#fff", "stroke-width": 2 }, svg);
+  el("text", { class: "lab", x: x(last.t) + 8, y: y(last.v) + (step === 0 ? -8 : 4) }, svg, usd ? "$" + fmt(last.v, 2) : fmt(last.v) + "m");
+  const first = pts[0];
+  if (step > 0) el("text", { class: "note", x: x(first.t) - 2, y: y(first.v) + (usd ? -9 : 22) }, svg, usd ? "$" + fmt(first.v, 2) : fmt(first.v) + "m");
+  if (step >= 1 && !usd) vmark(svg, o, T("2010-07-13"), "PLEX can be|carried and|destroyed", { dy: 150 });
+  if (step >= 2) vmark(svg, o, T("2017-05-09"), "1 PLEX|becomes 500", { left: true, dy: usd ? 150 : 40 });
+  if (step >= 3) vmark(svg, o, T("2022-05-17"), "500 PLEX: $19.99|to $24.99", { left: true, dy: usd ? 60 : 12 });
+  crosshair(svg, o, [{ name: usd ? "per billion ISK" : "30 days", pts, f: v => usd ? "$" + fmt(v, 2) : fmt(v) + " million ISK" }]);
+};
+
+/* ---------- chart 2: subscription ---------- */
+CH.sub = (svg, step) => {
+  document.getElementById("sub-sub").textContent = "Price of one month's subscription, US dollars" + (step ? ". Black: the sticker price. Red: the same price in October 2026 dollars." : "");
+  const L = 62, R = 890, Tp = 24, B = 395, x0 = 2003.2, x1 = 2027.2;
+  const x = lin(x0, x1, L, R), y = lin(0, 30, B, Tp);
+  const o = { x, y, x0, x1, L, R, Tp, B, zero: 0, yt: [0, 5, 10, 15, 20, 25, 30], yf: v => "$" + v, xt: [2004, 2007, 2010, 2013, 2016, 2019, 2022, 2025] };
+  axes(svg, o);
+  const rows = E.filter(r => r.subN != null && r.subR != null);
+  const nom = rows.map(r => ({ t: r.t, m: r.m, v: r.subN })), real = rows.map(r => ({ t: r.t, m: r.m, v: r.subR }));
+  if (step >= 1) {
+    el("path", { d: path(real.map(p => [x(p.t), y(p.v)])), fill: "none", stroke: ACC, "stroke-width": 2.2, "stroke-linejoin": "round" }, svg);
+    const e = real[real.length - 1];
+    el("text", { class: "lab", x: x(e.t) + 8, y: y(e.v) - 8 }, svg, "2026 dollars");
+    const lo = rows.find(r => r.m === "2021-06");
+    el("circle", { cx: x(lo.t), cy: y(lo.subR), r: 4.5, fill: ACC, stroke: "#fff", "stroke-width": 2 }, svg);
+    el("text", { class: "note", x: x(lo.t), y: y(lo.subR) + 22, "text-anchor": "end" }, svg, "$18.57, June 2021");
+    const hi = rows.find(r => r.m === "2004-03");
+    el("text", { class: "note", x: x(hi.t) + 4, y: y(hi.subR) - 10 }, svg, "$" + fmt(hi.subR, 2) + ", March 2004");
+  }
+  el("path", { d: stepPath(nom.map(p => [x(p.t), y(p.v)])), fill: "none", stroke: INK, "stroke-width": 2.2 }, svg);
+  const e = nom[nom.length - 1];
+  el("text", { class: "lab", x: x(e.t) + 8, y: y(e.v) + (step ? 16 : 4) }, svg, step ? "Sticker price" : "$20.00");
+  el("text", { class: "note", x: x(2003.4) , y: y(12.95) + 18 }, svg, "$12.95");
+  el("text", { class: "note", x: x(2011), y: y(14.95) + 18, "text-anchor": "middle" }, svg, "$14.95 from 2004 to May 2022");
+  if (step >= 2) vmark(svg, o, T("2022-05-17"), "17 May 2022|$14.95 to $19.99", { left: true, dy: 12 });
+  crosshair(svg, o, step ? [{ name: "sticker", pts: nom, f: v => "$" + fmt(v, 2) }, { name: "2026 dollars", pts: real, f: v => "$" + fmt(v, 2) }] : [{ name: "sticker", pts: nom, f: v => "$" + fmt(v, 2) }]);
+};
+
+/* ---------- chart 3: money supply, indexed ---------- */
+CH.ms = (svg, step) => {
+  document.getElementById("ms-sub").textContent = "Index, February 2012 = 100. Black: ISK in all wallets." + (step ? " Red: the same ISK priced in dollars through PLEX." : "");
+  const L = 62, R = 860, Tp = 24, B = 395, x0 = 2012, x1 = 2027;
+  const rows = E.filter(r => r.ms != null && r.msusd != null), b = rows[0];
+  const x = lin(x0, x1, L, R), y = lin(0, 700, B, Tp);
+  const o = { x, y, x0, x1, L, R, Tp, B, zero: 100, yt: [0, 100, 200, 300, 400, 500, 600, 700], yf: v => v, xt: [2012, 2014, 2016, 2018, 2020, 2022, 2024, 2026] };
+  axes(svg, o);
+  const isk = rows.map(r => ({ t: r.t, m: r.m, v: r.ms / b.ms * 100, raw: r.ms })), usd = rows.map(r => ({ t: r.t, m: r.m, v: r.msusd / b.msusd * 100, raw: r.msusd }));
+  if (step >= 1) {
+    el("path", { d: path(usd.map(p => [x(p.t), y(p.v)])), fill: "none", stroke: ACC, "stroke-width": 2.2, "stroke-linejoin": "round" }, svg);
+    const e = usd[usd.length - 1];
+    el("text", { class: "lab", x: x(e.t) + 8, y: y(e.v) + 4 }, svg, "In dollars: " + fmt(e.v) );
+    el("text", { class: "note", x: x(e.t) + 8, y: y(e.v) + 20 }, svg, "$" + fmt(e.raw, 1) + " million");
+  }
+  el("path", { d: path(isk.map(p => [x(p.t), y(p.v)])), fill: "none", stroke: INK, "stroke-width": 2.2, "stroke-linejoin": "round" }, svg);
+  const e = isk[isk.length - 1];
+  el("text", { class: "lab", x: x(e.t) + 8, y: y(e.v) + 4 }, svg, "In ISK: " + fmt(e.v));
+  el("text", { class: "note", x: x(e.t) + 8, y: y(e.v) + 20 }, svg, fmt(e.raw) + " trillion");
+  const rawOf = {}; isk.forEach(p => rawOf[p.m] = [p.raw]); usd.forEach(p => rawOf[p.m].push(p.raw));
+  crosshair(svg, o, step ? [{ name: "ISK index", pts: isk, f: v => fmt(v) }, { name: "dollar index", pts: usd, f: v => fmt(v) }] : [{ name: "ISK index", pts: isk, f: v => fmt(v) }]);
+};
+
+/* ---------- chart 4: enforcement ---------- */
+const LANES = [["taking", "Taking between players", ["scam", "insider_theft", "impersonation"]], ["cash", "Real money and gambling", ["rmt", "gambling"]], ["bugs", "Bugs, bots and break-ins", ["exploit", "botting", "hacking"]], ["staff", "Staff conduct", ["developer_misconduct"]], ["threats", "Threats and harassment", ["harassment", "out_of_game_threat"]], ["other", "Other", ["other"]]];
+const CLS = { allowed_statement: "stand", refusal_to_act: "stand", ban: "punish", confiscation: "punish", exploit_notice: "punish", internal_discipline: "punish", reimbursement: "restore", reversal: "restore", policy_clarification: "policy", security_report: "policy" };
+CH.enf = (svg, step) => {
+  document.getElementById("enf-sub").textContent = ["Public rulings by the operator, 2003 to 2026, by what the player did", "Highlighted: scams, insider theft and impersonation", "Highlighted: real-money trading and gambling", "Highlighted: rulings that gave something back"][step];
+  const L = 190, R = 975, Tp = 16, B = 420, x0 = 2003, x1 = 2027.2, x = lin(x0, x1, L, R), lh = (B - Tp) / LANES.length;
+  for (let v = 2004; v <= 2026; v += 2) { el("line", { class: "grid", x1: x(v), x2: x(v), y1: Tp, y2: B }, svg); el("text", { x: x(v), y: B + 20, "text-anchor": "middle" }, svg, v); }
+  LANES.forEach((ln, i) => {
+    const cy = Tp + lh * (i + .5);
+    el("line", { class: "base", x1: L, x2: R, y1: Tp + lh * (i + 1), y2: Tp + lh * (i + 1) }, svg);
+    const tx = el("text", { class: "lab", x: L - 12, y: cy - 2, "text-anchor": "end" }, svg);
+    const words = ln[1].split(" "), half = Math.ceil(words.length / 2);
+    el("tspan", { x: L - 12 }, tx, words.slice(0, half).join(" ")); if (words.length > 1) el("tspan", { x: L - 12, dy: 15 }, tx, words.slice(half).join(" "));
+    const rs = DATA.enf.filter(r => ln[2].includes(r.conduct)).sort((a, b) => a.date < b.date ? -1 : 1);
+    const placed = [];
+    rs.forEach(r => {
+      const px = x(T(r.date)); let k = 0;
+      while (placed.some(p => p.k === k && Math.abs(p.px - px) < 11)) k++;
+      placed.push({ px, k });
+      const off = (k % 2 ? 1 : -1) * Math.ceil(k / 2) * 11, py = cy + off, c = CLS[r.action];
+      const on = step === 0 || (step === 1 && ln[0] === "taking") || (step === 2 && ln[0] === "cash") || (step === 3 && c === "restore");
+      const g = el("g", { opacity: on ? 1 : .13 }, svg);
+      if (c === "stand") el("circle", { cx: px, cy: py, r: 4.2, fill: "#fff", stroke: INK, "stroke-width": 2 }, g);
+      else if (c === "punish") el("circle", { cx: px, cy: py, r: 4.8, fill: ACC, stroke: "#fff", "stroke-width": 1 }, g);
+      else if (c === "restore") el("rect", { x: px - 4.5, y: py - 4.5, width: 9, height: 9, fill: BLUE, stroke: "#fff", "stroke-width": 1 }, g);
+      else el("circle", { cx: px, cy: py, r: 3, fill: G3 }, g);
+      const h = el("circle", { cx: px, cy: py, r: 8, fill: "transparent" }, g);
+      hover(h, "<b>" + dname(r.date) + "</b>" + r.did + "<br><i>" + r.id + "</i>");
+    });
+  });
+};
+
+/* ---------- chart 5: events ---------- */
+const EVLAB = { E005: ["EBANK", 8, 4], E008: ["Titans 4 U", -8, -8, "end"], E009: ["Phaser Inc", 8, -6], E015: ["Vanguard Frontiers", 8, 14], E017: ["Circle of Two", 8, 4], E018: ["Tournament ships", -9, -4, "end"], E019: ["Abandoned station", 9, 12], E021: ["Event Horizon", -4, 20, "end"], E023: ["Prize-ship scam", 9, 4], E013: ["B-R5RB", 10, 4], E020: ["M2-XFE", 10, 4], E016: ["Casino War fee", 9, -7], E014: ["Supercapital scams", -9, -6, "end"], E026: ["Deposit scam", 8, -8, "end"] };
+CH.ev = (svg, step) => {
+  document.getElementById("ev-sub").textContent = "Dollar equivalent of the ISK claimed, at the PLEX rate of the month. Log scale." + (step === 3 ? " Diamonds are battles: value destroyed, not taken." : "");
+  const L = 76, R = 950, Tp = 20, B = 425, x0 = 2008.8, x1 = 2027.2, x = lin(x0, x1, L, R), y = logS(500, 700000, B, Tp);
+  const o = { x, y, x0, x1, L, R, Tp, B, yt: [1000, 3000, 10000, 30000, 100000, 300000], yf: v => "$" + fmt(v), xt: [2009, 2011, 2013, 2015, 2017, 2019, 2021, 2023, 2025] };
+  axes(svg, o);
+  const evs = DATA.events.filter(e => e.usd_lo != null && (step === 3 || e.type !== "battle" || e.id === "E016"));
+  evs.forEach(e => {
+    const battle = e.type === "battle" && e.id !== "E016";
+    const px = x(T(e.date)), mid = Math.sqrt(e.usd_lo * e.usd_hi), py = y(mid);
+    const t = T(e.date);
+    const hot = step === 0 || step === 3 || (step === 1 && t > 2010 && t < 2012) || (step === 2 && t > 2018 && t < 2024);
+    const g = el("g", { opacity: hot ? 1 : .22 }, svg);
+    if (e.usd_hi > e.usd_lo * 1.02) el("line", { x1: px, x2: px, y1: y(e.usd_lo), y2: y(e.usd_hi), stroke: INK, "stroke-width": 2 }, g);
+    if (battle) el("path", { d: `M${px} ${py - 8}L${px + 8} ${py}L${px} ${py + 8}L${px - 8} ${py}Z`, fill: G3, stroke: G2 }, g);
+    else if (e.response === "punished") el("rect", { x: px - 5.5, y: py - 5.5, width: 11, height: 11, fill: ACC, stroke: "#fff", "stroke-width": 1.5 }, g);
+    else if (e.response === "allowed") el("circle", { cx: px, cy: py, r: 6, fill: INK, stroke: "#fff", "stroke-width": 2 }, g);
+    else el("circle", { cx: px, cy: py, r: 5.5, fill: "#fff", stroke: G2, "stroke-width": 2 }, g);
+    const lb = EVLAB[e.id];
+    if (lb && hot) el("text", { class: "note", x: px + lb[1], y: py + lb[2], "text-anchor": lb[3] || "start" }, g, lb[0]);
+    const h = el("circle", { cx: px, cy: py, r: 11, fill: "transparent" }, g);
+    const iskTxt = (e.isk_hi > e.isk_lo ? fmt(e.isk_lo) + " to " + fmt(e.isk_hi) : fmt(e.isk_lo)) + " billion ISK";
+    const usdTxt = e.usd_hi > e.usd_lo * 1.02 ? "$" + fmt(e.usd_lo) + " to $" + fmt(e.usd_hi) : "$" + fmt(e.usd_lo);
+    hover(h, "<b>" + e.name + "</b>" + dname(e.date) + "<br>" + iskTxt + " = " + usdTxt + (e.share != null ? "<br>" + fmt(e.share, 2) + "% of ISK in all wallets" : "") + "<br><i>Estimate: " + e.estimator.slice(0, 90) + "</i><br><i>Operator: " + e.response.replace("_", " ") + "</i>");
+  });
+};
+
+/* ---------- chart 6: timeline ---------- */
+const COMLAB = { E006: "Time codes", E016: "PLEX", E019: "PLEX as loot", E020: "Cash shop", E030: "Skill trading", E039: "Operator raffles", E045: "Global PLEX market", E013: "Off-system trades banned", E018: "Unholy Rage", E032: "Gambling clause", E008: "Seller bans" };
+const CASHT = ["rmt", "gambling", "transfer_sale", "character_transfer"], TAKET = ["scam", "impersonation"];
+CH.time = (svg, step) => {
+  document.getElementById("time-sub").textContent = ["Top row: changes in how money becomes ISK. Bottom rows: changes to the written rules.", "Highlighted: changes that closed a route", "Highlighted: changes to rule text", "All changes, 2003 to 2026"][step];
+  const L = 150, R = 975, Tp = 10, B = 380, x0 = 2003, x1 = 2027.2, x = lin(x0, x1, L, R);
+  for (let v = 2004; v <= 2026; v += 2) { el("line", { class: "grid", x1: x(v), x2: x(v), y1: Tp, y2: B }, svg); el("text", { x: x(v), y: B + 20, "text-anchor": "middle" }, svg, v); }
+  const rowsY = { conv: 105, cash: 245, take: 305, other: 355 };
+  [["conv", "Money into ISK", 105], ["cash", "Rules: cash edge", 245], ["take", "Rules: taking", 305], ["other", "Rules: other", 355]].forEach(r => el("text", { class: "lab", x: L - 12, y: r[2] + 4, "text-anchor": "end" }, svg, r[1]));
+  el("line", { class: "base", x1: L, x2: R, y1: 200, y2: 200 }, svg);
+  const coms = DATA.com.filter(c => (c.conv === "MORE" || c.conv === "LESS") && c.id !== "E051").sort((a, b) => a.date < b.date ? -1 : 1);
+  let ki = 0;
+  coms.forEach(c => {
+    const more = c.conv === "MORE", px = x(T(c.date)), py = rowsY.conv + (more ? -14 : 22);
+    const on = step === 0 ? more : step === 1 ? !more : step === 3;
+    const g = el("g", { opacity: on || step === 3 ? 1 : .2 }, svg);
+    el("path", { d: more ? `M${px} ${py - 7}L${px + 7} ${py + 6}L${px - 7} ${py + 6}Z` : `M${px} ${py + 7}L${px + 7} ${py - 6}L${px - 7} ${py - 6}Z`, fill: more ? ACC : INK, stroke: "#fff", "stroke-width": 1 }, g);
+    if (COMLAB[c.id] && (on || step === 3)) {
+      const up = more, lvl = (ki++ % 3), ly = up ? py - 16 - lvl * 16 : py + 22 + lvl * 16;
+      el("line", { x1: px, x2: px, y1: up ? py - 8 : py + 8, y2: up ? ly + 3 : ly - 11, stroke: G3 }, g);
+      el("text", { class: "note", x: px, y: ly, "text-anchor": px > 900 ? "end" : "middle" }, g, COMLAB[c.id]);
+    }
+    hover(el("circle", { cx: px, cy: py, r: 10, fill: "transparent" }, g), "<b>" + dname(c.date) + "</b>" + c.what);
+  });
+  DATA.rules.filter(r => !r.base).forEach(r => {
+    const lane = CASHT.includes(r.topic) ? "cash" : TAKET.includes(r.topic) ? "take" : "other";
+    const px = x(T(r.date)), py = rowsY[lane], on = step >= 2;
+    const g = el("g", { opacity: on ? 1 : .2 }, svg);
+    if (lane === "cash") el("rect", { x: px - 5, y: py - 5, width: 10, height: 10, fill: INK, stroke: "#fff", "stroke-width": 1 }, g);
+    else if (lane === "take") el("rect", { x: px - 4.5, y: py - 4.5, width: 9, height: 9, fill: "#fff", stroke: INK, "stroke-width": 2 }, g);
+    else el("rect", { x: px - 3.5, y: py - 3.5, width: 7, height: 7, fill: G3 }, g);
+    hover(el("circle", { cx: px, cy: py, r: 9, fill: "transparent" }, g), "<b>" + dname(r.date) + "</b>" + r.sum + "<br><i>" + r.id + ", " + r.topic.replace("_", " ") + "</i>");
+  });
+};
+
+/* ---------- chart 7: friendly fire ---------- */
+CH.ff = (svg, step) => {
+  document.getElementById("ff-sub").textContent = "Same-corporation kills per 10,000 kills of ships worth 100 million ISK or more, by year. Bars: policed (high security) space." + (step === 2 ? " Line: player-held space." : "");
+  const L = 62, R = 900, Tp = 24, B = 400, x0 = 2007.4, x1 = 2026.6, x = lin(x0, x1, L, R), y = lin(0, 520, B, Tp);
+  const o = { x, y, x0, x1, L, R, Tp, B, zero: 0, yt: [0, 100, 200, 300, 400, 500], yf: v => v, xt: [2008, 2010, 2012, 2014, 2016, 2018, 2020, 2022, 2024, 2026] };
+  axes(svg, o);
+  const hs = DATA.ff.filter(r => r.band === "High Sec"), ns = DATA.ff.filter(r => r.band === "Null Sec (Sov)");
+  const bw = (R - L) / 19.2 - 2;
+  hs.forEach(r => {
+    const px = x(r.year), on = step === 0 ? r.year <= 2013 : true;
+    const h = B - y(r.rate);
+    const bar = el("path", { d: `M${px - bw / 2} ${B}V${B - h + 3}q0 -3 3 -3H${px + bw / 2 - 3}q3 0 3 3V${B}Z`, fill: r.year >= 2015 ? ACC : INK, opacity: on ? (step === 2 ? .45 : 1) : .18 }, svg);
+    hover(bar, "<b>" + r.year + ", policed space</b>" + fmt(r.rate) + " per 10,000<br><i>" + r.k + " of " + fmt(r.n) + " kills, " + r.days + " days sampled</i>");
+    if ((step === 0 && r.year === 2010) || (step === 1 && [2010, 2014, 2015, 2022].includes(r.year))) el("text", { class: "lab", x: px, y: B - h - 6, "text-anchor": "middle" }, svg, fmt(r.rate));
+  });
+  if (step >= 1) vmark(svg, o, 2014.63, "Switch added|17 Feb 2015", { dy: 14 });
+  if (step === 2) {
+    el("path", { d: path(ns.map(r => [x(r.year), y(r.rate)])), fill: "none", stroke: INK, "stroke-width": 2.2 }, svg);
+    ns.forEach(r => hover(el("circle", { cx: x(r.year), cy: y(r.rate), r: 4, fill: INK, stroke: "#fff", "stroke-width": 2 }, svg), "<b>" + r.year + ", player-held space</b>" + fmt(r.rate) + " per 10,000<br><i>" + r.k + " of " + fmt(r.n) + " kills</i>"));
+    const e = ns[ns.length - 1];
+    el("text", { class: "lab", x: x(e.year) + 10, y: y(e.rate) + 4 }, svg, "Player-held");
+    el("text", { class: "lab", x: x(e.year) + 10, y: y(e.rate) + 19 }, svg, "space: " + fmt(e.rate));
+  }
+};
+
+/* ---------- scrolly wiring ---------- */
+document.querySelectorAll(".scrolly").forEach(sec => {
+  const svg = sec.querySelector("svg.chart"), fn = CH[sec.dataset.chart];
+  let cur = -1;
+  const draw = s => { if (s === cur) return; cur = s; while (svg.firstChild) svg.removeChild(svg.firstChild); try { fn(svg, s); } catch (err) { console.error(sec.dataset.chart, err); } };
+  draw(0);
+  const io = new IntersectionObserver(es => { es.forEach(e => { if (e.isIntersecting) draw(+e.target.dataset.step); }); }, { rootMargin: "-45% 0px -45% 0px" });
+  sec.querySelectorAll(".step").forEach(s => io.observe(s));
+});
+
+/* ---------- contact sheet: open index.html#sheet to see every chart at every step ---------- */
+if (location.hash.startsWith("#sheet")) {
+  const only = location.hash.split("=")[1];
+  const sheet = document.createElement("div"); sheet.style.cssText = "max-width:1000px;margin:20px auto;font-family:var(--sans)";
+  document.querySelectorAll(".scrolly").forEach(sec => {
+    const n = sec.querySelectorAll(".step").length, name = sec.dataset.chart;
+    if (only && !only.split(",").includes(name)) return;
+    for (let i = 0; i < n; i++) {
+      const src = sec.querySelector("svg.chart"), svg = document.createElementNS(NS, "svg");
+      svg.setAttribute("class", "chart"); svg.setAttribute("viewBox", src.getAttribute("viewBox"));
+      const h = document.createElement("div"); h.style.cssText = "margin:26px 0 4px;font-weight:700"; 
+      CH[name](svg, i);
+      h.textContent = name + " step " + i + ": " + document.getElementById(name + "-sub").textContent;
+      sheet.appendChild(h); sheet.appendChild(svg);
+    }
+  });
+  document.querySelector("article").replaceWith(sheet);
+}
+
+/* ---------- source cards ---------- */
+const KIND = { src: "Source", open: "Not yet known", fix: "Correction" };
+const esc = s => s.replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const marginCards = [];
+document.querySelectorAll(".a").forEach((a, i) => {
+  const kind = a.dataset.s ? "src" : a.dataset.open ? "open" : "fix";
+  const card = document.createElement("aside");
+  card.className = "card " + (kind === "src" ? "" : kind);
+  let h = '<span class="k">' + KIND[kind] + "</span>";
+  if (kind === "src") {
+    const c = CARDS[a.dataset.s];
+    if (c.data) h = '<span class="k">Data</span><span class="l">' + esc(c.label) + "</span>";
+    else {
+      if (c.quote) h += '<span class="q">“' + esc(c.quote) + "”</span>";
+      h += '<span class="l">' + esc(c.label) + (c.date ? ", " + esc(c.date) : "") + "</span>";
+    }
+    h += '<span class="links">' + (c.url ? '<a href="' + esc(c.url) + '" rel="noopener">Open source</a>' : "") + (c.archive ? '<a href="' + esc(c.archive) + '" rel="noopener">Archived copy</a>' : "") + '<span class="row">' + esc(a.dataset.s) + "</span></span>";
+  } else h += '<span class="l">' + esc(a.dataset.open || a.dataset.fix) + "</span>";
+  card.innerHTML = h;
+  a.tabIndex = 0; a.setAttribute("role", "button");
+  const host = a.closest("p, li");
+  const inStep = a.closest(".step, figure");
+  if (inStep) { card.classList.add("inline"); host.after(card); }
+  else { const col = a.closest(".col"); col.appendChild(card); marginCards.push({ a, card, col, host }); }
+  const toggle = () => {
+    if (card.classList.contains("inline") || matchMedia("(max-width:980px)").matches) {
+      if (!card.classList.contains("inline") && card.previousElementSibling !== host) host.after(card);
+      card.classList.toggle("show");
+    }
+    else card.scrollIntoView({ block: "nearest", behavior: "smooth" });
+  };
+  a.addEventListener("click", toggle);
+  a.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); toggle(); } });
+  const hot = on => { a.classList.toggle("hot", on); card.classList.toggle("hot", on); };
+  a.addEventListener("mouseenter", () => hot(true)); a.addEventListener("mouseleave", () => hot(false));
+  card.addEventListener("mouseenter", () => hot(true)); card.addEventListener("mouseleave", () => hot(false));
+});
+function layoutCards() {
+  if (matchMedia("(max-width:980px)").matches) { marginCards.forEach(m => m.card.style.top = ""); return; }
+  const bottoms = new Map();
+  marginCards.forEach(m => {
+    if (m.card.parentElement !== m.col) m.col.appendChild(m.card);
+    const cr = m.col.getBoundingClientRect(), ar = m.a.getBoundingClientRect();
+    let top = ar.top - cr.top - 2;
+    const prev = bottoms.get(m.col) || 0;
+    if (top < prev + 12) top = prev + 12;
+    m.card.style.top = top + "px";
+    bottoms.set(m.col, top + m.card.offsetHeight);
+  });
+  marginCards.forEach(m => { const need = bottoms.get(m.col) + 20; if (m.col.offsetHeight < need) m.col.style.minHeight = need + "px"; });
+}
+layoutCards();
+addEventListener("resize", layoutCards);
+addEventListener("load", layoutCards);
+if (document.fonts && document.fonts.ready) document.fonts.ready.then(layoutCards);
+</script>
+</body>
+</html>

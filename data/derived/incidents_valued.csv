@@ -1,0 +1,13 @@
+date,name,isk_bn,reported_usd,usd_per_bn_isk_list_upper_bound,implied_usd_list,reported_over_implied,money_supply_t_isk,share_of_money_supply_pct,isk_source_quality
+2005-04-18,Guiding Hand Social Club vs Ubiqua Seraph,30,16500,,,,,,press
+2006-08-15,EVE Intergalactic Bank,790,29000,,,,,,press (Guinness; day of month unknown)
+2008-10-20,Destructive Influence director theft,200,,,,,,,press
+2009-06-09,EBANK embezzlement,200,5000,42.88,8576,0.58,,,bank chairman estimate; dollars actually cashed out
+2010-09-15,Titans 4 U,850,45000,52.49,44617,1.01,,,press (800 in Engadget; 850 in Carter; day of month unknown)
+2011-08-12,Phaser Inc,1034,51678,47.28,48891,1.06,,,press (Carter gives about 38000 dollars)
+2014-05-15,S2N Citizens,325,,24.25,7881,,742.9,0.044,partisan estimate 250 to 400; midpoint used; day of month unknown
+2015-03-01,Vanguard Frontiers,600,13000,21.90,13138,0.99,797.9,0.075,press (day of month unknown)
+2017-09-11,The Judge vs Circle of Two,1500,10000,13.31,19970,0.50,1067.8,0.140,perpetrator estimate (Kotaku converts to about 20000 dollars)
+2018-09-15,BlueMelon vs Pandemic Legion,5500,,13.50,74262,,1184.6,0.464,notional: prize ships have almost no market; day of month unknown
+2023-03-30,Event Horizon Expeditionaries,2230,22309,11.39,25394,0.88,1706.8,0.131,perpetrator estimate
+2023-11-14,Jay Amazingness vs Goonswarm,4000,,10.35,41383,,2015.5,0.198,unverified: traces to Reddit; day of month approximate
