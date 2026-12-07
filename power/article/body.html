@@ -1,0 +1,524 @@
+<div class="draft"><b>Draft, 7 December 2026. Research input, not advice.</b> Public sources only. Not reviewed by a human. Do not act on it or send it outside the firm before review. Source cards show the ledger row behind each claim and whether it has been re-checked.</div>
+
+<header class="top">
+  <div class="kicker">US power, 2025 to 2030</div>
+  <h1>Where the Lines Cross</h1>
+  <p class="dek">America's largest power grid has now bought less capacity than its own rules require, twice, at a price its own rules would not let rise. Demand, supply and policy each tell a different story about what electricity should cost. This is where they meet, grid by grid.</p>
+  <div class="byline">Twelve chapters, seven charts, two tables. Every highlighted phrase opens the ledger row behind it: the source, its date and edition, and whether an independent pass has re-opened it. Each figure is labelled fact, inference or assumption. Grey highlights mark what is not yet known. Blue marks a correction to a figure that circulates. Research cutoff: 7 December 2026.</div>
+</header>
+
+<article>
+
+<div class="col">
+<div class="sechead"><div class="yr">The question</div><h2>An auction that ran out of room</h2></div>
+
+<p class="lead">On 14 July 2026 the operator of the grid that serves 13 states from New Jersey to Illinois published the result of its yearly capacity auction. Capacity is a promise: a power plant is paid to be available on the worst day, whether or not it runs. The operator, PJM, was buying promises for the twelve months from June 2028. The price came in at <span class="a" data-s="E-028">$325 for each megawatt for each day</span>. Two years earlier the same product cost <span class="a" data-s="E-024">$28.92</span>.</p>
+
+<p>The price did not stop at $325 because buyers and sellers agreed there. It stopped because <span class="a" data-s="E-029">$325 was the cap</span>, a ceiling negotiated with a state governor and approved by the federal regulator. At that ceiling, PJM came up <span class="a" data-s="E-032">6,831 megawatts short</span> of the amount its reliability rule calls for. It was the second shortfall in a row. PJM later ran the auction again on paper with the cap removed. The simulated price was <span class="a" data-s="E-036">$554.72</span>.</p>
+
+<p>That gap is this article's subject. Three things decide what power costs in any region. The first is physics: which plants can run, at what cost, in which hours. The second is timing: what can be built or connected, and by when. The third is policy: who is allowed to pay what. When the three agree, the price is easy to explain. In PJM in 2026 they do not agree. Physics and timing say $555. Policy says $325.</p>
+
+<p>The working hypothesis is this. Through 2030 the shortage in most of the country is firm capacity at the peak, not energy across the year. Firm capacity means plants that can be counted on in the tightest hour. If that is right, the price signal lands first in capacity payments and in scarcity pricing, and policy decides how much of it reaches energy prices and bills. Chapter 11 sets out the evidence against it at the same length as the evidence for it.</p>
+
+<p>This is a high-level view. There is no hourly simulation behind it. The arithmetic is in tables a reader can check by hand, and each region gets a direction and a range, not a point forecast.</p>
+
+<div class="sechead"><div class="yr">Chapter 1</div><h2>There is no such thing as "the power price"</h2></div>
+
+<p class="lead">The United States has no single market for electricity. It has seven organised markets and two large regions with no market at all. "The price" means something different in each.</p>
+
+<p><strong>Energy-only: ERCOT.</strong> The Texas grid pays plants only for the energy they produce. There is no capacity payment. Investors are meant to be drawn by rare hours of very high prices. The ceiling on those hours was $5,000 per megawatt-hour until <span class="a fix" data-fix="The ERCOT price cap is widely quoted as $5,000 per megawatt-hour. Since 5 December 2025, when ERCOT changed how it prices reserves, the real-time system-wide offer cap has been $2,000. Ledger row E-061.">December 2025, when it fell to $2,000</span>.</p>
+
+<p><strong>Energy plus capacity: PJM, MISO, NYISO, ISO-NE.</strong> These grids run an energy market and a separate capacity auction. A megawatt-hour is one megawatt delivered for one hour. A megawatt-day of capacity is one megawatt standing ready for one day. In PJM in 2024 capacity was <span class="a" data-s="E-011">$3.61 of a $55.52 bill</span> per megawatt-hour. In the first ten months of 2026 it was <span class="a" data-s="E-015">$19.79 of $111.60</span>.</p>
+
+<p><strong>Energy plus private contracts: CAISO.</strong> California runs an energy market. Capacity, which the state calls resource adequacy, is bought in private contracts under a state rule. Those prices are mostly not public. <span class="a open" data-open="No public series of California resource adequacy contract prices was retrieved. The state regulator's report could not be opened. Only the grid operator's backstop reference price is in the ledger (E-072).">This article could not retrieve them.</span></p>
+
+<p><strong>Regulated cost of service: the Southeast and most of the non-California West.</strong> Here a utility owns the plants and a state commission sets rates to cover their cost plus a return. There is no wholesale price to chart. The question becomes who pays for new plants: the new customer or everyone.</p>
+
+<div class="sechead"><div class="yr">Chapter 2</div><h2>Demand: three numbers that do not match</h2></div>
+
+<p class="lead">The demand story is told with three different numbers. One comes from the chips. One comes from utilities. One comes from the meter. They differ by a factor of a hundred.</p>
+
+<p><strong>The chips.</strong> No maker of AI accelerators, the processors that train and run AI models, publishes how many it ships. So the chain starts from revenue. Nvidia reported <span class="a" data-s="A1-003">$107.6 billion of data-center revenue in one quarter</span> of 2026. Each step from there to the grid is an assumption, stated once, with a low and a high.</p>
+</div>
+
+<div class="tbl">
+  <div class="ft">From chip revenue to grid load, 2026: the arithmetic</div>
+  <div class="fs">Base case, with the range for each step. Multiply down the column.</div>
+  <table>
+    <tr><th>Step</th><th class="n">Low</th><th class="n">Base</th><th class="n">High</th><th>Label</th><th>Ledger</th></tr>
+    <tr><td>Nvidia data-center revenue, fiscal year to January 2027, $ billion</td><td class="n">370</td><td class="n">390</td><td class="n">410</td><td><span class="tag inf">inference</span> three quarters reported, one guided</td><td><span class="a" data-s="A1-034">A1-034</span></td></tr>
+    <tr><td>Nvidia revenue per gigawatt of AI facility, $ billion</td><td class="n">22</td><td class="n">25</td><td class="n">30</td><td><span class="tag asm">assumption</span> from press reports of management remarks</td><td><span class="a" data-s="A1-035">A1-035</span></td></tr>
+    <tr><td>All makers, as a multiple of Nvidia</td><td class="n">1.15</td><td class="n">1.25</td><td class="n">1.4</td><td><span class="tag asm">assumption</span></td><td><span class="a" data-s="A1-036">A1-036</span></td></tr>
+    <tr><td>= Gigawatts shipped worldwide (390 / 25 x 1.25)</td><td class="n">14.2</td><td class="n">19.5</td><td class="n">26.1</td><td><span class="tag inf">inference</span> includes servers and cooling</td><td><span class="a" data-s="A1-037">A1-037</span></td></tr>
+    <tr><td>Share sited in the United States</td><td class="n">45%</td><td class="n">55%</td><td class="n">65%</td><td><span class="tag asm">assumption</span></td><td><span class="a" data-s="A1-042">A1-042</span></td></tr>
+    <tr><td>Lag from shipment to drawing power, months</td><td class="n">3</td><td class="n">6</td><td class="n">12</td><td><span class="tag asm">assumption</span> no measure exists</td><td><span class="a" data-s="A1-043">A1-043</span></td></tr>
+    <tr class="sum"><td>= US gigawatts energized in 2026</td><td class="n">5.2</td><td class="n">8.3</td><td class="n">13.1</td><td><span class="tag inf">inference</span></td><td><span class="a" data-s="A1-044">A1-044</span></td></tr>
+    <tr class="sum"><td>= US gigawatts added, 2024 to 2030</td><td class="n">31</td><td class="n">66</td><td class="n">130</td><td><span class="tag inf">inference</span> revenue after 2026 is assumed</td><td><span class="a" data-s="A1-101">A1-101</span></td></tr>
+  </table>
+  <div class="fig-f">The low and high compound the extremes of every step, so the range is wider than any single uncertainty. Watts per chip, server overhead and cooling overhead are folded into revenue per gigawatt; the ledger carries them separately. Data: <code>power/data/ledgers/demand_chain.csv</code>.</div>
+</div>
+
+<div class="col">
+<p>The chain's base case, converted to energy and added to the 2023 starting point, lands near 550 terawatt-hours a year for US data centers in 2030. A terawatt-hour is a billion kilowatt-hours. The national laboratory that tracks this, Lawrence Berkeley, puts 2030 at <span class="a" data-s="A1-118">649, in a range of 521 to 843</span>. The International Energy Agency's figure <span class="a" data-s="A1-120">implies roughly 425</span>. The chain sits between them. That is a cross-check, not a confirmation: all three lean on the same vendor guidance.</p>
+
+<p><strong>The utilities.</strong> Utilities count requests. In Texas, requests from large customers to connect reached <span class="a" data-s="A2D042">474 gigawatts by July 2026</span>, about nine-tenths of it data centers. The record demand of the whole Texas grid is 91. Dominion Energy, the utility under northern Virginia's data-center cluster, reports <span class="a" data-s="A1-115">54.9 gigawatts at some stage of contracting</span>, of which the company is reported to count 12.2 as signed. <span class="a open" data-open="The 54.9 gigawatt total was confirmed in the source. The 12.2 gigawatt signed sub-figure was not found in the article the verification pass opened.">The sub-figure was not confirmed.</span> Southern Company reports <span class="a" data-s="A1-116">17 to 21 gigawatts signed</span>.</p>
+
+<p><strong>The meter.</strong> Texas publishes what has happened to approved projects. In June 2026, <span class="a" data-s="A1-004">8,926 megawatts of large load had approval to energize</span>. Of that, <span class="a" data-s="A1-104">3,966 megawatts was observed drawing power</span>: 44%. Southern has a little over <span class="a" data-s="A1-117">1.2 gigawatts of data-center load on its system</span> against the 17 or more it has signed. <span class="a open" data-open="No national series of data-center load actually connected exists. Dominion's connected megawatts for 2025 and 2026 were not found. The chart shows the few utilities that publish a figure.">No national count of connected load exists.</span></p>
+</div>
+
+<section class="scrolly" data-chart="demand">
+  <figure>
+    <div class="fig-h"><div class="ft">Utilities have been asked for ten times what the chips imply, and have connected a tenth of it</div><div class="fs" id="demand-sub"></div></div>
+    <svg class="chart" viewBox="0 0 1000 500" role="img" aria-label="Dot chart comparing implied, requested and connected data-center load in gigawatts"></svg>
+    <div class="fig-f">Log scale: each gridline is about three times the last. The three groups do not measure the same thing: the first is a national estimate, the second and third are single utilities or grids. Data: <code>demand_chain.csv</code>, <code>demand.csv</code>.</div>
+  </figure>
+  <div class="steps">
+    <div class="step" data-step="0"><p><strong>The chips.</strong> Revenue implies about 16 gigawatts of new US data-center power by the end of 2026 and about 66 by 2030. The range for 2030 runs from 31 to 130.</p></div>
+    <div class="step" data-step="1"><p><strong>The requests.</strong> One Texas queue is seven times the chip figure for the whole country in 2030. Developers file the same project with several utilities. A request costs little.</p></div>
+    <div class="step right" data-step="2"><p><strong>The meter.</strong> Texas has approved 8.9 gigawatts and sees under 4 drawing power. Signed contracts are real, but they ramp over years.</p></div>
+  </div>
+</section>
+
+<div class="col">
+<p>Grid operators know the requests are inflated, and they discount them. This is the haircut. ERCOT's 2025 forecast counted data-center requests at <span class="a" data-s="A2D049">49.8% of what utilities reported</span> and pushed each one back 180 days. PJM's 2026 forecast <span class="a" data-s="A2D053">set non-firm data-center load to zero before 2030 and halved it after</span>. In one Pennsylvania utility zone PJM <span class="a" data-s="A2D054">cut requests by 65% to more than 80%</span>.</p>
+
+<p>Forecasts are claims, and the claims have moved. Each January PJM publishes its expected summer peak, the single highest hour of demand. For the year 2030 the 2022 edition said <span class="a" data-s="A2V006">153.8 gigawatts</span>. The 2025 edition said <span class="a" data-s="A2V024">183.9</span>. The 2026 edition is the first to trim the near years, and it leaves 2030 at <span class="a" data-s="A2V029">183.0</span>.</p>
+</div>
+
+<section class="scrolly" data-chart="vint">
+  <figure>
+    <div class="fig-h"><div class="ft">PJM's forecast for 2030 rose 30 gigawatts in four editions</div><div class="fs" id="vint-sub"></div></div>
+    <svg class="chart" viewBox="0 0 1000 500" role="img" aria-label="Line chart of PJM summer peak forecasts by edition, 2022 to 2026, against actual peaks"></svg>
+    <div class="fig-f">Summer peak under normal weather, as published each January. Actual peaks are shown as measured and adjusted to normal weather. Data: <code>forecast_vintages.csv</code>. MISO and SPP are not drawn: no year-by-year forecast table was retrieved for either.</div>
+  </figure>
+  <div class="steps">
+    <div class="step" data-step="0"><p><strong>2022 edition.</strong> PJM expects almost no growth: 151 gigawatts in 2025, 154 in 2030.</p></div>
+    <div class="step" data-step="1"><p><strong>2023 and 2024.</strong> Data-center requests in Virginia and Ohio enter the forecast. 2030 rises to 168.</p></div>
+    <div class="step" data-step="2"><p><strong>2025.</strong> 2030 jumps to 184. The actual peak that summer is 160.7, above every edition. Adjusted for the heat it is 153.5, right on the forecast.</p></div>
+    <div class="step" data-step="3"><p><strong>2026.</strong> PJM starts asking for firm commitments. The forecast for 2026 to 2029 falls by 3 to 5 gigawatts. 2030 does not. The load has been moved later, not removed.</p></div>
+    <div class="step right" data-step="4"><p><strong>Texas.</strong> The same year, five answers. ERCOT's base case without new large customers is 107 gigawatts. What utilities report is 320. The record is 91.</p></div>
+  </div>
+</section>
+
+<div class="col">
+<p>The record of these forecasts cuts both ways. PJM's actual peak in 2025 beat its same-year forecast by <span class="a" data-s="A2D062">4.3%</span>, but the excess was weather. ERCOT has missed low two years running: the 2026 record of 91.1 gigawatts was <span class="a" data-s="A2D065">3.7% under the adjusted forecast and 19% under the utility-reported one</span>.</p>
+
+<p>Data centers are not all of it. PJM adds <span class="a" data-s="A2D057">about 2.5 gigawatts for electric vehicles</span> by 2030. ERCOT's base case, with no new large customers at all, still <span class="a" data-s="A2D048">grows 9 gigawatts from 2026 to 2030</span>. But in every forecast examined, large load is what separates the low case from the high one.</p>
+
+<div class="sechead"><div class="yr">Chapter 3</div><h2>Supply: plenty is being built, little of it counts at the peak</h2></div>
+
+<p class="lead">The country is adding power plants at a record pace. In 2025 it added <span class="a" data-s="B1-001">53 gigawatts</span>, the most in two decades. Developers told the government they planned <span class="a" data-s="B1-006">86 gigawatts for 2026</span>.</p>
+
+<p>The mix is the issue. Of the 86, <span class="a" data-s="B1-007">43.4 is solar</span>, <span class="a" data-s="B1-008">24 is batteries</span> and <span class="a" data-s="B1-009">11.8 is wind</span>. <span class="a" data-s="B1-010">Gas is 6.3</span>. Gigawatts on a nameplate are not gigawatts at seven in the evening in January. Grid operators now rate each kind of plant by what it can be expected to deliver in the hours of greatest risk. The rating is called accreditation.</p>
+</div>
+
+<div class="tbl">
+  <div class="ft">What a gigawatt counts for: PJM's ratings for 2028/29</div>
+  <div class="fs">Share of installed capacity that counts toward the reliability requirement.</div>
+  <table>
+    <tr><th>Technology</th><th class="n">Counts as</th><th>So 10 gigawatts installed is worth</th><th>Ledger</th></tr>
+    <tr><td>Nuclear</td><td class="n">96%</td><td>9.6 GW</td><td><span class="a" data-s="B2-184">B2-184</span></td></tr>
+    <tr><td>Coal</td><td class="n">85%</td><td>8.5 GW</td><td><span class="a" data-s="B2-185">B2-185</span></td></tr>
+    <tr><td>Gas, combined cycle (the efficient kind that runs most hours)</td><td class="n">78%</td><td>7.8 GW</td><td><span class="a" data-s="B2-186">B2-186</span></td></tr>
+    <tr><td>Gas, combustion turbine (the peaking kind)</td><td class="n">67%</td><td>6.7 GW</td><td><span class="a" data-s="B2-187">B2-187</span></td></tr>
+    <tr><td>Battery, four hours</td><td class="n">59%</td><td>5.9 GW</td><td><span class="a" data-s="B2-179">B2-179</span></td></tr>
+    <tr><td>Onshore wind</td><td class="n">34%</td><td>3.4 GW</td><td><span class="a" data-s="B2-175">B2-175</span></td></tr>
+    <tr><td>Solar, tracking</td><td class="n">10%</td><td>1.0 GW</td><td><span class="a" data-s="B2-178">B2-178</span></td></tr>
+  </table>
+  <div class="fig-f">All rows are facts from PJM's published class ratings. MISO rates by season: solar counts <span class="a" data-s="B2-194">40% in summer and 2% in winter</span>. Data: <code>supply_firm.csv</code>.</div>
+</div>
+
+<div class="col">
+<p>MISO, the grid of the Midwest and the lower Mississippi, shows the effect in one line. Its planned additions for 2026 are <span class="a" data-s="B1-079">14.7 gigawatts on the nameplate and 8.0 after accreditation</span>.</p>
+
+<p><strong>The queue.</strong> A plant cannot connect until the grid operator studies it. The line of projects waiting is the interconnection queue. At the end of 2025 it held <span class="a" data-s="B2-001">2,061 gigawatts</span>, more than the whole existing fleet of <span class="a" data-s="B1-049">1,324</span>. History says most of it will not be built: of capacity that applied between 2000 and 2020, <span class="a" data-s="B2-154">13% is operating</span>. Projects finished in 2025 had waited a median of <span class="a" data-s="B2-005">about five years</span>. <span class="a open" data-open="The verification pass opened the Lawrence Berkeley queue report and could not find the 61-month figure in its text; it may sit in a chart. Treat the five-year median as partly checked.">That figure is only partly checked.</span> A further <span class="a" data-s="B2-162">549 gigawatts has a connection agreement and is not built</span>.</p>
+
+<p><strong>The turbines.</strong> Gas plants need gas turbines, and three companies make most of the large ones. GE Vernova reports <span class="a" data-s="B2-202">122 gigawatts of orders and reserved slots</span>. A study for the Texas grid in 2026 found that a turbine ordered now would be <span class="a" data-s="C-092">running in 2032 or later</span>.</p>
+
+<p><strong>The retirements.</strong> The other side of the ledger is moving the opposite way. At the start of 2025 owners planned to retire <span class="a" data-s="B1-023">12.3 gigawatts</span>. They retired <span class="a" data-s="B1-024">4.6</span>, the least since 2008. Some of that was choice. Some was the federal government, which has used an emergency power to order <span class="a" data-s="B1-029">about 3.2 gigawatts of coal</span> to stay open. Old plants staying is the fastest supply there is.</p>
+</div>
+
+<section class="scrolly" data-chart="gap">
+  <figure>
+    <div class="fig-h"><div class="ft">The cushion over peak demand falls below the needed level in PJM by 2029 and in MISO by 2030</div><div class="fs" id="gap-sub"></div></div>
+    <svg class="chart" viewBox="0 0 1000 500" role="img" aria-label="Line chart of expected and reference reserve margins for PJM and MISO, 2026 to 2030"></svg>
+    <div class="fig-f">Source: the North American reliability regulator's 2025 long-term assessment. The reserve margin is expected supply minus peak demand, as a share of peak demand. The brief for this piece asked for firm additions minus retirements against peak growth by region and year. That chart is not drawn: retirements and additions by region for 2027 to 2030 were not found in a primary source. The margin is the same quantity after the operator has done the netting. ERCOT and CAISO are discussed in their chapters; their published margins use different bases. Data: <code>supply_firm.csv</code>, <code>prices.csv</code>.</div>
+  </figure>
+  <div class="steps">
+    <div class="step" data-step="0"><p><strong>PJM.</strong> Expected margin: 29.7% in 2026, 13.9% in 2030. The level needed rises the other way, to 26.3%, because winter risk is growing. The lines cross between 2028 and 2029.</p></div>
+    <div class="step" data-step="1"><p><strong>MISO.</strong> 11.0% falling to 4.3%, against 8.5% needed. The regulator notes that MISO's fast-tracked plants are not counted and <span class="a" data-s="B2-138">would remove the shortfall if delivered</span>.</p></div>
+    <div class="step right" data-step="2"><p><strong>Already here.</strong> PJM's auction measures the gap directly. It bought 6.5 gigawatts less than required for 2027/28 and 6.8 less for 2028/29.</p></div>
+  </div>
+</section>
+
+<div class="col">
+<div class="sechead"><div class="yr">Chapter 4</div><h2>The cost of new supply</h2></div>
+
+<p class="lead">A power market stacks its plants from cheapest to dearest to run. This is the merit order. The price in any hour is set by the last plant needed. So two costs matter: what it costs to run the plants that exist, and what it costs to build one that does not.</p>
+
+<p><strong>The fuel assumption, stated once.</strong> Everything below assumes natural gas at the main US pricing point, Henry Hub, holds at <span class="a" data-s="C-021">$3.50 per million British thermal units in 2026 dollars</span>. The 2026 average is about <span class="a" data-s="C-008">$3.37</span>. The government's forecast for 2027 is <span class="a" data-s="C-009">$2.88</span>, so the assumption leans slightly high. The one sensitivity: a typical gas plant burns <span class="a" data-s="C-023">7.5 million units per megawatt-hour</span>, so each dollar on gas moves its running cost by $7.50.</p>
+</div>
+
+<div class="tbl">
+  <div class="ft">Running an old plant against building a new one</div>
+  <div class="fs">Dollars per megawatt-hour. Running cost = heat rate x fuel price + variable upkeep.</div>
+  <table>
+    <tr><th>Plant</th><th>Arithmetic</th><th class="n">$ per MWh</th><th>Label</th><th>Ledger</th></tr>
+    <tr><td>Nuclear, existing, running cost</td><td>10.4 x $0.65 to $0.85 fuel + $3.50 to $6</td><td class="n">10 to 15</td><td><span class="tag inf">inference</span></td><td><span class="a" data-s="C-034">C-034</span></td></tr>
+    <tr><td>Gas combined cycle, existing, running cost</td><td>7.535 x $3.50 + about $2</td><td class="n">25 to 30</td><td><span class="tag inf">inference</span></td><td><span class="a" data-s="C-031">C-031</span></td></tr>
+    <tr><td>Coal, existing, running cost</td><td>10.04 x $1.90 to $2.40 + upkeep</td><td class="n">22 to 45</td><td><span class="tag inf">inference</span></td><td><span class="a" data-s="C-033">C-033</span></td></tr>
+    <tr><td>Gas peaking turbine, existing, running cost</td><td>10.975 x $3.50 + about $5</td><td class="n">38 to 54</td><td><span class="tag inf">inference</span></td><td><span class="a" data-s="C-032">C-032</span></td></tr>
+    <tr class="sum"><td>Gas combined cycle, new, all costs</td><td>$757 per MW-day x 365 = $276 per kW-year; spread over 60% of the hours = $53; + $26 to run</td><td class="n">65 to 105</td><td><span class="tag inf">inference</span> from PJM's cost study</td><td><span class="a" data-s="C-109">C-109</span></td></tr>
+    <tr><td>Same plant at build costs reported in 2026</td><td>capital part scaled from $1,363 to $2,500 per kW</td><td class="n">about 113</td><td><span class="tag inf">inference</span> illustrative</td><td><span class="a" data-s="C-111">C-111</span></td></tr>
+  </table>
+  <div class="fig-f">The new-plant range runs from 80% of hours (low) to 40% (high). Data: <code>cost.csv</code>.</div>
+</div>
+
+<div class="col">
+<p>The last two rows are where the uncertainty sits. PJM's consultants put a new combined-cycle plant at <span class="a" data-s="C-051">$1,354 to $1,579 per kilowatt</span> in August 2025. Trade and press reports of actual 2026 projects run from <span class="a" data-s="C-104">$2,157 to $3,000</span>. A draft study for the Texas grid found the cost of a large peaking turbine had <span class="a" data-s="C-091">doubled, from $918 to $1,853 per kilowatt, in two and a half years</span>.</p>
+
+<p>Wind and solar are cheaper per megawatt-hour, and their tax credits are ending. Projects had to <span class="a" data-s="F1-029">begin construction by 4 July 2026 or be in service by the end of 2027</span>. One industry benchmark puts solar at <span class="a" data-s="C-080">$40 to $98 without the credit</span> against <span class="a" data-s="C-086">$27 to $83 with it</span>. Batteries and nuclear keep their credits.</p>
+</div>
+
+<section class="scrolly" data-chart="need">
+  <figure>
+    <div class="fig-h"><div class="ft">The market pays for running old plants. A new one needs two to three times that.</div><div class="fs" id="need-sub"></div></div>
+    <svg class="chart" viewBox="0 0 1000 500" role="img" aria-label="Range chart comparing existing plant running costs, PJM market prices and the all-in cost of new gas plants"></svg>
+    <div class="fig-f">PJM only. Solar with storage, nuclear uprates and restarts are in the cost ledger but not drawn: no cost for a nuclear uprate was found in a primary source, and restart costs are single company estimates. Data: <code>cost.csv</code>, <code>prices.csv</code>, <code>policy_federal_pjm.csv</code>.</div>
+  </figure>
+  <div class="steps">
+    <div class="step" data-step="0"><p><strong>Energy.</strong> In 2024 PJM's energy price sat just above the running cost of a gas plant. By 2026 energy plus capacity reached about $91, inside the range a new plant needs. On this measure the PJM market is now paying new-build prices.</p></div>
+    <div class="step right" data-step="1"><p><strong>Capacity.</strong> A new gas plant's gross cost is $757 a megawatt-day before it earns anything selling energy. The cap is $325. PJM's proposed backstop purchase would pay up to $555.</p></div>
+  </div>
+</section>
+
+<div class="col">
+<p>Before the regions, the record. The next chart is what wholesale power has cost since 2019 in the three markets with a usable series. It is also the test: 2025 and 2026 are outcomes, and any method has to explain them.</p>
+</div>
+
+<section class="scrolly" data-chart="prices">
+  <figure>
+    <div class="fig-h"><div class="ft">Prices so far: PJM broke away from the pack in 2025</div><div class="fs" id="prices-sub"></div></div>
+    <svg class="chart" viewBox="0 0 1000 500" role="img" aria-label="Charts of wholesale energy prices, PJM capacity prices, PJM all-in cost and ERCOT peaker margins"></svg>
+    <div class="fig-f">Energy: PJM real-time load-weighted average, 2026 is day-ahead for January to October; ERCOT real-time, with 2019, 2025 and 2026 not retrieved from a primary table; CAISO day-ahead cost per megawatt-hour of load. MISO, SPP, NYISO and ISO-NE yearly energy averages were not collected. Forward prices are not charted: no open exchange settlement series was found. Data: <code>prices.csv</code>, <code>cost.csv</code>.</div>
+  </figure>
+  <div class="steps">
+    <div class="step" data-step="0"><p><strong>Energy.</strong> All three follow gas up in 2022 and down in 2023. Then PJM rises 50% in 2025 and again in 2026, while California keeps falling.</p></div>
+    <div class="step" data-step="1"><p><strong>PJM capacity.</strong> $29, then $270, then three auctions at the cap. Without the cap PJM's own simulation gives $389, $530 and $555.</p></div>
+    <div class="step" data-step="2"><p><strong>The whole PJM bill.</strong> $55.52, $82.67, $111.60. It doubled in two years. Capacity went from $3.61 to $19.79 of it.</p></div>
+    <div class="step right" data-step="3"><p><strong>ERCOT.</strong> The method test. In 2025 and 2026 demand rose and what a peaker earned fell. A method that reads tightness from demand alone gets Texas wrong.</p></div>
+  </div>
+</section>
+
+<div class="col">
+<div class="sechead"><div class="yr">Chapter 5</div><h2>PJM: the price the rules will not allow</h2></div>
+<div class="means"><b>What "the price" means here</b>Energy, set hourly, plus capacity, set by auction three years or less ahead. Both reach bills.</div>
+
+<p class="lead"><strong>Physics.</strong> PJM has about <span class="a" data-s="B1-058">184 gigawatts installed</span>, nearly half of it gas. Rated for the hours of risk, the fleet is worth roughly 141. The peak in July 2026 was <span class="a" data-s="D-015">about 162</span>.</p>
+</div>
+
+<section class="scrolly" data-chart="stack">
+  <figure>
+    <div class="fig-h"><div class="ft">In PJM the peak already runs off the end of the supply stack</div><div class="fs" id="stack-sub"></div></div>
+    <svg class="chart" viewBox="0 0 1000 500" role="img" aria-label="Merit order chart for PJM with demand bands for an average hour, the 2026 peak and the 2030 peak"></svg>
+    <div class="fig-f">Stylized, and an inference throughout. Block width: installed capacity (market monitor, end 2025) times PJM's availability rating for 2028/29; hydro is assumed at 75%. Block height: running cost at $3.50 gas. Imports, demand response and plants above their rating are left out, which is why the real grid met a peak the chart cannot. The split of gas into combined cycle and turbines comes from an unopened PJM document and is labelled assumption. No retirements are subtracted for 2030. Stacks for ERCOT, MISO and CAISO are not drawn: no primary source gave their fleets by fuel with gas split by type. Data: <code>supply.csv</code>, <code>supply_firm.csv</code>, <code>cost.csv</code>, <code>demand.csv</code>.</div>
+  </figure>
+  <div class="steps">
+    <div class="step" data-step="0"><p><strong>An ordinary hour.</strong> Average demand in 2026 is about 98 gigawatts. The line crosses where gas and coal plants compete. The price is the cost of running one of them: $22 to $45.</p></div>
+    <div class="step" data-step="1"><p><strong>2 July 2026.</strong> Peak demand under normal weather would have been 157 gigawatts. It was 166 before demand response. The rated stack ends near 141.</p></div>
+    <div class="step" data-step="2"><p><strong>2030.</strong> Add the 9 gigawatts PJM fast-tracked. The forecast peak is 183, in a range from 149, if no large customers arrive, to 193.</p></div>
+    <div class="step right" data-step="3"><p><strong>If new plants must fill it.</strong> The gap is about 33 gigawatts at the base forecast. Plants that fill it need $65 to $105 for every megawatt-hour, in energy and capacity together.</p></div>
+  </div>
+</section>
+
+<div class="col">
+<p>The hot day confirms the chart. On 2 July PJM <span class="a" data-s="D-017">called on about 6 gigawatts of demand response</span>, customers paid to switch off. Plants with no capacity contract <span class="a" data-s="D-020">supplied another 6.3</span>. <span class="a" data-s="D-016">Forced outages ran at 18 to 19 gigawatts</span>. Prices <span class="a" data-s="D-018">averaged $268 to $396</span> across three days. The tightest moment was not the peak at 5:50 pm but <span class="a" data-s="D-019">7:25 pm</span>, after solar had faded. Winter was as tight: ten January days <span class="a" data-s="D-044">averaged 125.6 gigawatts</span>, more than any ten days in any season before.</p>
+
+<p><strong>Timing.</strong> PJM's one-time fast track selected <span class="a" data-s="B2-006">9.4 gigawatts of accredited capacity</span>, mostly gas, most of it due by 2030. By the end of 2025 <span class="a" data-s="B2-166">about 8 gigawatts on the nameplate was still active</span> of 11.8 selected. In the July auction, at the highest price the rules allow, <span class="a" data-s="B2-170">525 megawatts of new plant cleared</span>. For 2029/30 the requirement rises again, to <span class="a" data-s="B2-173">158.4 gigawatts</span>.</p>
+
+<p><strong>Policy.</strong> This is where the story lives. The cap and a matching floor were first set for two auctions. In April 2026 the federal regulator, FERC, <span class="a" data-s="F1-002">accepted an extension to two more</span>, through the delivery year that ends in May 2030. <span class="a fix" data-fix="The collar is often described as ending with the 2027/28 auction. FERC accepted an extension on 28 April 2026 covering 2028/29 and 2029/30. The cap for 2029/30 is $337.83 and the floor $181.91. Ledger rows F1-002, E-041, E-042.">The collar did not end in 2027/28.</span> The next auction closes on <span class="a" data-s="F1-004">15 December 2026</span>, eight days after this is written.</p>
+
+<p>A capped price leaves a shortfall that someone must fill. PJM's answer is a one-time backstop purchase with contracts of up to 15 years. FERC <span class="a" data-s="F1-008">accepted the filing in September 2026 and suspended it until 28 February 2027, subject to refund</span>. The filing carries an offer cap of $555. Who pays is undecided. In October FERC <span class="a" data-s="F1-009">accepted PJM's definition of a large load, 50 megawatts and up, and rejected its plan to curtail large loads that arrive without their own capacity</span>.</p>
+
+<p>States moved on their own. Virginia created a rate class for customers of 25 megawatts or more with <span class="a" data-s="F1-035">14-year contracts and minimum payments</span>. Ohio requires new data centers to <span class="a" data-s="F1-036">pay for at least 85% of the capacity they reserve</span>. These rules do not change the wholesale price. They change who carries it. The market monitor estimates that data-center load in the capacity market <span class="a" data-s="E-016">added about $9.94 per megawatt-hour</span> to everyone's cost in 2026.</p>
+</div>
+
+<div class="sides">
+  <div><h3>The case for higher prices</h3><ul>
+    <li>Two auctions short at the cap. The uncapped simulation rose each year: $389, $530, $555.</li>
+    <li>No collar is approved past 2029/30. The first uncapped auction would price delivery from June 2030.</li>
+    <li>New plants need $65 to $105 all-in and the turbines are sold out for years.</li>
+    <li>The reliability requirement and the winter risk both keep rising.</li>
+  </ul></div>
+  <div class="lower"><h3>The case for lower prices</h3><ul>
+    <li>The cap holds capacity at or below about $338 through May 2030 by rule.</li>
+    <li>PJM's 2026 forecast cut 2026 to 2029. Without large-load additions the 2030 peak is 149, below today's.</li>
+    <li>A consultant's review for PJM finds <span class="a" data-s="A1-108">about 11.5 gigawatts of data-center demand may not be served by 2030</span> if reliability limits bind. Load that cannot connect does not bid.</li>
+    <li>Gas at the government's 2027 forecast of $2.88 takes about $5 off the energy price.</li>
+  </ul></div>
+</div>
+
+<div class="col">
+<div class="sechead"><div class="yr">Chapter 6</div><h2>ERCOT: record demand, falling prices</h2></div>
+<div class="means"><b>What "the price" means here</b>Energy only. No capacity payment. Scarcity is supposed to show up as price spikes.</div>
+
+<p class="lead">Texas is the test of the hypothesis from the other side. Demand set a record of <span class="a" data-s="D-001">91.1 gigawatts on 22 July 2026</span>, 6.5% above the old one. The highest price that day was <span class="a" data-s="D-009">$378</span>. On the previous record day, in August 2024, the price <span class="a" data-s="D-010">hit the $5,000 cap</span>.</p>
+
+<p><strong>Physics.</strong> The reason is on the supply side. ERCOT now has <span class="a" data-s="B1-072">42.5 gigawatts of solar</span>, <span class="a" data-s="B1-071">41.2 of wind</span> and <span class="a" data-s="B1-073">22.1 of batteries</span>. Solar covers the afternoon. Batteries cover the first hours after sunset: their record output rose from <span class="a" data-s="D-051">9.7 to 13.3 gigawatts in eight months</span>. A further 3.8 gigawatts of demand, mostly cryptocurrency miners, <span class="a" data-s="D-003">switched off at the peak</span>.</p>
+
+<p>The stress has moved later. The hardest hour is no longer the demand peak but the peak in net load, demand minus wind and solar. That record, <span class="a" data-s="D-004">75.7 gigawatts</span>, came around 8 pm on the same July day. ERCOT reports batteries <span class="a" data-s="D-011">running low by late evening</span> through the summer.</p>
+</div>
+
+<section class="scrolly" data-chart="hour">
+  <figure>
+    <div class="fig-h"><div class="ft">The hour that strains each grid is no longer the hour of highest demand</div><div class="fs" id="hour-sub"></div></div>
+    <svg class="chart" viewBox="0 0 1000 500" role="img" aria-label="Dot chart of demand, net demand, renewable output and outages under representative conditions for four grids"></svg>
+    <div class="fig-f">Real days and records from 2024 to 2026, not a simulation. No condition has a full same-hour set of demand, wind, solar, batteries and outages, so the crossing in each condition is described, not computed. Missing: wind and solar at the PJM and MISO peak hours; California in winter. Data: <code>shape.csv</code>.</div>
+  </figure>
+  <div class="steps">
+    <div class="step" data-step="0"><p><strong>ERCOT.</strong> Record demand of 91 gigawatts at 6 pm. Two hours later 76 must come from gas, coal, nuclear and batteries. In winter the same test comes at dawn, with no solar at all.</p></div>
+    <div class="step" data-step="1"><p><strong>CAISO.</strong> At spring midday solar and wind exceed demand and the price is near zero. Three hours later net demand has climbed 25 gigawatts. Batteries are the bridge.</p></div>
+    <div class="step" data-step="2"><p><strong>PJM.</strong> In July 2026, 18 gigawatts of plant was broken at the peak. In January the same amount was broken for ten days, and wind averaged under 4.</p></div>
+    <div class="step right" data-step="3"><p><strong>MISO.</strong> Summer peak: 121.5 gigawatts, 16 of it met by solar, no emergency. January: 105, wind at 3 where it had been 20 two winters earlier, and a second-level emergency.</p></div>
+  </div>
+</section>
+
+<div class="col">
+<p>For owners of gas plants the result is thin. The market monitor tracks what a peaking plant earns above its running cost. To mid-August that margin was <span class="a" data-s="E-056">$63,822 per megawatt in 2024</span>, <span class="a" data-s="E-057">$46,472 in 2025</span> and <span class="a" data-s="E-058">$43,111 in 2026</span>. The draft study says a new turbine needs <span class="a" data-s="C-090">$290,000 a year</span>. The extra payment ERCOT adds when reserves run short averaged <span class="a" data-s="E-055">two cents per megawatt-hour in 2025</span>.</p>
+
+<p><strong>Timing.</strong> Texas connects new plants faster than any other grid, which is why the solar and batteries arrived. Gas is slower. A state loan fund for gas plants had <span class="a" data-s="F2-005">finalized nine loans by October 2026</span>. ERCOT's December 2025 outlook put the reserve margin at <span class="a" data-s="B2-029">18.3% for summer 2026</span>, falling each year and <span class="a" data-s="B2-030">turning negative in 2028</span>. <span class="a open" data-open="ERCOT's year-by-year reserve margins were not retrieved from the report itself; the direction comes from a press account. No 2026 edition of the report was found. The continental reliability regulator shows ERCOT near 30% on a different counting basis.">The yearly values were not retrieved.</span> That outlook rests on the load forecast, and the load forecast is the 107-to-320 spread in chapter 2.</p>
+
+<p><strong>Policy.</strong> Texas has chosen to manage the demand side. A 2025 law, <span class="a" data-s="F2-001">Senate Bill 6</span>, sets rules for customers of 75 megawatts and up: fees, disclosure of duplicate requests, and curtailment in emergencies. The regulator now counts <span class="a" data-s="B2-217">13.3 gigawatts of demand response in Texas, up from 2.7</span>. ERCOT studies queued large loads <span class="a" data-s="F2-004">in batches</span>, and has asked to <span class="a" data-s="F2-036">discount the forecast its own rules produce</span>. Eighteen large customers in the first batch <span class="a" data-s="A1-106">propose to bring their own generation</span>.</p>
+</div>
+
+<div class="sides">
+  <div><h3>The case for higher prices</h3><ul>
+    <li>The government's high data-center case lifts the 2027 ERCOT wholesale price by <span class="a" data-s="A1-122">$37 per megawatt-hour</span>.</li>
+    <li>Batteries are emptying by late evening. The next gigawatt of evening demand meets gas.</li>
+    <li>A turbine ordered today runs in 2032. Peaker margins are a sixth of what a new one needs, so few are ordered.</li>
+    <li>Scarcity years exist: the average was <span class="a" data-s="E-047">$74.92 in 2022</span> and <span class="a" data-s="E-048">$65.13 in 2023</span>.</li>
+  </ul></div>
+  <div class="lower"><h3>The case for lower prices</h3><ul>
+    <li>Two record-demand years, two years of falling scarcity revenue. The price was <span class="a" data-s="E-049">$31.91 in 2024</span>.</li>
+    <li>Under half of approved large load is drawing power, and actual peaks have undershot forecasts twice.</li>
+    <li>The price cap is now $2,000, not $5,000. Scarcity hours are worth less by rule.</li>
+    <li>Large loads can be curtailed by law, and many are bringing their own plants.</li>
+  </ul></div>
+</div>
+
+<div class="col">
+<div class="sechead"><div class="yr">Chapter 7</div><h2>MISO: the price fell when supply came</h2></div>
+<div class="means"><b>What "the price" means here</b>Energy plus a seasonal capacity auction. Most utilities are regulated and own their plants, so the auction prices only the margin.</div>
+
+<p class="lead"><strong>Physics.</strong> MISO's summer capacity price for 2025 was <span class="a" data-s="E-073">$666.50 a megawatt-day</span>, the shock that put the region in the news. For summer 2026 it fell to <span class="a" data-s="E-074">$424.30</span>. Averaged over the year the 2026 price is <span class="a" data-s="E-075">$116 to $126</span>, down about 42%. New supply arrived and the price responded. That is the market working as designed, and it is evidence against a simple one-way story.</p>
+
+<p>The risk has moved to winter. In January 2026 MISO declared a second-level emergency at <span class="a" data-s="D-023">about 105 gigawatts</span> of demand, well under its summer peak. Wind <span class="a" data-s="D-024">averaged 3.1 gigawatts</span>. In a comparable storm two years earlier it averaged 20. Between <span class="a" data-s="D-026">38 and 44 gigawatts of plant</span> was on unplanned outage.</p>
+
+<p><strong>Timing.</strong> MISO has <span class="a" data-s="B1-082">86 gigawatts with signed connection agreements and not built</span>. Half of it, <span class="a" data-s="B1-083">43 gigawatts, reports delays</span>. Its fast track for firm plants held <span class="a" data-s="F2-008">about 28 gigawatts in June 2026</span> after 6.6 withdrew. That is mostly gas, and it meets the turbine queue.</p>
+
+<p><strong>Policy.</strong> Two rules pull in opposite directions. Federal orders are holding coal plants open: the Campbell plant in Michigan, <span class="a" data-s="F2-026">1,420 megawatts, is ordered to run into February 2027</span>, though an appeals court <span class="a" data-s="F1-025">vacated the first of those orders in September 2026</span>. And MISO plans to rate plants by their output in the tightest hours <span class="a" data-s="F2-038">from 2028</span>, which lowers what solar and some gas count for. The first adds supply on paper. The second removes it.</p>
+</div>
+
+<div class="sides">
+  <div><h3>The case for higher prices</h3><ul>
+    <li>The regulator's margin falls to 4.3% by 2030 against 8.5% needed.</li>
+    <li>The new rating method cuts counted capacity from 2028.</li>
+    <li>Half the signed pipeline is late.</li>
+  </ul></div>
+  <div class="lower"><h3>The case for lower prices</h3><ul>
+    <li>Capacity prices already fell 42% in one year on new supply.</li>
+    <li>The fast track, if built, removes the shortfall.</li>
+    <li>MISO's own member survey <span class="a" data-s="B2-201">shows a surplus for 2027/28</span>.</li>
+    <li>Peak demand was flat: 121 gigawatts in 2025, 121.5 in 2026.</li>
+  </ul></div>
+</div>
+
+<div class="col">
+<div class="sechead"><div class="yr">Chapter 8</div><h2>CAISO: the grid that already built it</h2></div>
+<div class="means"><b>What "the price" means here</b>Energy, with a carbon cost inside it. Capacity is contracted privately and mostly unpublished.</div>
+
+<p class="lead"><strong>Physics.</strong> California is the only large market where wholesale energy got cheaper in 2025. The day-ahead cost per megawatt-hour of load was <span class="a" data-s="E-063">$96 in 2022</span>, <span class="a" data-s="E-065">$41 in 2024</span> and <span class="a" data-s="E-066">$38.50 in 2025</span>. The state has <span class="a" data-s="B1-065">23.9 gigawatts of grid solar</span> and <span class="a" data-s="B1-067">17.1 of batteries</span> on a system that peaks near 50.</p>
+
+<p>The crossing in California depends entirely on the hour. At spring midday net load is <span class="a" data-s="D-054">below zero</span> and solar is thrown away. By evening batteries discharge up to <span class="a" data-s="D-037">13 gigawatts</span>. After that the price is set by gas, and California gas carries a carbon charge of about <span class="a" data-s="C-049">$13 per megawatt-hour</span>.</p>
+
+<p><strong>Timing.</strong> The state's forecast has the peak rising from <span class="a" data-s="A2V081">46.5 gigawatts in 2025</span> to <span class="a" data-s="A2V086">54.8 in 2030</span>, in a range of 50.5 to 58.6. Data centers are a small part: <span class="a" data-s="A2D060">about 4.7 gigawatts</span> in the state's known-loads case. The operator's summer 2026 assessment found <span class="a" data-s="B2-208">a surplus of about 2.5 gigawatts</span>. The 2026 peak was <span class="a" data-s="A2V091">50.0 gigawatts on the federal hourly measure</span>. The forecast uses the operator's own measure, which runs lower, so the two cannot be set side by side.</p>
+
+<p><strong>Policy.</strong> California sets the amount of capacity by rule: a planning margin of <span class="a" data-s="F2-050">18% over forecast peak for 2026 and 2027</span>. Large customers on PG&amp;E's system <span class="a" data-s="F2-017">pay for the transmission upgrades they cause</span> under an interim rule. <span class="a open" data-open="Whether California's 2026 data-center bills passed, and the planning margin for 2028 and after, were not established. California's 2026 average energy price is not in the ledger.">Two 2026 bills on data-center rates were not traced to a result.</span></p>
+</div>
+
+<div class="sides">
+  <div><h3>The case for higher prices</h3><ul>
+    <li>Demand is forecast to grow 8 gigawatts by 2030.</li>
+    <li>Evening prices are set by gas plus carbon, and both can rise.</li>
+    <li>Capacity contract prices are not public, so a squeeze there would not be visible here.</li>
+  </ul></div>
+  <div class="lower"><h3>The case for lower prices</h3><ul>
+    <li>Three years of falling energy prices.</li>
+    <li>A measured surplus, and batteries still being added.</li>
+    <li>Little data-center load.</li>
+  </ul></div>
+</div>
+
+<div class="col">
+<div class="sechead"><div class="yr">Chapter 9</div><h2>Five more grids, briefly</h2></div>
+
+<p class="lead"><strong>SPP</strong> (the Plains; energy market, no capacity auction, a required margin instead). Demand set a record of <span class="a" data-s="A2V099">58 gigawatts in 2026</span>. Its fast track for firm plants held <span class="a" data-s="B2-165">15 gigawatts</span>. Large customers can <span class="a" data-s="F2-011">connect early if they accept being curtailed</span>. Direction: up, on thin evidence.</p>
+
+<p><strong>NYISO</strong> (New York; energy plus a monthly capacity auction). Statewide demand is flat, but New York City is tight. The city's capacity price hit a record <span class="a" data-s="E-076">$32.60 per kilowatt-month in May 2026</span>, and the statewide summer margin was <span class="a" data-s="B2-210">417 megawatts</span>. A new transmission line has reportedly since eased the city price. The state <span class="a" data-s="F2-015">paused data-center permits by executive order</span>.</p>
+
+<p><strong>ISO-NE</strong> (New England; energy plus capacity). Demand is not growing: <span class="a" data-s="A2V103">25.3 gigawatts in 2026</span>, below 2025. The last forward capacity auction cleared at <span class="a" data-s="E-078">$3.58 per kilowatt-month</span>. The next auction, under a new design, <span class="a" data-s="F2-025">is not until 2028</span>. Direction: flat, with winter gas the risk it has always been.</p>
+
+<p><strong>The Southeast</strong> (regulated; no wholesale price). The question here is cost allocation. Georgia's commission <span class="a" data-s="F2-024">certified 9,885 megawatts of new generation</span>, about four-fifths of it for data centers, and <span class="a" data-s="F2-023">froze base rates through 2028</span>. Large customers sign <span class="a" data-s="F2-022">contracts of up to 15 years</span>. If the load does not arrive, the plants are still in rates.</p>
+
+<p><strong>The non-California West</strong> (mostly regulated). Oregon created a separate class for large customers and its commission <span class="a" data-s="F2-031">approved a 29.7% increase for that class</span> at one utility alongside a small residential cut. Arizona's largest utility <span class="a" data-s="F2-044">has asked for 45% from large customers</span>. Federal orders hold <span class="a" data-s="B1-090">about 1.1 gigawatts of coal</span> open in Washington and Colorado.</p>
+
+<div class="sechead"><div class="yr">Chapter 10</div><h2>Policy: three kinds of rule</h2></div>
+
+<p class="lead">The ledger holds 96 actions by Congress, federal agencies, grid operators and states from late 2024 to December 2026. Each is tagged by what it mainly does. Four that the verification pass could not support from their cited source are left out of the grid below. Some change the price. Some change who pays it. Some change the timeline.</p>
+
+<p><strong>Rules that change the price</strong> are the fewest and the bluntest. PJM's cap and floor. The Texas price cap. Georgia's rate freeze. They do not add a megawatt. They decide how much of a shortage is allowed to show.</p>
+
+<p><strong>Rules that change who pays</strong> are the most common. Large-load tariffs with minimum payments now exist or are ordered in Virginia, Ohio, Georgia, Oregon, Wisconsin, Minnesota, North Carolina and elsewhere. FERC's co-location orders set terms for a data center that plugs straight into a power plant. The House <span class="a" data-s="F1-015">passed a ratepayer-protection bill 417 to 3</span>; it has not passed the Senate. These rules move cost from households to the new customer. They can also slow the customer down.</p>
+
+<p><strong>Rules that change the timeline</strong> work on supply and demand both. Fast tracks for firm plants in PJM, MISO and SPP. Federal orders that stop plants retiring: <span class="a" data-s="F1-024">dozens issued</span>, one now vacated in court. Tax-credit deadlines that pulled wind and solar starts into mid-2026 and thin them after 2027. <span class="a open" data-open="A count of 54 local data-center moratoria as of July 2026 is in the ledger (F2-013), but the verification pass could not find the number on the cited page. It is not used.">Local moratoria on data centers, whose number this project could not confirm.</span></p>
+
+<p>On the large question, whether Washington or the states govern how big customers connect, there is no rule. The Energy Department asked FERC to take jurisdiction in October 2025. <span class="a fix" data-fix="A final federal rule on large-load interconnection was widely expected in 2026. No final rule was found. On 18 June 2026 FERC instead ordered all six regional grid operators to justify or change their own rules. Ledger rows F1-014, F2-049. Separately, FERC rejected, not approved, Tri-State's large-load tariff (F1-041).">FERC did not issue a final rule.</span> In June 2026 it <span class="a" data-s="F1-014">ordered each grid operator to justify or reform its own</span>.</p>
+</div>
+
+<div class="tbl">
+  <div class="ft">Most of the rule-making changes who pays, not what power costs</div>
+  <div class="fs">Each dot is one action in the policy ledger, 2024 to 2026. Hover for the action. <span class="pdot changes_price"></span> changes the price &nbsp; <span class="pdot changes_who_pays"></span> changes who pays &nbsp; <span class="pdot changes_timeline"></span> changes the timeline &nbsp; <span class="pdot prop changes_who_pays"></span> hollow: proposed, pending or rejected</div>
+  <div id="pgrid"></div>
+  <div class="fig-f">Region by intervention type. Years are in the hover text, not on an axis: almost every action dates from 2025 or 2026, so a year axis would show two columns. Most rows were first written from search summaries; the hover text says which have been re-checked. Left out as unsupported by their cited source: F1-042, F1-043, F2-013, F2-035. Data: <code>policy_federal_pjm.csv</code>, <code>policy_regions.csv</code>.</div>
+</div>
+
+<div class="col">
+<div class="sechead"><div class="yr">Chapter 11</div><h2>The case against the hypothesis</h2></div>
+
+<p class="lead">The hypothesis says the shortage is firm capacity at the peak and that the signal lands in capacity and scarcity prices first. Here is what does not fit.</p>
+
+<p><strong>Energy prices rose too, and first.</strong> In PJM the energy price went from <span class="a" data-s="E-006">$33.74 in 2024</span> to <span class="a" data-s="E-007">$50.73 in 2025</span>, a 50% rise, in the year the capacity price had only begun to bite. In the first ten months of 2026 energy was <span class="a" data-s="E-014">$70 of the $112 total</span>. Capacity was $20. In dollars, the energy rise is larger than the capacity rise. Some of that is gas, which went from <span class="a" data-s="C-006">$2.19 to</span> <span class="a" data-s="C-007">$3.52</span>. Some is cold: January 2026 alone cost <span class="a" data-s="E-017">$191 per megawatt-hour</span>. But ten days of record average load is an energy problem, not a peak-hour one.</p>
+
+<p><strong>Where there is no capacity market, there is no signal.</strong> If capacity were short in Texas, scarcity pricing should show it. It shows the opposite: record demand and the lowest scarcity revenue in years. Either Texas is not short, or its market no longer lets a shortage speak.</p>
+
+<p><strong>The shortage may not be real.</strong> It is a forecast set against a rule. The forecast rests on requests that operators themselves cut by half or more. The rule, the reliability requirement, rises each year as operators model worse winters. PJM met a record peak in July 2026 with the lights on. Under half of approved Texas load has shown up. If chips arrive more slowly than revenue implies, or sit in warehouses waiting for substations, the gap closes from the demand side.</p>
+
+<p><strong>Supply responds faster than the hypothesis allows.</strong> MISO's capacity price fell 42% in a year. Retirements are running at a third of plan. Batteries that did not exist three years ago carried a sixth of the Texas evening peak. Large customers are <span class="a" data-s="B2-213">planning 90 to 140 gigawatts of their own gas plants</span>, though only <span class="a" data-s="B2-214">2 to 5 gigawatts is running</span>. One university study finds existing grids could take <span class="a" data-s="B2-021">76 to 126 gigawatts of new load</span> if it accepted being switched off for a fraction of one percent of the year.</p>
+
+<p><strong>Where the hypothesis holds.</strong> PJM, clearly: capacity went up elevenfold, the shortfall is measured, and policy is visibly holding the price below where it would clear. MISO, in winter. It does not describe ERCOT or CAISO in 2025 and 2026. The fairest statement is narrower than the one this piece began with. Through 2030 the shortage is firm capacity in the hours after sunset and on cold mornings, in the grids that did not build batteries and cannot build gas in time. Where a capacity market exists the signal lands there, and policy has capped it. Where one does not, the signal has not landed at all.</p>
+
+<div class="sechead"><div class="yr">Chapter 12</div><h2>Where the lines cross</h2></div>
+
+<p class="lead">The table below is the answer, in the only form the evidence supports: a direction, a range tied to ledger rows, the thing that binds, and what would change it. Figures for 2025 and 2026 are outcomes. Figures for 2027 to 2030 are inferences. None is a forecast of a clearing price.</p>
+</div>
+
+<div class="tbl answer">
+  <div class="ft">The answer table</div>
+  <div class="fs"><span class="up">&#9650;</span> up &nbsp; <span class="fl">&#9654;</span> flat &nbsp; <span class="dn">&#9660;</span> down, against the year before. Energy in dollars per megawatt-hour; capacity in dollars per megawatt-day. Confidence is this project's judgment.</div>
+  <table>
+    <tr><th>Grid</th><th>2025<br>outcome</th><th>2026<br>outcome</th><th>2027</th><th>2028</th><th>2029</th><th>2030</th><th>What binds</th><th>Confidence</th><th>What would change it</th></tr>
+    <tr><td class="r">PJM</td>
+      <td><span class="up">&#9650;</span> Energy $51. Capacity $270.</td>
+      <td><span class="up">&#9650;</span> Energy about $71 to October. Capacity $329, at the cap.</td>
+      <td><span class="fl">&#9654;</span> Capacity $333, already set. Energy $45 to $75.</td>
+      <td><span class="fl">&#9654;</span> Capacity $325, already set. Backstop at up to $555 pending.</td>
+      <td><span class="fl">&#9654;</span> Capacity $182 to $338 by rule; at the cap if the pattern holds.</td>
+      <td><span class="up">&#9650;</span> No cap approved after May 2030. Uncapped simulations: $389 to $555. All-in drifts to the new-build range, $65 to $105.</td>
+      <td>Firm capacity. Policy holds the capacity price below clearing.</td>
+      <td><span class="conf"><i style="width:80%"></i></span>High for capacity to 2029; low for energy</td>
+      <td>A further collar. Who pays for the backstop. Large load arriving late. Gas away from $3.50.</td></tr>
+    <tr><td class="r">ERCOT</td>
+      <td><span class="up">&#9650;</span> All-in up 13.8%, mostly gas. Scarcity revenue near zero.</td>
+      <td><span class="dn">&#9660;</span> Record demand; peak price $378; peaker margins down again.</td>
+      <td><span class="fl">&#9654;</span> $30 to $45 if load keeps undershooting; up to $37 more in the government's high case.</td>
+      <td><span class="up">&#9650;</span> Reserve margin turns negative on the 2025 outlook. $35 to $75.</td>
+      <td><span class="up">&#9650;</span> $35 to $75. The top is the 2022 and 2023 scarcity years.</td>
+      <td><span class="up">&#9650;</span> $35 to $75. First new turbines ordered in 2026 arrive after.</td>
+      <td>Evening net load after batteries empty. Gas lead times.</td>
+      <td><span class="conf"><i style="width:30%"></i></span>Low</td>
+      <td>How much of 474 GW is real. Curtailment under Senate Bill 6. The $2,000 cap. Battery build rate.</td></tr>
+    <tr><td class="r">MISO</td>
+      <td><span class="up">&#9650;</span> Summer capacity $667.</td>
+      <td><span class="dn">&#9660;</span> Summer capacity $424; $116 to $126 across the year.</td>
+      <td><span class="fl">&#9654;</span> Member survey shows surplus.</td>
+      <td><span class="up">&#9650;</span> New rating method cuts counted capacity.</td>
+      <td><span class="up">&#9650;</span> Margin at the needed level.</td>
+      <td><span class="up">&#9650;</span> Margin 4.3% against 8.5% unless fast-track plants arrive.</td>
+      <td>Winter mornings with low wind. Delivery of the fast track.</td>
+      <td><span class="conf"><i style="width:45%"></i></span>Medium-low</td>
+      <td>28 GW of fast-track gas on time. Court rulings on coal orders. Capacity range not given: no cost-of-new-entry figure for MISO was found.</td></tr>
+    <tr><td class="r">CAISO</td>
+      <td><span class="dn">&#9660;</span> Energy $38.50.</td>
+      <td><span class="fl">&#9654;</span> Peak near 50 GW; surplus held. Price not in ledger.</td>
+      <td><span class="fl">&#9654;</span></td>
+      <td><span class="fl">&#9654;</span></td>
+      <td><span class="fl">&#9654;</span> to <span class="up">&#9650;</span></td>
+      <td><span class="fl">&#9654;</span> to <span class="up">&#9650;</span> Peak forecast 55 GW. Energy $35 to $60: 2024-25 levels up to a gas turbine plus carbon.</td>
+      <td>The evening ramp. Gas plus carbon after batteries.</td>
+      <td><span class="conf"><i style="width:45%"></i></span>Medium-low</td>
+      <td>Capacity contract prices, which are not public. Carbon price. Demand above forecast again.</td></tr>
+    <tr><td class="r">SPP</td><td colspan="2">Record demand in 2026.</td><td colspan="4"><span class="up">&#9650;</span> Direction only. No price series collected.</td><td>Required margin rising against record load.</td><td><span class="conf"><i style="width:20%"></i></span>Low</td><td>15 GW fast track. Curtailable large-load service.</td></tr>
+    <tr><td class="r">NYISO</td><td colspan="2">New York City capacity at a record in May 2026.</td><td colspan="4"><span class="fl">&#9654;</span> statewide; <span class="up">&#9650;</span> risk in the city, where a deficit is projected by 2032.</td><td>Capacity inside New York City.</td><td><span class="conf"><i style="width:30%"></i></span>Low</td><td>New transmission into the city. Peaker retirements. The permit pause.</td></tr>
+    <tr><td class="r">ISO-NE</td><td colspan="2">Demand below 2025.</td><td colspan="4"><span class="fl">&#9654;</span> No capacity auction until 2028.</td><td>Winter gas supply, not load growth.</td><td><span class="conf"><i style="width:30%"></i></span>Low</td><td>The first prompt auction. Offshore wind schedules.</td></tr>
+    <tr><td class="r">Southeast</td><td colspan="2">No wholesale price. Georgia base rates frozen through 2028.</td><td colspan="4"><span class="fl">&#9654;</span> to 2028, then a reset that depends on whether contracted load arrived.</td><td>Commissions deciding who pays for about 10 GW of new plant in Georgia alone.</td><td><span class="conf"><i style="width:30%"></i></span>Low</td><td>Signed load of 17 to 21 GW against 1.2 GW on system.</td></tr>
+    <tr><td class="r">Other West</td><td colspan="2">No single price. Large-load classes taking double-digit increases.</td><td colspan="4"><span class="up">&#9650;</span> for large customers; households shielded where a separate class exists.</td><td>Commission cost allocation.</td><td><span class="conf"><i style="width:20%"></i></span>Low</td><td>Arizona's rate case. Coal orders in Washington and Colorado.</td></tr>
+  </table>
+  <div class="fig-f">Anchors. PJM capacity: <span class="a" data-s="E-025">E-025</span> to <span class="a" data-s="E-028">E-028</span>, collar <span class="a" data-s="E-041">E-041</span>, <span class="a" data-s="E-042">E-042</span>, simulations <span class="a" data-s="E-034">E-034</span> to <span class="a" data-s="E-036">E-036</span>. PJM energy range for 2027: low is running cost of a gas turbine at stable gas, high is the 2026 outcome. ERCOT: <span class="a" data-s="E-050">E-050</span>, <span class="a" data-s="E-049">E-049</span>, <span class="a" data-s="E-047">E-047</span>; the 2028 to 2030 range runs from the 2024 outcome plus a little to the 2022 outcome. MISO: <span class="a" data-s="E-073">E-073</span> to <span class="a" data-s="E-075">E-075</span>, <span class="a" data-s="B2-053">B2-053</span>. CAISO: <span class="a" data-s="E-066">E-066</span>, <span class="a" data-s="C-032">C-032</span> plus carbon. New-build range: <span class="a" data-s="C-109">C-109</span>. One retailer's note in September 2026 put PJM's western hub on-peak forwards for 2027 and 2028 at <span class="a" data-s="E-106">about $84 to $85</span>; it is not an exchange settlement and is not used as an anchor.</div>
+</div>
+
+<div class="col">
+<p>Read across the table and one pattern holds. Where the lines have crossed, in PJM, the price that results is a decision. Regulators chose $325. They are now choosing who pays for the difference. Where the lines have not crossed, in Texas and California, it is because a different kind of supply arrived in time. The open question for 2027 to 2030 is not whether demand is coming. It is which of those two outcomes each grid gets, and who is handed the bill in the first.</p>
+
+<p>The next data point arrives on 15 December 2026, when PJM's auction for 2029/30 closes.</p>
+</div>
+
+</article>
+
+
+
+<div class="end">
+<div class="col">
+<h2>Testing the method on 2025 and 2026</h2>
+<p>The approach here, a stack, a peak and a rule, was checked against the two years that are now outcomes.</p>
+<ul>
+  <li><strong>It gets PJM right.</strong> The rated stack ends below the 2026 peak, and PJM in fact called demand response and leaned on uncontracted plants. Capacity cleared at the cap.</li>
+  <li><strong>It gets ERCOT wrong on its own.</strong> Set peak demand against firm plant and Texas looks tight. Prices fell. The method only works for Texas once batteries, curtailable load and the hour of the day are added, which is why chapter 6 is built on net load.</li>
+  <li><strong>It cannot be tested on MISO or CAISO.</strong> No stack was built for either.</li>
+  <li><strong>The chip chain is untested.</strong> There is no national measure of connected load to hold it against.</li>
+</ul>
+
+<h2>Not researched</h2>
+<ul>
+  <li><strong>Retirements and additions by region and year, 2027 to 2030.</strong> The ledger has national totals and named plants. The gap chart uses the regulator's margins instead.</li>
+  <li><strong>Fleets by fuel for ERCOT, MISO, CAISO, SPP, ISO-NE and the Southeast</strong> from a primary source, with gas split by type. Only PJM has a stack.</li>
+  <li><strong>Accelerator unit shipments.</strong> No vendor discloses them. The chain runs on revenue.</li>
+  <li><strong>The share of chips physically installed in the United States</strong>, and where. Regional shares are placeholders for MISO, the West, California and SPP.</li>
+  <li><strong>Forward prices.</strong> One retailer's note for PJM. Nothing for ERCOT, MISO or California. No 2030 quote.</li>
+  <li><strong>California capacity contract prices</strong> and California's 2026 energy price.</li>
+  <li><strong>ERCOT's 2019, 2025 and 2026 average prices</strong> and its year-by-year reserve margins.</li>
+  <li><strong>MISO's cost of new entry</strong>, and yearly energy prices for MISO, SPP, NYISO and ISO-NE.</li>
+  <li><strong>Utility build costs</strong> from Georgia Power, Duke, Entergy and NextEra filings. Nuclear uprate costs. Small reactor estimates.</li>
+  <li><strong>Hour-matched data.</strong> No representative condition has demand, wind, solar, batteries and outages for the same hour.</li>
+  <li><strong>Retail bills.</strong> How much of the wholesale rise reached households, utility by utility, was not traced.</li>
+  <li><strong>Transmission limits, imports and plant outages</strong> are held at recent levels, not modelled.</li>
+  <li><strong>States not reached:</strong> Michigan, South Carolina, Alabama, Washington, Idaho; the Tennessee Valley Authority and Bonneville.</li>
+  <li><strong>Events after 7 December 2026</strong>, including the PJM auction that closes on 15 December.</li>
+</ul>
+
+<h2>Charts changed or not drawn</h2>
+<ul>
+  <li><strong>The stack</strong> is drawn for PJM only, for the reason above.</li>
+  <li><strong>The gap</strong> shows reserve margins, not additions minus retirements.</li>
+  <li><strong>The policy grid</strong> and <strong>the answer</strong> are tables, not stepped charts.</li>
+  <li><strong>Same grid, different hour</strong> shows measured conditions, not a recomputed crossing.</li>
+</ul>
+
+<h2>How this was checked</h2>
+<p>The ledgers hold {{N_ROWS}} rows. The article and charts cite {{N_CITED}} of them. An independent pass re-opened sources without seeing the first pass's notes: {{N_PASS}} of the cited rows were confirmed in the source, {{N_PARTIAL}} were partly confirmed or confirmed only in a secondary source, and {{N_UNCHECKED}} were not reached. No cited row failed. Each source card says which. Many policy rows were first written from search summaries, not opened documents; treat any card marked "not yet checked" as a lead. Quotes are shown only on rows that passed.</p>
+<table>
+  <tr><th>Ledger</th><th>Rows</th></tr>
+  {{LEDGER_TABLE}}
+</table>
+<p style="margin-top:1.4em;font-family:var(--sans);font-size:13px;color:#666">Status: draft, not reviewed by a human. Research input, not investment advice. Built from public sources only; it contains no positions or views of any firm. Column definitions: <code>power/data/DATA_DICTIONARY.md</code>. Claim-by-claim results: <code>power/VERIFICATION.md</code>. Rebuild with <code>python3 power/article/build.py</code>. Open <code>index.html#sheet</code> to see every chart at every step.</p>
+</div>
+</div>
