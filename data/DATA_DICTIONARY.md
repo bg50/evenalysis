@@ -32,9 +32,9 @@ Rule text recovered from archived copies of the operator's policy pages. 29 base
 
 Limits: captures were bisected by content, so a change reverted between two matching captures is missed. No captures exist between January 2012 and March 2013. No document gives a reason for a change.
 
-## ledgers/enforcement.csv (134 rows)
+## ledgers/enforcement.csv (135 rows)
 
-Public rulings and statements by the operator, June 2003 to October 2026. 129 from the operator's own posts, 5 from press where no operator text was found. Private rulings on support tickets are not visible and not included.
+Public rulings and statements by the operator, June 2003 to October 2026. 130 from the operator's own posts, 5 from press where no operator text was found. Private rulings on support tickets are not visible and not included.
 
 | Column | Meaning |
 |---|---|
@@ -134,4 +134,4 @@ Downloads the scripts and agents fetched: the operator's economic report archive
 
 ## ledgers/verification.csv
 
-Written by the independent verification pass: one row per claim the article cites, with the source re-opened, and PASS, FAIL or UNVERIFIED.
+Written by the independent verification pass: one row per claim the article cites (90) plus uncited factual sentences it found (13), with the source re-opened and a verdict of PASS, FAIL or UNVERIFIED. It records the article as it stood before the fixes it prompted.

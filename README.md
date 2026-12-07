@@ -6,7 +6,7 @@ The article asks how the game's operator has decided, case by case, when taking 
 
 ## Status: draft, not verified
 
-`article/index.html` is a first full draft. An independent verification pass that re-opens every source is still in progress. Treat every figure as provisional until `data/ledgers/verification.csv` exists and the banner at the top of the page is removed.
+`article/index.html` is a first full draft. An independent pass re-opened all 90 cited sources (`data/ledgers/verification.csv`): every quote matched, and 21 sentences that said more than their source were reworded. The rewording and the computed chart figures have not yet been independently checked. Treat every figure as provisional until the banner at the top of the page is removed.
 
 ## What is here
 
