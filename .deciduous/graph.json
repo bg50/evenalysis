@@ -1,6 +1,1251 @@
 {
-  "edges": {},
-  "nodes": {},
+  "edges": {
+    "055913cff11827652726": {
+      "author": "Bobby Grayson",
+      "created_at": "2026-12-07T17:17:49.640031Z",
+      "edge_id": "055913cff11827652726",
+      "edge_type": "leads_to",
+      "from_change_id": "3a507e71-5edf-409b-973e-3ef951dbe50e",
+      "to_change_id": "2d9b7ebc-9b4c-451f-a52a-bc9d91bd92da",
+      "weight": 1.0
+    },
+    "084123bfd29d9b5f07c5": {
+      "author": "Bobby Grayson",
+      "created_at": "2026-12-07T17:00:36.420726Z",
+      "edge_id": "084123bfd29d9b5f07c5",
+      "edge_type": "leads_to",
+      "from_change_id": "0a753b36-193f-4e10-925d-a77728acf8e0",
+      "rationale": "User asked to keep digging with a larger team and Reddit",
+      "to_change_id": "8f986201-704b-4bac-90ac-eaa5a9f16389",
+      "weight": 1.0
+    },
+    "0a46c7e4e848b82ca594": {
+      "author": "Bobby Grayson",
+      "created_at": "2026-12-07T18:46:09.253986Z",
+      "edge_id": "0a46c7e4e848b82ca594",
+      "edge_type": "leads_to",
+      "from_change_id": "4ef739da-0ed3-4119-83f7-61c759c09e6d",
+      "rationale": "Lane A result; last of the five ledger lanes",
+      "to_change_id": "602fe526-4748-4c53-8433-85a00d70751d",
+      "weight": 1.0
+    },
+    "17a492a8e5d29a5b332d": {
+      "author": "Bobby Grayson",
+      "created_at": "2026-12-07T18:54:10.473181Z",
+      "edge_id": "17a492a8e5d29a5b332d",
+      "edge_type": "leads_to",
+      "from_change_id": "a61cccd9-76e2-4072-9a7d-adc4f2b4ccc4",
+      "to_change_id": "17659f98-a8fd-4b7d-80fa-1cf15d9a467b",
+      "weight": 1.0
+    },
+    "1e19c2ad87615133132c": {
+      "author": "Bobby Grayson",
+      "created_at": "2026-12-07T16:48:56.630067Z",
+      "edge_id": "1e19c2ad87615133132c",
+      "edge_type": "leads_to",
+      "from_change_id": "067f091b-2876-4041-8db0-a3418c09a465",
+      "rationale": "Result",
+      "to_change_id": "8b30ba11-4ac8-452f-9dab-55fd513cc23b",
+      "weight": 1.0
+    },
+    "20a9adbc20d6d61c49a4": {
+      "author": "Bobby Grayson",
+      "created_at": "2026-12-07T17:05:20.151371Z",
+      "edge_id": "20a9adbc20d6d61c49a4",
+      "edge_type": "leads_to",
+      "from_change_id": "8f986201-704b-4bac-90ac-eaa5a9f16389",
+      "to_change_id": "96baf8a7-44d6-4511-b9e0-b0b8aafc32bf",
+      "weight": 1.0
+    },
+    "37b3d6523d7efd536aae": {
+      "author": "Bobby Grayson",
+      "created_at": "2026-12-07T17:09:43.617935Z",
+      "edge_id": "37b3d6523d7efd536aae",
+      "edge_type": "rejected",
+      "from_change_id": "6d406cdd-cbb7-4388-a2b5-73fcfeaf150e",
+      "rationale": "They test the thesis with reproducible data instead of adding anecdotes. User reply, verbatim: \"yeah sounds good do it\".",
+      "to_change_id": "d36429a7-4ab8-40d4-8754-76689eec4ead",
+      "weight": 1.0
+    },
+    "3b3a81e339d9cae20570": {
+      "author": "Bobby Grayson",
+      "created_at": "2026-12-07T18:50:58.737197Z",
+      "edge_id": "3b3a81e339d9cae20570",
+      "edge_type": "leads_to",
+      "from_change_id": "a61cccd9-76e2-4072-9a7d-adc4f2b4ccc4",
+      "rationale": "Result",
+      "to_change_id": "92c66ff5-a92c-41af-8f65-b7409244b217",
+      "weight": 1.0
+    },
+    "3b424e342f37641c34aa": {
+      "author": "Bobby Grayson",
+      "created_at": "2026-12-07T17:06:46.367827Z",
+      "edge_id": "3b424e342f37641c34aa",
+      "edge_type": "leads_to",
+      "from_change_id": "8f986201-704b-4bac-90ac-eaa5a9f16389",
+      "to_change_id": "75aa51d8-d1f2-420b-844d-9657d99bce40",
+      "weight": 1.0
+    },
+    "457894608858b04a41d4": {
+      "author": "Bobby Grayson",
+      "created_at": "2026-12-07T16:48:45.316160Z",
+      "edge_id": "457894608858b04a41d4",
+      "edge_type": "leads_to",
+      "from_change_id": "479fba3c-b03e-4173-9858-2402b6fe4c01",
+      "rationale": "Observed during work",
+      "to_change_id": "544f97dc-28f6-4494-9892-8f6cce7078de",
+      "weight": 1.0
+    },
+    "458d3e1e5dc2874e239d": {
+      "author": "Bobby Grayson",
+      "created_at": "2026-12-07T16:52:34.192210Z",
+      "edge_id": "458d3e1e5dc2874e239d",
+      "edge_type": "leads_to",
+      "from_change_id": "067f091b-2876-4041-8db0-a3418c09a465",
+      "rationale": "User asked to dig further into the first-pass analysis",
+      "to_change_id": "0a753b36-193f-4e10-925d-a77728acf8e0",
+      "weight": 1.0
+    },
+    "493480971f6e5928e826": {
+      "author": "Bobby Grayson",
+      "created_at": "2026-12-07T16:48:56.598594Z",
+      "edge_id": "493480971f6e5928e826",
+      "edge_type": "leads_to",
+      "from_change_id": "067f091b-2876-4041-8db0-a3418c09a465",
+      "rationale": "Observed during work",
+      "to_change_id": "7b702a6f-e637-4006-b7e5-19010ddeeb4d",
+      "weight": 1.0
+    },
+    "4ac52aed501da66826ed": {
+      "author": "Bobby Grayson",
+      "created_at": "2026-12-07T17:13:15.713398Z",
+      "edge_id": "4ac52aed501da66826ed",
+      "edge_type": "leads_to",
+      "from_change_id": "6d406cdd-cbb7-4388-a2b5-73fcfeaf150e",
+      "to_change_id": "3a507e71-5edf-409b-973e-3ef951dbe50e",
+      "weight": 1.0
+    },
+    "4cf15fdbfabe840f0194": {
+      "author": "Bobby Grayson",
+      "created_at": "2026-12-07T17:09:43.610993Z",
+      "edge_id": "4cf15fdbfabe840f0194",
+      "edge_type": "chosen",
+      "from_change_id": "6d406cdd-cbb7-4388-a2b5-73fcfeaf150e",
+      "rationale": "They test the thesis with reproducible data instead of adding anecdotes. User reply, verbatim: \"yeah sounds good do it\".",
+      "to_change_id": "ccc832ef-12fb-4255-b091-4c403c3602f0",
+      "weight": 1.0
+    },
+    "4f131a970f59cc432053": {
+      "author": "Bobby Grayson",
+      "created_at": "2026-12-07T16:57:00.079298Z",
+      "edge_id": "4f131a970f59cc432053",
+      "edge_type": "leads_to",
+      "from_change_id": "0a753b36-193f-4e10-925d-a77728acf8e0",
+      "to_change_id": "662bbd69-9ffd-4d34-9397-3c0b89729772",
+      "weight": 1.0
+    },
+    "4fb0f78acefc290d00cc": {
+      "author": "Bobby Grayson",
+      "created_at": "2026-12-07T18:53:55.288320Z",
+      "edge_id": "4fb0f78acefc290d00cc",
+      "edge_type": "leads_to",
+      "from_change_id": "0721f2d6-1aa1-430d-b5b5-5a1356f3ecad",
+      "rationale": "User request to publish the work",
+      "to_change_id": "07303a1b-8546-4a6d-85a1-21f52cf3d4de",
+      "weight": 1.0
+    },
+    "55ebed0338839eeb1013": {
+      "author": "Bobby Grayson",
+      "created_at": "2026-12-07T17:01:57.608695Z",
+      "edge_id": "55ebed0338839eeb1013",
+      "edge_type": "leads_to",
+      "from_change_id": "0a753b36-193f-4e10-925d-a77728acf8e0",
+      "to_change_id": "0df67f87-2ae0-46c2-8790-d328582b8929",
+      "weight": 1.0
+    },
+    "595cbb68cdef9dbd0a7c": {
+      "author": "Bobby Grayson",
+      "created_at": "2026-12-07T17:15:54.227498Z",
+      "edge_id": "595cbb68cdef9dbd0a7c",
+      "edge_type": "leads_to",
+      "from_change_id": "7a1ab5ed-09c9-4b3f-8421-c8c782043d7d",
+      "to_change_id": "3d9d3f38-b40e-4c29-8fd1-f7bf23b4bf5b",
+      "weight": 1.0
+    },
+    "6668c2d17e6bd40c1dd7": {
+      "author": "Bobby Grayson",
+      "created_at": "2026-12-07T18:16:54.592176Z",
+      "edge_id": "6668c2d17e6bd40c1dd7",
+      "edge_type": "leads_to",
+      "from_change_id": "4ef739da-0ed3-4119-83f7-61c759c09e6d",
+      "rationale": "Lane E result of the ledger build",
+      "to_change_id": "a9734b21-4784-4bc8-81d5-ce4e1046a27a",
+      "weight": 1.0
+    },
+    "6db601879e767e3d2b10": {
+      "author": "Bobby Grayson",
+      "created_at": "2026-12-07T17:40:46.425679Z",
+      "edge_id": "6db601879e767e3d2b10",
+      "edge_type": "leads_to",
+      "from_change_id": "4ef739da-0ed3-4119-83f7-61c759c09e6d",
+      "to_change_id": "c0c34c5d-63ad-465e-9708-6a5043a70834",
+      "weight": 1.0
+    },
+    "76f6d6d9fc82cbcccb7c": {
+      "author": "Bobby Grayson",
+      "created_at": "2026-12-07T17:04:55.548128Z",
+      "edge_id": "76f6d6d9fc82cbcccb7c",
+      "edge_type": "leads_to",
+      "from_change_id": "8f986201-704b-4bac-90ac-eaa5a9f16389",
+      "to_change_id": "8e73d3f7-7260-4126-a739-87cb75f05253",
+      "weight": 1.0
+    },
+    "796711d80e9c9991474c": {
+      "author": "Bobby Grayson",
+      "created_at": "2026-12-07T16:57:43.170953Z",
+      "edge_id": "796711d80e9c9991474c",
+      "edge_type": "leads_to",
+      "from_change_id": "0a753b36-193f-4e10-925d-a77728acf8e0",
+      "to_change_id": "8794ab98-84cd-476f-9a4b-d391aa0ae6f8",
+      "weight": 1.0
+    },
+    "7b9bc2189f7827709f29": {
+      "author": "Bobby Grayson",
+      "created_at": "2026-12-07T16:58:09.506052Z",
+      "edge_id": "7b9bc2189f7827709f29",
+      "edge_type": "leads_to",
+      "from_change_id": "0a753b36-193f-4e10-925d-a77728acf8e0",
+      "to_change_id": "1ad51f9a-eba5-4a44-89ad-e822be40fa91",
+      "weight": 1.0
+    },
+    "87b60ca0573671ac685c": {
+      "author": "Bobby Grayson",
+      "created_at": "2026-12-07T17:38:23.518556Z",
+      "edge_id": "87b60ca0573671ac685c",
+      "edge_type": "leads_to",
+      "from_change_id": "bc6e747b-54cb-4df8-9b3c-69c9b0b9fd60",
+      "to_change_id": "4ef739da-0ed3-4119-83f7-61c759c09e6d",
+      "weight": 1.0
+    },
+    "8f68986a7d8249287a20": {
+      "author": "Bobby Grayson",
+      "created_at": "2026-12-07T17:35:57.060625Z",
+      "edge_id": "8f68986a7d8249287a20",
+      "edge_type": "leads_to",
+      "from_change_id": "0a2ebc3c-5072-40e7-a7d8-743491b7d762",
+      "to_change_id": "bc6e747b-54cb-4df8-9b3c-69c9b0b9fd60",
+      "weight": 1.0
+    },
+    "91aa3b2f21d917b9f2d3": {
+      "author": "Bobby Grayson",
+      "created_at": "2026-12-07T17:09:43.630246Z",
+      "edge_id": "91aa3b2f21d917b9f2d3",
+      "edge_type": "leads_to",
+      "from_change_id": "0a753b36-193f-4e10-925d-a77728acf8e0",
+      "rationale": "Decided",
+      "to_change_id": "6d406cdd-cbb7-4388-a2b5-73fcfeaf150e",
+      "weight": 1.0
+    },
+    "92b4e0ec3757bea5cdc2": {
+      "author": "Bobby Grayson",
+      "created_at": "2026-12-07T17:06:43.165950Z",
+      "edge_id": "92b4e0ec3757bea5cdc2",
+      "edge_type": "leads_to",
+      "from_change_id": "8f986201-704b-4bac-90ac-eaa5a9f16389",
+      "to_change_id": "ad68b184-8815-4c45-a55d-84d7e0c0dc40",
+      "weight": 1.0
+    },
+    "9374f0380745ee2b5d20": {
+      "author": "Bobby Grayson",
+      "created_at": "2026-12-07T16:48:56.614576Z",
+      "edge_id": "9374f0380745ee2b5d20",
+      "edge_type": "leads_to",
+      "from_change_id": "067f091b-2876-4041-8db0-a3418c09a465",
+      "rationale": "Observed during work",
+      "to_change_id": "629edc45-aad5-45c4-bde8-49ace283aa4b",
+      "weight": 1.0
+    },
+    "9640b998c06cda0920b3": {
+      "author": "Bobby Grayson",
+      "created_at": "2026-12-07T18:33:48.356480Z",
+      "edge_id": "9640b998c06cda0920b3",
+      "edge_type": "leads_to",
+      "from_change_id": "0721f2d6-1aa1-430d-b5b5-5a1356f3ecad",
+      "rationale": "User redirect of the brief's process",
+      "to_change_id": "51ff0f06-b0a0-4503-92e4-77f89132daf0",
+      "weight": 1.0
+    },
+    "9a9ad80e8883d29ef14b": {
+      "author": "Bobby Grayson",
+      "created_at": "2026-12-07T17:10:15.643069Z",
+      "edge_id": "9a9ad80e8883d29ef14b",
+      "edge_type": "leads_to",
+      "from_change_id": "6d406cdd-cbb7-4388-a2b5-73fcfeaf150e",
+      "to_change_id": "7a1ab5ed-09c9-4b3f-8421-c8c782043d7d",
+      "weight": 1.0
+    },
+    "a241ef3235f77d327521": {
+      "author": "Bobby Grayson",
+      "created_at": "2026-12-07T16:48:56.588844Z",
+      "edge_id": "a241ef3235f77d327521",
+      "edge_type": "leads_to",
+      "from_change_id": "067f091b-2876-4041-8db0-a3418c09a465",
+      "rationale": "Observed during work",
+      "to_change_id": "7c70d15d-c3ea-4337-ad66-33e6d955f6c5",
+      "weight": 1.0
+    },
+    "a292f4289d4b92ad43e7": {
+      "author": "Bobby Grayson",
+      "created_at": "2026-12-07T18:05:24.188436Z",
+      "edge_id": "a292f4289d4b92ad43e7",
+      "edge_type": "leads_to",
+      "from_change_id": "4ef739da-0ed3-4119-83f7-61c759c09e6d",
+      "rationale": "Lane B result of the ledger build",
+      "to_change_id": "1658bc3a-dbca-4738-b62e-2c050b917620",
+      "weight": 1.0
+    },
+    "a9dde1329ca8337d7167": {
+      "author": "Bobby Grayson",
+      "created_at": "2026-12-07T19:02:06.375936Z",
+      "edge_id": "a9dde1329ca8337d7167",
+      "edge_type": "leads_to",
+      "from_change_id": "ad7910fc-b325-4a93-9c7f-bc7176d258a4",
+      "rationale": "Lane G result applied to the page",
+      "to_change_id": "145b6a66-0f56-4ccd-bc6c-e528f9088914",
+      "weight": 1.0
+    },
+    "ac1ee6acb655f4f99f60": {
+      "author": "Bobby Grayson",
+      "created_at": "2026-12-07T17:09:43.604095Z",
+      "edge_id": "ac1ee6acb655f4f99f60",
+      "edge_type": "chosen",
+      "from_change_id": "6d406cdd-cbb7-4388-a2b5-73fcfeaf150e",
+      "rationale": "They test the thesis with reproducible data instead of adding anecdotes. User reply, verbatim: \"yeah sounds good do it\".",
+      "to_change_id": "64456a49-9b20-43fe-94be-2d13a7014d75",
+      "weight": 1.0
+    },
+    "ae104f1398cbfad6e425": {
+      "author": "Bobby Grayson",
+      "created_at": "2026-12-07T16:48:56.621954Z",
+      "edge_id": "ae104f1398cbfad6e425",
+      "edge_type": "leads_to",
+      "from_change_id": "067f091b-2876-4041-8db0-a3418c09a465",
+      "rationale": "Observed during work",
+      "to_change_id": "7bb7c428-4a36-4a79-b943-b78fb5c33be9",
+      "weight": 1.0
+    },
+    "af574d4ada94a4a7a73e": {
+      "author": "Bobby Grayson",
+      "created_at": "2026-12-07T17:05:12.382289Z",
+      "edge_id": "af574d4ada94a4a7a73e",
+      "edge_type": "leads_to",
+      "from_change_id": "8f986201-704b-4bac-90ac-eaa5a9f16389",
+      "to_change_id": "bc9a8ac5-4340-40b6-8cbf-2ff883809f5f",
+      "weight": 1.0
+    },
+    "b9fd70ecfa41190bd658": {
+      "author": "Bobby Grayson",
+      "created_at": "2026-12-07T18:45:20.462511Z",
+      "edge_id": "b9fd70ecfa41190bd658",
+      "edge_type": "leads_to",
+      "from_change_id": "51ff0f06-b0a0-4503-92e4-77f89132daf0",
+      "rationale": "Implements the decision to build the page now",
+      "to_change_id": "ad7910fc-b325-4a93-9c7f-bc7176d258a4",
+      "weight": 1.0
+    },
+    "c1623b3b39b8827876b6": {
+      "author": "Bobby Grayson",
+      "created_at": "2026-12-07T18:13:05.493913Z",
+      "edge_id": "c1623b3b39b8827876b6",
+      "edge_type": "leads_to",
+      "from_change_id": "4ef739da-0ed3-4119-83f7-61c759c09e6d",
+      "rationale": "Lane C result of the ledger build",
+      "to_change_id": "643abea7-84e0-423d-a474-18258f2cb3b0",
+      "weight": 1.0
+    },
+    "c4bf825bd23e190e6bfd": {
+      "author": "Bobby Grayson",
+      "created_at": "2026-12-07T17:24:20.748704Z",
+      "edge_id": "c4bf825bd23e190e6bfd",
+      "edge_type": "leads_to",
+      "from_change_id": "0721f2d6-1aa1-430d-b5b5-5a1356f3ecad",
+      "to_change_id": "0a2ebc3c-5072-40e7-a7d8-743491b7d762",
+      "weight": 1.0
+    },
+    "ca928e19c7aea0850a7c": {
+      "author": "Bobby Grayson",
+      "created_at": "2026-12-07T16:57:51.345391Z",
+      "edge_id": "ca928e19c7aea0850a7c",
+      "edge_type": "leads_to",
+      "from_change_id": "0a753b36-193f-4e10-925d-a77728acf8e0",
+      "to_change_id": "5c98bb6b-f9f4-4f85-a14d-d9bf2595bf6f",
+      "weight": 1.0
+    },
+    "d3ff34fe0df7741b1882": {
+      "author": "Bobby Grayson",
+      "created_at": "2026-12-07T16:48:45.324981Z",
+      "edge_id": "d3ff34fe0df7741b1882",
+      "edge_type": "leads_to",
+      "from_change_id": "479fba3c-b03e-4173-9858-2402b6fe4c01",
+      "rationale": "Observed during work",
+      "to_change_id": "c2024b66-eef2-40e4-895b-3763a8b2e3ec",
+      "weight": 1.0
+    },
+    "dcc9ff1abcc689dd1beb": {
+      "author": "Bobby Grayson",
+      "created_at": "2026-12-07T17:21:27.399374Z",
+      "edge_id": "dcc9ff1abcc689dd1beb",
+      "edge_type": "leads_to",
+      "from_change_id": "3a507e71-5edf-409b-973e-3ef951dbe50e",
+      "to_change_id": "a60cd097-bc42-4a5b-90ca-d2d286afa943",
+      "weight": 1.0
+    },
+    "e579aeb66f49ec6e4bbe": {
+      "author": "Bobby Grayson",
+      "created_at": "2026-12-07T16:48:45.339770Z",
+      "edge_id": "e579aeb66f49ec6e4bbe",
+      "edge_type": "leads_to",
+      "from_change_id": "479fba3c-b03e-4173-9858-2402b6fe4c01",
+      "rationale": "Result",
+      "to_change_id": "71db910b-5a57-4bc7-87f6-c398532fb9af",
+      "weight": 1.0
+    },
+    "e73f91ff0ecd83123352": {
+      "author": "Bobby Grayson",
+      "created_at": "2026-12-07T16:48:45.332543Z",
+      "edge_id": "e73f91ff0ecd83123352",
+      "edge_type": "leads_to",
+      "from_change_id": "479fba3c-b03e-4173-9858-2402b6fe4c01",
+      "rationale": "Observed during work",
+      "to_change_id": "286b87f1-ee94-40c9-a981-dea419d92a73",
+      "weight": 1.0
+    },
+    "eb850d1b066a5da3a759": {
+      "author": "Bobby Grayson",
+      "created_at": "2026-12-07T17:09:43.624713Z",
+      "edge_id": "eb850d1b066a5da3a759",
+      "edge_type": "rejected",
+      "from_change_id": "6d406cdd-cbb7-4388-a2b5-73fcfeaf150e",
+      "rationale": "They test the thesis with reproducible data instead of adding anecdotes. User reply, verbatim: \"yeah sounds good do it\".",
+      "to_change_id": "bdb7db30-334e-4d0a-bc22-c69dbf45f6c5",
+      "weight": 1.0
+    },
+    "f1ddafd5cb23c62f9dfd": {
+      "author": "Bobby Grayson",
+      "created_at": "2026-12-07T17:05:39.699909Z",
+      "edge_id": "f1ddafd5cb23c62f9dfd",
+      "edge_type": "leads_to",
+      "from_change_id": "8f986201-704b-4bac-90ac-eaa5a9f16389",
+      "to_change_id": "9a7abbda-2040-40f5-a502-d95270592db0",
+      "weight": 1.0
+    },
+    "f8c1e8c374da3e35e543": {
+      "author": "Bobby Grayson",
+      "created_at": "2026-12-07T16:48:56.606318Z",
+      "edge_id": "f8c1e8c374da3e35e543",
+      "edge_type": "leads_to",
+      "from_change_id": "067f091b-2876-4041-8db0-a3418c09a465",
+      "rationale": "Observed during work",
+      "to_change_id": "fb099eed-5f27-4401-8773-0487f5fe6094",
+      "weight": 1.0
+    },
+    "f9605bce86e535def99d": {
+      "author": "Bobby Grayson",
+      "created_at": "2026-12-07T17:58:52.505169Z",
+      "edge_id": "f9605bce86e535def99d",
+      "edge_type": "leads_to",
+      "from_change_id": "4ef739da-0ed3-4119-83f7-61c759c09e6d",
+      "rationale": "Lane F result of the ledger build",
+      "to_change_id": "e3cc3ffa-cc23-4063-b391-11bc0685f318",
+      "weight": 1.0
+    }
+  },
+  "nodes": {
+    "067f091b-2876-4041-8db0-a3418c09a465": {
+      "author": "Bobby Grayson",
+      "change_id": "067f091b-2876-4041-8db0-a3418c09a465",
+      "created_at": "2026-12-07T16:48:56.579045Z",
+      "metadata": {
+        "branch": "main",
+        "confidence": 70,
+        "prompt": "lets look at the arc of EVE, and the concept of virtual ownership and real online value and how its affected scale in espionage and sabotage in the actual game EVE Online"
+      },
+      "node_type": "goal",
+      "status": "active",
+      "title": "Analyze EVE's arc, virtual ownership and real value, and their effect on the scale of espionage and sabotage",
+      "updated_at": "2026-12-07T16:48:56.579045Z"
+    },
+    "0721f2d6-1aa1-430d-b5b5-5a1356f3ecad": {
+      "author": "Bobby Grayson",
+      "change_id": "0721f2d6-1aa1-430d-b5b5-5a1356f3ecad",
+      "created_at": "2026-12-07T17:23:41.972832Z",
+      "description": "Pasted brief. Process gates: outline and chart list, stop for review; ledgers, stop again; draft last. Builds on the research and data series already in this workspace.",
+      "metadata": {
+        "branch": "main",
+        "confidence": 85,
+        "prompt": "# BRIEF: \"Who Owns a Spaceship?\" (working title)\n\n## The piece\nA long-form, chart-led explanatory article in the manner of a major newspaper's\ninteractive desk (no newspaper branding). Model the format on\nhttps://bobbby.online/trees_latest: numbered chapters with date ranges, plain\npresent-tense prose, scroll-stepped charts, and source cards carrying a short\nverbatim quote.\n\n## The question\nEVE Online's license says players own nothing. For 23 years its operator has\nstill decided, case by case, when taking or destroying another player's assets\nis play and when it is a wrong. Chart those decisions. What do they show about\n\"ownership\" in a world where goods are priced in dollars but cannot be cashed out?\n\nThree kinds of law govern a loss in EVE. Classify every incident against all three:\n1. Code - what the mechanics permit.\n2. Contract - EULA, TOS, published policies.\n3. Custom - \"the spirit of the game\": GM rulings, exploit declarations,\n   developer statements, community norms.\nThe story lives where the three disagree: theft, espionage, betrayal and scams\nthat the code allows and the contract does not forbid, yet someone says were wrong.\n\nWorking hypothesis (try to break it): each time in-game assets became more\nconvertible to real money, the operator narrowed what counts as fair play, and\nthe rules protect the operator's revenue and legal exposure more consistently\nthan they protect players' holdings. Give evidence against it equal prominence.\n\n## Research lanes (one agent or team each)\nA. Rules. Every dated version of the EULA, TOS, and policies on scams,\n   impersonation, exploits, reimbursement, real-money trading, botting, gambling,\n   character transfers. Wayback snapshots plus dev blogs. Output: rules.csv, one\n   row per change, with before and after text.\nB. Enforcement. Every public ruling: bans, confiscations, reversals,\n   reimbursements, \"this is allowed\" statements, exploit notices, security-team\n   reports. Output: enforcement.csv.\nC. Events. Major heists, betrayals, espionage operations, scams and battles.\n   Output: events.csv with ISK value, USD-equivalent at the time, which of the\n   three laws were broken, and what the operator did.\nD. Economy. Monthly series, 2003 to present: ISK price of PLEX or game time, USD\n   price of PLEX and of a month's subscription, implied USD per billion ISK,\n   destruction value, concurrent players. Sources: Monthly Economic Report raw\n   data, the 2003-2018 market history dump, ESI, zKillboard. Document every\n   splice (game time codes to PLEX, the PLEX split, price changes, sales).\nE. Commercialization. Timeline of monetization and corporate ownership:\n   subscriptions, PLEX, cash shop, skill trading, free-to-play, pack sales,\n   ownership changes, EVE Frontier.\nF. Law and theory. Real-world cases and scholarship on virtual property (US,\n   Netherlands, China, Korea; Lastowka and Hunter, Fairfield, Castronova,\n   Lehdonvirta). Locke's labor theory and Rousseau's property-as-convention,\n   applied in one chapter, not as scaffolding for all of them.\nG. Verification, independent of A-F. Re-open every source. Confirm each quote\n   verbatim, each date, each number. Nothing publishes unverified.\nH. Writing and build.\n\n## Evidence rules\n- Primary sources first: operator documents, dev blogs, staff forum posts, court\n  opinions, raw data. Use press only where no primary record exists, and say so.\n- Every factual sentence traces to a ledger row with URL, archive URL, date, and\n  a quote under 15 words. One quote per source card.\n- Three card types, as in the model: SOURCE, NOT YET KNOWN (what the record does\n  not show), CORRECTION (where the famous version of a story is wrong or rests\n  on one partisan account).\n- Player-reported values are claims. Name who estimated them.\n- USD figures are equivalences at the PLEX rate of the day, never cash value.\n  Say so once, plainly, and use it in the argument.\n- Character names only, unless a person is publicly identified in a professional\n  capacity. No speculation about real identities.\n- Use the company name correct for the date.\n- Never infer cause from timing. If a rule followed an event, show the document\n  linking them or mark it NOT YET KNOWN.\n\n## Charts (each stepped, each titled with its finding)\n1. What a billion ISK was worth in dollars, 2003-2026, with rule changes marked.\n2. What a month of play costs: in dollars, inflation-adjusted dollars, and ISK.\n3. Every major loss as a dot: date by USD-equivalent, colored by operator\n   response (allowed / reversed / punished / rule changed).\n4. One clause, every version: scam and impersonation rules with word-level diffs.\n5. The line over time: conduct types (insider theft, espionage, scam,\n   impersonation, gambling, real-money trading, out-of-game threats) by year,\n   shaded permitted / forbidden / unclear.\n6. Who decides: developer alone, player council, corporate owners.\nSkip any chart the data cannot support, and say why on the page.\n\n## Prose\nShort declarative sentences. Present tense for narrative. Open each chapter on a\nspecific person, date and loss. Gloss every game term in one clause; assume a\nreader who has never played. 10-12 chapters, 4,000-6,000 words. End on what the\nrecord supports about ownership and what stays open.\n\n## Seed leads (unverified - confirm or discard each)\n2005 Guiding Hand Social Club heist; 2006 EVE Intergalactic Bank; 2007 developer\nmisconduct scandal and the player council that followed; 2008 PLEX; 2009 Band of\nBrothers disbanded by a defector; 2009 mass RMT bans; 2009 EBank; 2011 Incarna\nand the cash-shop revolt; 2012 Burn Jita; 2013 impersonation rewording; 2014\nB-R5RB; 2014 \"bonus room\" ban; 2014 SOMER Blink; 2015 wallet-API scam outlawed;\n2016 charity-scam rule; 2016 casino bans, gambling clause and free-to-play; 2016\nskill injectors; 2017 PLEX rework; 2017 Circle-of-Two betrayal and the ban for\nreal-world threats; 2018 Pearl Abyss; 2019 council member banned then cleared;\n2020 abandoned-structure loot; 2020-21 M2-XFE; 2022 subscription price rise;\n2023 shareholder-vote heist; EVE Frontier's sanctioned real-value trading; 2026\nindependence as Fenris Creations.\n\n## Deliverables\n1. Ledgers and price series as CSV, with a data dictionary.\n2. Verification report: every claim, its source, pass or fail.\n3. The article as one self-contained HTML page.\n4. A visible list of what was not researched.\n\n## Process\nOutline and chart list first, then stop for review. Ledgers next, then stop\nagain. Draft last."
+      },
+      "node_type": "goal",
+      "status": "active",
+      "title": "Produce \"Who Owns a Spaceship?\": a chart-led long-form article on how EVE's operator has ruled on player losses for 23 years",
+      "updated_at": "2026-12-07T17:23:41.972832Z"
+    },
+    "07303a1b-8546-4a6d-85a1-21f52cf3d4de": {
+      "author": "Bobby Grayson",
+      "change_id": "07303a1b-8546-4a6d-85a1-21f52cf3d4de",
+      "created_at": "2026-12-07T18:53:55.280490Z",
+      "description": "Created https://github.com/bg50/evenalysis (public) with gh and pushed the first commit on main: 46 files (article, ledgers, derived series, scripts, data dictionary, README marking the article an unverified draft, plus CLAUDE.md, .claude/, .deciduous config and the GitHub workflow, at the user's choice). Commits use the account's GitHub noreply email, set for this repo only, at the user's choice. data/raw/ (252 MB) is excluded. verification.csv not included: the verification pass was still running.",
+      "metadata": {
+        "branch": "main",
+        "commit": "79da90e",
+        "prompt": "lets make a gh repo called evenalysis and make it public and put all this on there using the gh CLI"
+      },
+      "node_type": "action",
+      "status": "completed",
+      "title": "Publish the project as public GitHub repo bg50/evenalysis",
+      "updated_at": "2026-12-07T18:53:55.280490Z"
+    },
+    "0a2ebc3c-5072-40e7-a7d8-743491b7d762": {
+      "author": "Bobby Grayson",
+      "change_id": "0a2ebc3c-5072-40e7-a7d8-743491b7d762",
+      "created_at": "2026-12-07T17:24:20.741126Z",
+      "description": "Twelve chapters in four parts; six briefed charts assessed (two supported by data already built, two dependent on ledgers, one blocked by lack of archive access, one recast as a timeline) plus three proposed from existing data. Model page format read from its script: year kicker and title per section, scroll steps that change chart state, margin notes anchored to a phrase with types Source, Correction, Not yet known, Source Serif 4 and Libre Franklin, one accent colour, d3. The model cites Reddit 'read through the Arctic Shift archive', a possible route around the Reddit block. Open decisions for the user: archive.org access, search quota, Reddit route, chart substitutions.",
+      "metadata": {
+        "branch": "main"
+      },
+      "node_type": "outcome",
+      "status": "pending",
+      "title": "Outline and chart list delivered for review (gate 1 of 3); ledgers not started",
+      "updated_at": "2026-12-07T17:24:20.741126Z"
+    },
+    "0a753b36-193f-4e10-925d-a77728acf8e0": {
+      "author": "Bobby Grayson",
+      "change_id": "0a753b36-193f-4e10-925d-a77728acf8e0",
+      "created_at": "2026-12-07T16:52:34.183809Z",
+      "description": "Five research strands: macro data (Monthly Economic Reports, PLEX and ISK/USD history, player counts); the business (CCP/Fenris financials, deal terms, monetization, EVE Frontier); espionage and sabotage casebook and mechanics; academic and legal literature on virtual property and trust; real-money trading and enforcement.",
+      "metadata": {
+        "branch": "main",
+        "confidence": 85,
+        "prompt": "so lets start thinking about that story more and digging in further\n\nwe want to do this as a test of your ability to deeply help analysis of a market\n\nlets continue to find more material and begin to build up more understanding of all the concepts we are tryting to cover there"
+      },
+      "node_type": "goal",
+      "status": "active",
+      "title": "Deepen the EVE market analysis: gather more material and build understanding of the core concepts",
+      "updated_at": "2026-12-07T16:52:34.183809Z"
+    },
+    "0df67f87-2ae0-46c2-8790-d328582b8929": {
+      "author": "Bobby Grayson",
+      "change_id": "0df67f87-2ae0-46c2-8790-d328582b8929",
+      "created_at": "2026-12-07T17:01:57.602368Z",
+      "description": "Summed from CCP Monthly Economic Report raw CSVs (reports run Feb 2016 to Oct 2026; latest zip at monthly-economic-report.s3.eu-west-1.amazonaws.com/EVEOnline_MER_202610.zip). Money supply T ISK: 468.4 (2012-02-13), 1,017.9 (end 2016), 1,270.4 (end 2019), 1,443.8 (end 2021), 2,101.9 (end 2023), 2,978.3 (2026-10-31). Monthly faucets vs sinks T ISK: Dec 2016 96.1 vs 68.7; Aug 2019 64.0 vs 70.0; Oct 2023 160.1 vs 96.6; Oct 2026 201.3 vs 119.4. Velocity 0.76 (Jan 2017) to 0.26 (Oct 2026). Destroyed value per month: 36.8T (Dec 2016), 55.0T (Oct 2023), 80.4T (Oct 2026). PLEX-implied USD per billion ISK (The Forge prices from data.everef.net, list PLEX price; upper bound because bulk packs are cheaper): 42.9 (Jun 2009), 36.1 (Jun 2012), 23.9 (Jun 2014), 14.4 (Jun 2017), 15.3 (Jun 2020), 10.7 (Jun 2023), 9.6 (Dec 2026). Conflicts with Nosy Gamer's ~$70 for 2009; 2014 and 2016-17 points agree. My arithmetic: money supply at list PLEX rate is about $16.9M (2012), $16.4M (end 2017), $22.5M (2023), $28.6M (Oct 2026). Recomputed heists at these rates: 2017 1.5T about $21.6k; 2023 2.23T about $23.9k, consistent with press figures. Population: record peak 65,303 on 2013-05-05; average daily peak ~48K (2013) to ~33K (2018); peak 32,027 on 2026-12-06; no official subscriber counts after 2013. Blackout 12 Jul to 16 Sep 2019: bounties fell from 71.4T (Mar 2019) to 20.3T (Sep), decline began before the Blackout. Scarcity: Mineral index roughly 2.5x from Oct 2019 to Oct 2020; ended with the 12 Nov 2021 changes. Raw data is available for a proper time-series build.",
+      "metadata": {
+        "branch": "main",
+        "confidence": 75
+      },
+      "node_type": "observation",
+      "status": "pending",
+      "title": "Macro strand: money supply up 6.4 times since 2012 while ISK's dollar value fell 4.5 times since 2009; the whole ISK supply is worth under $30M",
+      "updated_at": "2026-12-07T17:01:57.602368Z"
+    },
+    "145b6a66-0f56-4ccd-bc6c-e528f9088914": {
+      "author": "Bobby Grayson",
+      "change_id": "145b6a66-0f56-4ccd-bc6c-e528f9088914",
+      "created_at": "2026-12-07T19:02:06.365321Z",
+      "description": "Independent lane G re-opened every cited source: all 90 retrieved, every ledger quote found verbatim and under 15 words, 0 unverified. 21 sentences said more than the source (e.g. Haargoth Agamar only alleged; EBANK chairman posted on forums and Ricdic 'accused'; ENF-051 4.2T is a running total; Dutch court reading was the article's inference; Rousseau quote is about civil society; 'four walls' quote is the chief executive's via Carter; Event Horizon thief's character name is Sienna d'Orien, not the Reddit handle). 13 uncited sentences found, 11 failing; 'third month' was wrong (second). All fixed in article/template.html. Ledger changes: ENF-135 added (friendly-fire setting, CCP Punkturis dev blog 9 Feb 2015, Tiamat 17 Feb 2015, chief executive or director); E013 source_date corrected to 2014-02-01. Page now 100 citations to 98 rows. verification.csv records the pre-fix page. Not verified: computed series behind charts, 21 June 2011 store date, August 2006 bank date. Fixes not yet pushed to GitHub.",
+      "metadata": {
+        "branch": "main",
+        "files": [
+          "data/ledgers/verification.csv",
+          "article/template.html",
+          "article/index.html",
+          "data/ledgers/enforcement.csv",
+          "data/ledgers/events.csv"
+        ]
+      },
+      "node_type": "outcome",
+      "status": "completed",
+      "title": "Verification: 69 of 90 cited claims pass, 21 fail on wording; fixes applied, not re-checked",
+      "updated_at": "2026-12-07T19:02:06.365321Z"
+    },
+    "1658bc3a-dbca-4738-b62e-2c050b917620": {
+      "author": "Bobby Grayson",
+      "change_id": "1658bc3a-dbca-4738-b62e-2c050b917620",
+      "created_at": "2026-12-07T18:05:24.176881Z",
+      "description": "data/ledgers/enforcement.csv: 134 rows, 2003-06-18 to 2026-10-31; 129 operator or staff posts, 5 press. By action: policy_clarification 40, exploit_notice 20, ban 17, security_report 16, allowed_statement 13, refusal_to_act 11, confiscation 10, internal_discipline 3, reimbursement 2, reversal 2. For the hypothesis: scam exceptions all involve paid CCP products; 2012 and 2016 leniency toward ISK buyers; SOMER Blink promoted 2012, banned 2014; reimbursement refused for player-to-player losses. Against: insider theft and scamming allowed consistently since 2003 through every convertibility change; Brisc Rubal reversal; CVA restored; rulings that restore player holdings; 2020 abandoned-structure change widened legitimate taking. Corrections: t20 confession gives no link to creation of the CSM (NOT YET KNOWN); Nov 2023 Goonswarm clone destruction stopped by downtime, not CCP. No operator text found for EBANK, CVA, Band of Brothers, Erotica 1, gigX, Circle of Two 2017, April 2023 takeover. Gaps: 74 rows lack archive_url; 2026 ban totals are images; help-centre dates may be last-edit dates.",
+      "metadata": {
+        "branch": "main",
+        "confidence": 80,
+        "files": [
+          "data/ledgers/enforcement.csv"
+        ]
+      },
+      "node_type": "outcome",
+      "status": "completed",
+      "title": "Enforcement ledger built: 134 rulings 2003-2026, all quotes machine-checked",
+      "updated_at": "2026-12-07T18:05:24.176881Z"
+    },
+    "17659f98-a8fd-4b7d-80fa-1cf15d9a467b": {
+      "author": "Bobby Grayson",
+      "change_id": "17659f98-a8fd-4b7d-80fa-1cf15d9a467b",
+      "created_at": "2026-12-07T18:54:10.463479Z",
+      "metadata": {
+        "branch": "main",
+        "files": [
+          "power/"
+        ],
+        "prompt": "power is good yes, make as many lanes as you need and spin up tokens like a madman, but we wanna finish this report in ~40 minutes"
+      },
+      "node_type": "action",
+      "status": "active",
+      "title": "Build power ledgers with ten parallel research lanes in power/, then verify and assemble the page in one pass (user set a 40-minute deadline, ledger review gate collapsed)",
+      "updated_at": "2026-12-07T18:54:10.463479Z"
+    },
+    "1ad51f9a-eba5-4a44-89ad-e822be40fa91": {
+      "author": "Bobby Grayson",
+      "change_id": "1ad51f9a-eba5-4a44-89ad-e822be40fa91",
+      "created_at": "2026-12-07T16:58:09.498675Z",
+      "description": "Reported dollar value per record theft: 2005 $16.5k; 2006 EVE Intergalactic Bank 790B ISK, $29k per Guinness ($170k in other outlets, snippet only); 2010 Titans 4 U share-issue takeover 800B, over $45k; 2011 Phaser Inc Ponzi 1,034B taken of 1,831.67B invested, $51,677.50; 2015 Vanguard Frontiers 600B, about $13k; 2017 Circle of Two $10k to $20k; 2023 Event Horizon $22.3k. Nov 2023 Jay Amazingness (ex-Goonswarm fleet commander): over 4T taken and 2T destroyed claimed, all traced to Reddit, ~70% of 52,670 clones saved by downtime. Sabotage by disbanding: Band of Brothers Feb 2009, CVA Oct 2009 (CCP restored it next day), GoonSwarm by its own CEO Feb 2010 after sovereignty bills lapsed, S2N May 2014. Mechanics: only the CEO grants Director; 5% of shares can call a CEO vote and a majority of votes cast wins. Rule changes: friendly-fire toggle 17 Feb 2015; two-factor authentication 28 Apr 2015; asset safety 2016 (5 to 20 day recovery, none in wormholes, does not stop insider theft); XML API replaced by ESI 8 May 2018; Forsaken Fortress 26 May 2020 removed asset safety from unfuelled structures. No CCP rule change found in response to the 2017 or 2023 heists. Goonswarm Intelligence Agency: founded 2006, over 100 agents in a year per its own director (Shacknews 2007). Inference: consequences shifted from destroying organizations (2009, 2010) to large but survivable losses. Not found: any incident from 2024 to 2026; any count of spy prevalence; any evidence of spies being paid; any CCP, Groen or academic statement on the frequency trend.",
+      "metadata": {
+        "branch": "main",
+        "confidence": 70
+      },
+      "node_type": "observation",
+      "status": "pending",
+      "title": "Espionage strand: eleven more incidents confirm flat dollar payoffs; no source measures frequency",
+      "updated_at": "2026-12-07T16:58:09.498675Z"
+    },
+    "286b87f1-ee94-40c9-a981-dea419d92a73": {
+      "author": "Bobby Grayson",
+      "change_id": "286b87f1-ee94-40c9-a981-dea419d92a73",
+      "created_at": "2026-12-07T16:48:45.326968Z",
+      "description": "blogs.valvesoftware.com fails the TLS handshake from both the fetch tool and curl. The fetch tool refuses arstechnica.com and web.archive.org. Also unread: the WSJ piece cited in 4114791 and the Game Developer essay on Ramin Shokrizade cited by the land value tax article. Each HN thread was read verbatim only for its first ~40,000 characters.",
+      "metadata": {
+        "branch": "main",
+        "confidence": 85
+      },
+      "node_type": "observation",
+      "status": "active",
+      "title": "Valve and Ars Technica articles could not be read",
+      "updated_at": "2026-12-07T16:48:45.326968Z"
+    },
+    "2d9b7ebc-9b4c-451f-a52a-bc9d91bd92da": {
+      "author": "Bobby Grayson",
+      "change_id": "2d9b7ebc-9b4c-451f-a52a-bc9d91bd92da",
+      "created_at": "2026-12-07T17:17:49.632552Z",
+      "description": "First run (459 sampled days, 2008 to 2026): overall rate of same-corporation final blows per 10,000 player kills ranged 110 to 403, with spikes in 2012 to 2014, 2020 and 2026, and high-security space reaching 1,100 to 2,250 per 10,000 in 2022 to 2026. In CCP's October 2026 kill data, same-corporation kills are 990 per 10,000 among losses under 1M ISK, 235 to 290 for 1M to 100M, 545 for 100M to 1B, 761 above 1B; the most common victim types are capsules, shuttles, a destroyer and a corvette. Inference: most are self-inflicted between alts (disposal, kill-based rewards), not betrayal; cause of the 2020 and 2026 spikes not identified. Low-security space shows a steady decline, 91 per 10,000 (2008) to 25 to 31 (2021 to 2025). Rerunning with a filter for hulls worth at least 100M ISK at October 2026 values.",
+      "metadata": {
+        "branch": "main",
+        "confidence": 70
+      },
+      "node_type": "observation",
+      "status": "pending",
+      "title": "Raw same-corporation kill rate is contaminated by players killing their own alternate characters",
+      "updated_at": "2026-12-07T17:17:49.632552Z"
+    },
+    "3a507e71-5edf-409b-973e-3ef951dbe50e": {
+      "author": "Bobby Grayson",
+      "change_id": "3a507e71-5edf-409b-973e-3ef951dbe50e",
+      "created_at": "2026-12-07T17:13:15.701350Z",
+      "description": "scripts/same_corp_kills.py samples every 15th day of the data.everef.net killmail archive from 2008-01-05, excludes NPC-corporation victims and structures, and counts final blows and all-attacker cases from the victim's own corporation. Measures violent betrayal only; theft and espionage leave no killmail. Counts are also inflated by duels, tests and accidents; early-year archive coverage is incomplete, so rates not counts are comparable.",
+      "metadata": {
+        "branch": "main",
+        "files": [
+          "scripts/same_corp_kills.py",
+          "data/derived/same_corp_kills_sample.csv",
+          "data/derived/same_corp_kills_yearly.csv"
+        ]
+      },
+      "node_type": "action",
+      "status": "completed",
+      "title": "Build betrayal-frequency proxy: same-corporation kills per 10,000 player kills, by year and security band",
+      "updated_at": "2026-12-07T17:21:28.590822Z"
+    },
+    "3d9d3f38-b40e-4c29-8fd1-f7bf23b4bf5b": {
+      "author": "Bobby Grayson",
+      "change_id": "3d9d3f38-b40e-4c29-8fd1-f7bf23b4bf5b",
+      "created_at": "2026-12-07T17:15:54.218564Z",
+      "description": "data/derived/macro_monthly.csv (217 months, Nov 2008 to Nov 2026) and incidents_valued.csv. Dollars per billion ISK at list PLEX price (upper bound), yearly range: 2009 42.9 to 65.0; 2012 29.7 to 36.8; 2014 19.4 to 28.0; 2017 11.9 to 16.9; 2020 12.2 to 16.1; 2023 9.9 to 11.4; 2025 7.9 to 10.6; 2026 9.9 to 11.8. This reconciles the earlier conflict over 2009 (about $43 vs about $70): the rate ranged across both within the year. Money supply in dollars at list: 2012 17.5 to 19.9M; 2015 12.6 to 17.9M; 2019 13.0 to 15.5M; 2023 16.6 to 21.8M; 2026 26.6 to 32.1M (rise follows the July 2025 global PLEX market, which lowered PLEX in ISK). Annual ISK destroyed: 346T (2013), 433T (2017), 492T (2020), 527T (2023), 836T (2025); in dollars at list 10.9M (2013), 6.1M (2017), 7.1M (2020), 5.6M (2023), 7.4M (2025). Incidents at the rate of their month: EBANK 2009 implied $8,576 vs $5,000 actually cashed out (ratio 0.58, consistent with a black-market discount); Titans 4 U 2010 $44,617 vs $45,000 reported; Phaser 2011 $48,891 vs $51,678; Vanguard Frontiers 2015 $13,138 vs $13,000; Circle of Two 2017 $19,970 vs $10,000 (PC Gamer) or about $20,000 (Kotaku); Event Horizon 2023 $25,394 vs $22,309. Share of money supply: S2N 0.044%, Vanguard 0.075%, Circle of Two 0.140%, Event Horizon 0.131%, unverified Goonswarm 2023 0.198%, notional BlueMelon 0.464%. Caveats: list-price basis is an assumption for 2009 to 2017; money supply before Feb 2012 unavailable; June 2012 destruction (103T) contains several days of 10T to 27T in CCP's file that look anomalous; 2025 total of 836T differs from PC Gamer's headline 1.142 quadrillion, scope unknown.",
+      "metadata": {
+        "branch": "main",
+        "confidence": 80,
+        "files": [
+          "scripts/build_series.py",
+          "scripts/fetch_plex.py",
+          "data/incidents.csv",
+          "data/derived/macro_monthly.csv",
+          "data/derived/incidents_valued.csv"
+        ]
+      },
+      "node_type": "outcome",
+      "status": "pending",
+      "title": "Series built: the ISK money supply has been worth $13M to $23M at list price for 2012 to 2024 despite growing 5 times in ISK; thefts are 0.04% to 0.46% of it",
+      "updated_at": "2026-12-07T17:15:54.218564Z"
+    },
+    "479fba3c-b03e-4173-9858-2402b6fe4c01": {
+      "author": "Bobby Grayson",
+      "change_id": "479fba3c-b03e-4173-9858-2402b6fe4c01",
+      "created_at": "2026-12-07T16:48:45.303627Z",
+      "description": "Follow-up messages in the same turn, verbatim: \"read the outbound links too\" and \"we are going to look at an analysis of the economics of EVE\".",
+      "metadata": {
+        "branch": "main",
+        "confidence": 85,
+        "prompt": "lets read these EVE articles\n\nhttps://news.ycombinator.com/item?id=4114791 https://news.ycombinator.com/item?id=49490691 https://news.ycombinator.com/item?id=40677881 https://news.ycombinator.com/item?id=49433328 https://news.ycombinator.com/item?id=4114295 https://news.ycombinator.com/item?id=31325851"
+      },
+      "node_type": "goal",
+      "status": "completed",
+      "title": "Read the EVE source articles for the economics analysis",
+      "updated_at": "2026-12-07T16:49:05.738972Z"
+    },
+    "4ef739da-0ed3-4119-83f7-61c759c09e6d": {
+      "author": "Bobby Grayson",
+      "change_id": "4ef739da-0ed3-4119-83f7-61c759c09e6d",
+      "created_at": "2026-12-07T17:38:23.510886Z",
+      "description": "One Opus agent per lane A, B, C, E, F writing to data/ledgers/ under shared conventions (data/ledgers/CONVENTIONS.md); lane D (economy) built in the main session. Archive.org by curl and Reddit via Arctic Shift, as approved. Verification lane G runs after the ledgers. Stop for review when ledgers are in.",
+      "metadata": {
+        "branch": "main",
+        "files": [
+          "data/ledgers/"
+        ]
+      },
+      "node_type": "action",
+      "status": "completed",
+      "title": "Build the five ledgers: rules, enforcement, events, commercialization and prices, law; plus the economy series with documented splices",
+      "updated_at": "2026-12-07T18:46:11.742959Z"
+    },
+    "51ff0f06-b0a0-4503-92e4-77f89132daf0": {
+      "author": "Bobby Grayson",
+      "change_id": "51ff0f06-b0a0-4503-92e4-77f89132daf0",
+      "created_at": "2026-12-07T18:33:48.346567Z",
+      "description": "User directed the page to be built now, over waiting for the second review gate (ledgers reviewed, then draft). Rules ledger still unreported and verification (lane G) not yet run, so the page is a marked draft: unverified banner stays until lane G passes.",
+      "metadata": {
+        "branch": "main",
+        "prompt": "get the page assembled and start working on it and all its visualizations etc"
+      },
+      "node_type": "decision",
+      "status": "completed",
+      "title": "Assemble the article page and charts now, ahead of the ledger review gate",
+      "updated_at": "2026-12-07T18:33:48.346567Z"
+    },
+    "544f97dc-28f6-4494-9892-8f6cce7078de": {
+      "author": "Bobby Grayson",
+      "change_id": "544f97dc-28f6-4494-9892-8f6cce7078de",
+      "created_at": "2026-12-07T16:48:45.310149Z",
+      "description": "4114791 is a comment under 4114295 (Valve economics blog, 'It all began with a strange email', June 2012). 49490691 is a comment under 49433328 (CCP, 'The move to Python 3 begins', 2026-08-25). 40677881 is a comment under 40676408 (Doucet and Cook, land value tax in online games, 2022). 31325851 is a comment under 31292593 (Ars Technica, EVE and Microsoft Excel, May 2022).",
+      "metadata": {
+        "branch": "main",
+        "confidence": 85
+      },
+      "node_type": "observation",
+      "status": "active",
+      "title": "The six links are four stories; four of the links are comments",
+      "updated_at": "2026-12-07T16:48:45.310149Z"
+    },
+    "5c98bb6b-f9f4-4f85-a14d-d9bf2595bf6f": {
+      "author": "Bobby Grayson",
+      "change_id": "5c98bb6b-f9f4-4f85-a14d-d9bf2595bf6f",
+      "created_at": "2026-12-07T16:57:51.339311Z",
+      "description": "2018 Pearl Abyss deal: $225M at closing plus a $200M earn-out ($100M each for 2019 and 2020, tied to revenue) that was never paid, so the final price was $225M, not $425M (Northstack citing Viðskiptablaðið; no Pearl Abyss primary found). 2026 buyback: $120M, reported as $100M cash plus $20M in token acquisition rights believed to be EVE Frontier tokens; disclosed 30 Apr, closed 6 May 2026; Google took an undisclosed minority stake; financing not disclosed. Pearl Abyss Iceland consolidated revenue: 2023 $56.0M, 2024 $60.2M, 2025 $65.3M; net loss 2022 $19.0M, 2023 $18.8M, 2024 $19.4M, 2025 $28.8M (marketsforISK blog summarizing accounts). Earlier: 2008 $46.5M, 2013 $76.7M, 2016 $86.1M. Layoffs Nov 2026: 9 on EVE Frontier (reported) and 25 in Reykjavík, after the May release said no layoffs. Subscription $14.95 to $19.99 on 17 May 2022. EULA (2016 redline; current version not read, support site returned 403): accounts and 'all objects, currency and items' are 'the sole and exclusive property of CCP'; 'You have no interest in the value of your time spent playing the Game.' EVE Frontier: not launched, paid Founder Access with wipes, moved to Sui testnet 11 Mar 2026, token not live; token warrants sold total $57.8M. Corrects the first pass, which used $425M and a 70% fall in value. Not found: any official PLEX vs subscription revenue split; revenue for 2017 to 2022 in full.",
+      "metadata": {
+        "branch": "main",
+        "confidence": 70
+      },
+      "node_type": "observation",
+      "status": "pending",
+      "title": "Business strand: the studio was worth $225M in 2018 and $120M in 2026, loss-making since 2020, with ownership contractually CCP's",
+      "updated_at": "2026-12-07T16:57:51.339311Z"
+    },
+    "602fe526-4748-4c53-8433-85a00d70751d": {
+      "author": "Bobby Grayson",
+      "change_id": "602fe526-4748-4c53-8433-85a00d70751d",
+      "created_at": "2026-12-07T18:46:09.246596Z",
+      "description": "data/ledgers/rules.csv, 2003-05-04 to 2026-10-29, text recovered from Internet Archive captures by bisecting on content (a change reverted between two matching captures would be missed). Key changes: 2004 account transfer replaced by a paid character transfer service; 2012 EULA allows item purchases, widens macro ban, adds hardware monitoring; 2013 impersonation extended to other players; 2016 gambling clause; 2026 RMT article points to buying PLEX. Entity: EULA, Steam copy and developer licence still name CCP hf. after the May 2026 rename; only the website terms name Fenris Creations hf. Against the hypothesis: ownership, value-of-time and real-money sale clauses are all in the May 2003 text and never changed; scams became 'a valid tactic' in 2011; ISK buyer penalties went from two strikes to three; 2020 harassment policy dropped zero-tolerance. No document gives a reason for any change. Gaps: no captures Jan 2012 to Mar 2013; no scam guidance before 2017; Known Exploits list not diffed. Page rebuilt with final counts (27 dated changes: 9 cash edge, 5 taking).",
+      "metadata": {
+        "branch": "main",
+        "confidence": 80,
+        "files": [
+          "data/ledgers/rules.csv"
+        ]
+      },
+      "node_type": "outcome",
+      "status": "completed",
+      "title": "Rules ledger built: 57 rows from 15 documents, 29 baselines and 28 changes, all quotes checked",
+      "updated_at": "2026-12-07T18:46:09.246596Z"
+    },
+    "629edc45-aad5-45c4-bde8-49ace283aa4b": {
+      "author": "Bobby Grayson",
+      "change_id": "629edc45-aad5-45c4-bde8-49ace283aa4b",
+      "created_at": "2026-12-07T16:48:56.609019Z",
+      "description": "PLEX November 2008. Skill injectors February 2016. Third-party gambling banned October 2016. Free-to-play Alpha accounts 15 November 2016. Pearl Abyss bought CCP in 2018 for a reported $425M (one source says $225M). Management bought it back for $120M and renamed it Fenris Creations in May 2026. $40M a16z-led round in March 2023 for a blockchain title later revealed as EVE Frontier.",
+      "metadata": {
+        "branch": "main",
+        "confidence": 70
+      },
+      "node_type": "observation",
+      "status": "active",
+      "title": "Arc milestones verified by search",
+      "updated_at": "2026-12-07T16:48:56.609019Z"
+    },
+    "643abea7-84e0-423d-a474-18258f2cb3b0": {
+      "author": "Bobby Grayson",
+      "change_id": "643abea7-84e0-423d-a474-18258f2cb3b0",
+      "created_at": "2026-12-07T18:13:05.485209Z",
+      "description": "data/ledgers/events.csv: scam 8, heist 6, battle 6, betrayal 3, espionage 3, sabotage 2. Operator response: none_known 16, allowed 9, punished 2 (EBANK, Loru), reversed 1 (CVA). Fills the 2024-2026 gap: JUTSU prize-ship scam (staff comment: 'a legitimate scam contract'), FFEW/Hoth eviction 2025, Absolute Order Keepstar Aug 2025, Snuffed Out deposit scam Jan 2026, Black Hand defection Jul 2026, Loru raffle Aug 2026 (items removed, temporary ban by Fenris Creations). Corrections to data/incidents.csv: S2N Citizens is 2013 not 2014; GHSC $16,500 appears in no source found (CCP 2005 article gives 25-40B ISK); EIB figures conflict (790B Guinness, 671B Engadget 2008, 100B+ Guardian 2006); EBANK $5,000 not in the cited source; Jay Amazingness 4T traces to one Redditor (range 1.5T-20T). Not confirmed: 2013 Fountain War thefts, Carter's figures (book not retrieved), CCP post bodies for Burn Jita, Asakai, M-OEE8. Arctic Shift coverage uneven.",
+      "metadata": {
+        "branch": "main",
+        "confidence": 75,
+        "files": [
+          "data/ledgers/events.csv"
+        ]
+      },
+      "node_type": "outcome",
+      "status": "completed",
+      "title": "Events ledger built: 28 events, 7 from 2024-2026, operator response unknown for 16",
+      "updated_at": "2026-12-07T18:13:05.485209Z"
+    },
+    "64456a49-9b20-43fe-94be-2d13a7014d75": {
+      "author": "Bobby Grayson",
+      "change_id": "64456a49-9b20-43fe-94be-2d13a7014d75",
+      "created_at": "2026-12-07T17:09:43.589210Z",
+      "metadata": {
+        "branch": "main",
+        "confidence": 85
+      },
+      "node_type": "option",
+      "status": "completed",
+      "title": "Build money supply and ISK-per-dollar time series from CCP report data and public market history",
+      "updated_at": "2026-12-07T17:09:43.589210Z"
+    },
+    "662bbd69-9ffd-4d34-9397-3c0b89729772": {
+      "author": "Bobby Grayson",
+      "change_id": "662bbd69-9ffd-4d34-9397-3c0b89729772",
+      "created_at": "2026-12-07T16:57:00.072479Z",
+      "description": "R v Lakeman [2026] EWCA Crim 4: Old School RuneScape gold is property under Theft Act 1968 s.4; Jagex terms saying gold is not the player's property did not settle it; alleged 705 billion gold worth £543,123; UK Supreme Court refused permission to appeal 8 June 2026; criminal law only, case by case. Dutch Supreme Court 31 Jan 2012 upheld a RuneScape theft conviction on invested effort and exclusive control. Fairfield (2005) test: rivalrous, persistent, interconnected code is property. Bragg v. Linden (2007) was a contract holding. EVE scholarship: Carter, Treacherous Play (MIT 2022); Carter/Bergstrom/Woodford eds., Internet Spaceships Are Serious Business (2016); Mildenberger (2018) on ~400,000 EVE users; Belaza et al. (PLOS ONE 2020) on 2011-2016 trade data; Hooper (DiGRA 2020) on wealth concentration. Guðmundsson 2009 interview: player finance is trust-based with no bailouts. Frameworks to apply (inference): Greif on reputation without courts, Leeson on constraints on pirate captains, Castronova and Fairfield on guild loot allocation. Not found: Varoufakis's original posts; any corroboration of Shokrizade's claimed role at CCP in 2003; any economic model of espionage; any EVE-specific study of trust in corporations. Many items verified from search snippets only.",
+      "metadata": {
+        "branch": "main",
+        "confidence": 70
+      },
+      "node_type": "observation",
+      "status": "pending",
+      "title": "Literature strand: courts are starting to treat in-game currency as property despite publisher terms",
+      "updated_at": "2026-12-07T16:57:00.072479Z"
+    },
+    "6d406cdd-cbb7-4388-a2b5-73fcfeaf150e": {
+      "author": "Bobby Grayson",
+      "change_id": "6d406cdd-cbb7-4388-a2b5-73fcfeaf150e",
+      "created_at": "2026-12-07T17:09:43.598753Z",
+      "description": "They test the thesis with reproducible data instead of adding anecdotes. User reply, verbatim: \"yeah sounds good do it\".",
+      "metadata": {
+        "branch": "main",
+        "confidence": 85
+      },
+      "node_type": "decision",
+      "status": "completed",
+      "title": "Build the data series and frequency proxy first, ahead of Reddit reading and more searches",
+      "updated_at": "2026-12-07T17:09:43.598753Z"
+    },
+    "71db910b-5a57-4bc7-87f6-c398532fb9af": {
+      "author": "Bobby Grayson",
+      "change_id": "71db910b-5a57-4bc7-87f6-c398532fb9af",
+      "created_at": "2026-12-07T16:48:45.334986Z",
+      "description": "Python 3 article read in full, land value tax article about half verbatim, QEN Q3 2010 in full. Valve and Ars Technica articles not read.",
+      "metadata": {
+        "branch": "main",
+        "confidence": 85
+      },
+      "node_type": "outcome",
+      "status": "completed",
+      "title": "Sources read and summarized; two outbound articles and most thread text remain unread",
+      "updated_at": "2026-12-07T16:48:45.334986Z"
+    },
+    "75aa51d8-d1f2-420b-844d-9657d99bce40": {
+      "author": "Bobby Grayson",
+      "change_id": "75aa51d8-d1f2-420b-844d-9657d99bce40",
+      "created_at": "2026-12-07T17:06:46.359513Z",
+      "description": "Delivered from press, official forums, blogs and primary texts instead. Unfinished: EVE Frontier reception, 2024 to 2026 incidents and leadership statements, Reddit first-person accounts, Guðmundsson and Groen material.",
+      "metadata": {
+        "branch": "main"
+      },
+      "node_type": "outcome",
+      "status": "pending",
+      "title": "Second wave finished without Reddit: all five agents were refused reddit.com and ran out of search quota",
+      "updated_at": "2026-12-07T17:06:46.359513Z"
+    },
+    "7a1ab5ed-09c9-4b3f-8421-c8c782043d7d": {
+      "author": "Bobby Grayson",
+      "change_id": "7a1ab5ed-09c9-4b3f-8421-c8c782043d7d",
+      "created_at": "2026-12-07T17:10:15.635961Z",
+      "description": "Standard-library Python scripts in scripts/, raw downloads in data/raw/ (gitignored), derived CSVs in data/derived/. Sources: CCP Monthly Economic Report zips; data.everef.net market history for PLEX (type 29668 before the May 2017 split, 44992 after).",
+      "metadata": {
+        "branch": "main",
+        "files": [
+          "scripts/",
+          "data/derived/",
+          ".gitignore"
+        ]
+      },
+      "node_type": "action",
+      "status": "completed",
+      "title": "Build reproducible series: money supply, PLEX-implied dollars per billion ISK, and heists as a share of money supply",
+      "updated_at": "2026-12-07T17:15:55.502002Z"
+    },
+    "7b702a6f-e637-4006-b7e5-19010ddeeb4d": {
+      "author": "Bobby Grayson",
+      "change_id": "7b702a6f-e637-4006-b7e5-19010ddeeb4d",
+      "created_at": "2026-12-07T16:48:56.592628Z",
+      "description": "2005 Guiding Hand Social Club: ~30B ISK, $16,000 to $16,500. 2009 EBANK: ~200B ISK, about $5,000 actually cashed out. 2017 The Judge / Circle of Two: 1.5T ISK gain, about $10,000 (one loss estimate $60,000). 2023 Event Horizon Expeditionaries shareholder-vote takeover: 2.23T ISK, about $22,300 (organizer's estimate). Record battles are far larger: B-R5RB 2014 $300,000 to $330,000 and 75 titans; M2-XFE 2020-21 $378,012 and 257 titans. Inference, not sourced: ISK inflation absorbed the growth; dollar conversions are inconsistent across sources so this is indicative only.",
+      "metadata": {
+        "branch": "main",
+        "confidence": 70
+      },
+      "node_type": "observation",
+      "status": "active",
+      "title": "Heists grew about 75 times in ISK but stayed roughly flat in dollars",
+      "updated_at": "2026-12-07T16:48:56.592628Z"
+    },
+    "7bb7c428-4a36-4a79-b943-b78fb5c33be9": {
+      "author": "Bobby Grayson",
+      "change_id": "7bb7c428-4a36-4a79-b943-b78fb5c33be9",
+      "created_at": "2026-12-07T16:48:56.616362Z",
+      "description": "No data found on whether rising asset value suppresses conflict. Famous cases are press-selected and most figures come from perpetrators. Band of Brothers motives are contested. A reported multi-trillion ISK theft by a former Goonswarm fleet commander rests on a Reddit post with no date and was left out.",
+      "metadata": {
+        "branch": "main",
+        "confidence": 70
+      },
+      "node_type": "observation",
+      "status": "active",
+      "title": "Open gaps in the analysis",
+      "updated_at": "2026-12-07T16:48:56.616362Z"
+    },
+    "7c70d15d-c3ea-4337-ad66-33e6d955f6c5": {
+      "author": "Bobby Grayson",
+      "change_id": "7c70d15d-c3ea-4337-ad66-33e6d955f6c5",
+      "created_at": "2026-12-07T16:48:56.582816Z",
+      "description": "License agreement prohibits real-money trading of characters, items and currency (current wording not confirmed). PLEX (November 2008) prices ISK in dollars in one direction only. EBANK's CEO was banned in 2009 for selling ISK, not for embezzling it; the Circle of Two leader was banned in 2017 for a real-world threat while the thief kept playing. Guinness describes the $378,012 M2-XFE figure as effort-value, not money spent.",
+      "metadata": {
+        "branch": "main",
+        "confidence": 70
+      },
+      "node_type": "observation",
+      "status": "active",
+      "title": "Players hold value without ownership; CCP polices the cash boundary, not betrayal",
+      "updated_at": "2026-12-07T16:48:56.582816Z"
+    },
+    "8794ab98-84cd-476f-9a4b-d391aa0ae6f8": {
+      "author": "Bobby Grayson",
+      "change_id": "8794ab98-84cd-476f-9a4b-d391aa0ae6f8",
+      "created_at": "2026-12-07T16:57:43.165294Z",
+      "description": "USD per billion ISK, PLEX-implied vs black market (Nosy Gamer blog, read on page): 2009 about $70 vs $23 to $67; Apr 2014 $24.33 vs $23.92; Aug 2014 about $21.92 vs $13; Oct 2016 about $15.19 vs $6.75. Inference: discount went from near parity in early 2014 to over 50% by late 2016. I Want ISK seizure: CCP published no figure; money supply fell 24.8T ISK on 12 Oct 2016, worth $376,632 at PLEX rates or $167,400 at black-market rates; the $620,000 figure used in the first pass is a secondhand Polygon estimate and should be replaced. CCP enforcement: Unholy Rage 22 Jun 2009 banned ~6,200 accounts (about 2% of active), CPU per user down ~30%; May 2014 to Mar 2015 13,239 bans; H1 2019 botting 12,446, RMT 5,101, hacking 4,385; 2021 70,492 accounts banned. 31% of hacked accounts belonged to ISK buyers (May 2014 to Mar 2015). Blackout 12 Jul to 16 Sep 2019: faucet minus sink fell from ~21T in June to ~3T in July (imperium.news, confounded by other changes). PLEX for Good: $1,256,470 raised across 11 drives since 2005, a sanctioned route for value to leave the game. Tax: CJEU C-472/24 (Mar 2026) held RuneScape gold sales subject to VAT. Not found: any CCP dollar estimate of the illicit market; black-market prices after 2021; any tax or court treatment of ISK itself.",
+      "metadata": {
+        "branch": "main",
+        "confidence": 75
+      },
+      "node_type": "observation",
+      "status": "pending",
+      "title": "Real-money trading strand: a dated dollar price of ISK exists, and the black market trades at a widening discount",
+      "updated_at": "2026-12-07T16:57:43.165294Z"
+    },
+    "8b30ba11-4ac8-452f-9dab-55fd513cc23b": {
+      "author": "Bobby Grayson",
+      "change_id": "8b30ba11-4ac8-452f-9dab-55fd513cc23b",
+      "created_at": "2026-12-07T16:48:56.624393Z",
+      "metadata": {
+        "branch": "main",
+        "confidence": 70
+      },
+      "node_type": "outcome",
+      "status": "completed",
+      "title": "First-pass analysis delivered in chat with sources; no document written yet",
+      "updated_at": "2026-12-07T16:48:56.624393Z"
+    },
+    "8e73d3f7-7260-4126-a739-87cb75f05253": {
+      "author": "Bobby Grayson",
+      "change_id": "8e73d3f7-7260-4126-a739-87cb75f05253",
+      "created_at": "2026-12-07T17:04:55.541024Z",
+      "description": "The real-money trading and Frontier agent reported the search tool refuses reddit.com and the shared 200-search session limit was exhausted before it reached EVE Frontier reception and 2024 to 2026 leadership statements. Findings it did get (official forums, blogs): black market vs in-game price per billion ISK in late 2021 was $6.44 vs $13.06 (Oct), $8.66 vs $12.40 (Nov), $7.18 vs $13.12 (Dec) per Nosy Gamer; official PLEX rate about $7.56 to $7.72 per billion in July 2025, $6.18 during a 20% sale, which is at or below the 2021 black-market level (inference: squeezes sellers). CCP says RMT ISK comes from botters, card fraudsters and hacked accounts, and corporations appear as victims with assets stripped and sold. No CCP-confirmed RMT ban of an alliance leader or rental operator 2020 to 2026 found; CCP does not publish bans by group. One unproven 2022 forum accusation against Fraternity. No source shows real-money returns motivate holding territory. A 2021 forum thread asking whether players own assets was closed in 37 minutes with no CCP reply.",
+      "metadata": {
+        "branch": "main",
+        "confidence": 75
+      },
+      "node_type": "observation",
+      "status": "pending",
+      "title": "Reddit is blocked by the search and fetch tools, and the session's 200-search quota ran out",
+      "updated_at": "2026-12-07T17:04:55.541024Z"
+    },
+    "8f986201-704b-4bac-90ac-eaa5a9f16389": {
+      "author": "Bobby Grayson",
+      "change_id": "8f986201-704b-4bac-90ac-eaa5a9f16389",
+      "created_at": "2026-12-07T17:00:36.410480Z",
+      "description": "Five strands: Reddit heist and spy first-person accounts including 2024 to 2026; Reddit economy discussion; counterintelligence practice and frequency proxies; real-money trading allegations and EVE Frontier reception; primary-source gap filling (current EULA, Carter's Treacherous Play, PC Gamer heist pieces, Varoufakis posts).",
+      "metadata": {
+        "branch": "main",
+        "confidence": 85,
+        "prompt": "keep digging, build a team of opus 5.5 agents and start hunting on reddit too"
+      },
+      "node_type": "goal",
+      "status": "completed",
+      "title": "Second research wave: team of Opus 5.5 agents, adding Reddit as a source",
+      "updated_at": "2026-12-07T17:06:47.775178Z"
+    },
+    "92c66ff5-a92c-41af-8f65-b7409244b217": {
+      "author": "Bobby Grayson",
+      "change_id": "92c66ff5-a92c-41af-8f65-b7409244b217",
+      "created_at": "2026-12-07T18:50:58.729801Z",
+      "metadata": {
+        "branch": "main"
+      },
+      "node_type": "outcome",
+      "status": "completed",
+      "title": "Outline, chart list and assumption list delivered for review (gate 1 of 3); ledgers not started",
+      "updated_at": "2026-12-07T18:50:58.729801Z"
+    },
+    "96baf8a7-44d6-4511-b9e0-b0b8aafc32bf": {
+      "author": "Bobby Grayson",
+      "change_id": "96baf8a7-44d6-4511-b9e0-b0b8aafc32bf",
+      "created_at": "2026-12-07T17:05:20.144794Z",
+      "description": "Reddit fetch and search both refused; findings come from Kotaku, MMOBomb, TechRadar, mmorpg.com, mein-mmo and INN, read in full. 2017 Circle of Two: per Kotaku, two Imperium delegates on CCP's elected player council cultivated The Judge for about a year at council summits in Reykjavik and agreed a price for the Keepstar; The Judge's own estimate 1.5T ISK, Kotaku's conversion about $20,000; CCP's only reported action was banning the victim leader. 2023 Event Horizon Expeditionaries: clean alt plus partner account moved shares, called a CEO vote, waited 72 hours with only their two votes cast; 130B from wallets, 2.23T total; the thief himself gave $22,309. Nov 2023 Goonswarm: Pandemic Legion says it planned the theft with the insider for months; CCP stopped clone destruction at downtime as a conscious decision and refused to destroy the saved clones afterwards. New case: Sept 2018, BlueMelon took 18 Alliance Tournament prize ships from Pandemic Legion, valued about 5.5T ISK (notional, no real market), framed as revenge for a titan stolen seven years earlier. No incident from 2024 to 2026 found; the search was cut short by the quota, so absence is not evidence. Dollar framing comes from the press and thieves; victims speak of trust. Reddit threads to open by hand: r/Eve 12a6szd, 17uzzji, 17v2xtd, 17vgj18, 180rd2q, 6zkaxi, 9gdjjc.",
+      "metadata": {
+        "branch": "main",
+        "confidence": 65
+      },
+      "node_type": "observation",
+      "status": "pending",
+      "title": "Reddit heist strand: no Reddit thread read; press detail shows betrayal brokered through the player council and a 5.5T ISK theft in 2018",
+      "updated_at": "2026-12-07T17:05:20.144794Z"
+    },
+    "9a7abbda-2040-40f5-a502-d95270592db0": {
+      "author": "Bobby Grayson",
+      "change_id": "9a7abbda-2040-40f5-a502-d95270592db0",
+      "created_at": "2026-12-07T17:05:39.691683Z",
+      "description": "No Reddit content; sources are the official forums and the Nosy Gamer blog. USD per billion ISK per Nosy Gamer: $15.75 (Mar-Apr 2017), $11.12 (Feb 2020, arithmetic not shown), $15.01 (Feb 2021), $7.49 (early Jul 2025), $8.99 (18 Nov 2025). These are below the list-price series from the macro strand (e.g. $15.3 for Jun 2020, $9.6 for Dec 2026) because they use discounted bundles; at 4.6M ISK per PLEX the 2026 value is about $9.78 at his implied rate or $7.07 at the 20,000-PLEX list bundle (inference). PLEX in ISK: 3.7M (Feb 2019), 3.18M to 4.2M (Apr to Aug 2022, after the subscription increase), 6.4M (Dec 2024), ~6M to ~5M after the global PLEX market launched in early July 2025, under 4.6M (late Apr 2026). Nov 2025 store sale cut a month of game time from 500 to 400 PLEX and the 20,000 bundle from $650 to $458; record 3.8M PLEX traded on 24 Dec 2025. Multiboxing: Fanfest 2022 figure of about 2.6 accounts per player is snippet-only and unconfirmed; a forum poster says an outage limiting one login per player cut the count from ~18k to ~5k. Active ISK Delta: 80.4T left in Feb 2025; Jul 2023 was minus 107.1T. PC Gamer headline: 1.142 quadrillion ISK destroyed in 2025, 'over $6 million', implying about $5.25 per billion (headline only). Not found: wealth concentration, alliance net worth, titan or Keepstar costs by year, titan counts after 2012.",
+      "metadata": {
+        "branch": "main",
+        "confidence": 65
+      },
+      "node_type": "observation",
+      "status": "pending",
+      "title": "Community economy strand: dollar value of ISK depends on PLEX bundle by about 40%; concurrent-user counts may overstate people 2 to 4 times",
+      "updated_at": "2026-12-07T17:05:39.691683Z"
+    },
+    "a60cd097-bc42-4a5b-90ca-d2d286afa943": {
+      "author": "Bobby Grayson",
+      "change_id": "a60cd097-bc42-4a5b-90ca-d2d286afa943",
+      "created_at": "2026-12-07T17:21:27.389653Z",
+      "description": "data/derived/same_corp_kills_yearly.csv, 459 sampled days, hulls worth at least 100M ISK (Oct 2026 values), all player attackers in the victim's corporation, per 10,000 such kills. High Sec: 227 to 350 in 2008 to 2013, 128 in 2014, 40 to 51 in 2015 to 2017, 13 to 31 in 2021 to 2025 (counts fall from 67 to 107 a year to 2 to 7). Low Sec: 29 (2008) to 1 to 6 (2021 to 2025), tiny counts. Wormhole: about 190 to 250 in 2009 to 2014 (93 in 2013), 48 to 118 since. Sovereign nullsec: 29 to 46 in 2008 to 2014, 62 to 103 in 2015 to 2019, 137 (2022), 213 (2025), 498 (2026); the rise is spread across days (median sampled day 4 kills in 2017, 10 in 2022, 18 in 2025, 43 in 2026). All bands: 49 to 73 for 2008 to 2019, 291 in 2026. Profile of CCP's Oct 2026 kill data in sovereign nullsec, losses of at least 100M ISK: 4,154 of 45,969 were same-corporation (9.0% by count, 11.1% by value, 2.14T of 19.4T ISK), across 437 corporations (top five 17%); victims are mainly capsules and tech-one battleships (type ids 645, 643, 642, 47466), and in half the cases killer and victim fly the same hull. Inference: these are players' own characters killing each other; insurance arbitrage after the 2025 to 2026 mineral price fall is a hypothesis, echoing the 2009 to 2010 episode in the Q3 2010 newsletter, not verified. Implications: the proxy cannot measure betrayal in nullsec; CCP destruction totals include a material self-inflicted share. Theft and espionage are not measured at all.",
+      "metadata": {
+        "branch": "main",
+        "confidence": 65,
+        "files": [
+          "scripts/same_corp_kills.py",
+          "data/derived/same_corp_kills_sample.csv",
+          "data/derived/same_corp_kills_yearly.csv"
+        ]
+      },
+      "node_type": "outcome",
+      "status": "pending",
+      "title": "Frequency proxy built but only partly interpretable: the 2015 friendly-fire switch cut high-security same-corporation kills about 85%; the nullsec rise since 2022 looks self-inflicted",
+      "updated_at": "2026-12-07T17:21:27.389653Z"
+    },
+    "a61cccd9-76e2-4072-9a7d-adc4f2b4ccc4": {
+      "author": "Bobby Grayson",
+      "change_id": "a61cccd9-76e2-4072-9a7d-adc4f2b4ccc4",
+      "created_at": "2026-12-07T18:50:58.721118Z",
+      "description": "Same format as the EVE article. Three gates: outline/charts/assumptions, then ledgers, then draft. Proposed to live in its own power/ subtree so it does not collide with the EVE build in article/ and data/.",
+      "metadata": {
+        "branch": "main",
+        "prompt": "much like the EVE story being built by another agent now, put together a similar infographic page and report on this\n\nBRIEF: “Where the Lines Cross” (working title)US power supply, demand and price, 2025-2030The pieceA long-form, chart-led explanatory article in the manner of a major newspaper’s\ninteractive desk (no newspaper branding). Same format as\nhttps://bobbby.online/trees_latest: numbered chapters, plain prose,\nscroll-stepped charts, source cards. This is a high-level view, not a working\nmodel. Show the arithmetic in tables a reader can check by hand. Do not build\nan hourly dispatch or clearing engine.\nThe questionWhen expected US power demand is set against known supply additions, where do\nsupply and demand cross in each major grid, and what does that imply for\nwholesale power prices each year from 2025 to 2030?\n\nThree things set the answer in every region. Assess each region against all three:\n\n\nPhysics - the stack: what can generate, at what marginal cost, in which hours.\nTiming - what can actually be built or connected by when (queues, turbines,transmission, permitting).\nPolicy - who is allowed to pay what (price caps, large-load tariffs, costallocation, retirement delays, affordability politics).The story lives where the three disagree: where the economics imply one priceand the rules deliver another.\n\n\nWorking hypothesis (try to break it): through 2030 the shortage is firm capacity\nat peak, not energy across the year. The price signal lands first in capacity\nand scarcity pricing, and policy decides how much of it reaches energy prices\nand bills. Give the evidence against it equal prominence.\nRegionsFull depth: PJM, ERCOT, MISO, CAISO.\nLighter: SPP, NYISO, ISO-NE, the Southeast, the non-CAISO West.\nTreat each as its own market. Say plainly what “the power price” means in each\n(energy-only, energy plus capacity, or regulated cost of service).\nResearch lanes (one agent or team each)A. Demand. Pull accelerator shipments through to grid load, one stated\nassumption per step: units, power per unit, server and cooling overhead,\nutilization, US share, regional siting, lag from shipment to energization.\nCross-check against utility and grid-operator large-load forecasts and the\nhaircuts operators apply to them. Add non-data-center growth. Output:\ndemand.csv by region and year, low / base / high.\nB. Supply. Existing fleet by fuel; announced and delayed retirements; additions\nunder construction versus merely queued; historical queue completion rates;\naccredited (not nameplate) capacity. Output: supply.csv.\nC. Cost curve. Marginal cost by technology at stable fuel prices; a stylized\nmerit order per region for 2025 and 2030; cost of new entry (gas turbines,\nsolar plus storage, nuclear uprates and restarts) at current capex, lead\ntimes and LCOE benchmarks. If a shortfall must be met by new build, show how\nthat reshapes the curve.\nD. Shape. Instead of 8,760 hours: four to six representative conditions per\nregion (summer evening peak, winter morning peak, mild midday, low-wind\nweek). Show how intermittent output moves the crossing in each.\nE. Prices so far. Wholesale energy, capacity and forward prices by region,\n2019 to today. 2025 and 2026 are now actuals: use them to test the method.\nF. Policy. Every rule that moves price or who pays it: caps and collars,\nlarge-load tariffs, co-location and interconnection orders, bring-your-own-\ngeneration, retirement delays, tax-credit changes, state legislation. Tag\neach as changing the price, changing who pays, or changing the timeline.\nG. Verification, independent of A-F. Re-open every source; confirm every\nnumber, date and quote.\nH. Writing and build.\nEvidence rules\nPrimary sources first: EIA, grid-operator forecasts and auction reports,market monitors, FERC and state commission orders, NERC, national labs,utility filings and resource plans. Sell-side and press only where no primaryrecord exists, and say so.\nEvery number is a ledger row: source, URL, publication date, vintage.\nForecasts are claims. Name the forecaster and the vintage, and show howearlier vintages of the same forecast missed.\nLabel every figure as fact, inference or assumption.\nRanges, not point estimates. No false precision.\nState the stable-fuel assumption once, with one sensitivity.\nGive the case for higher prices and the case for lower prices in each region.\nPublic data only. No firm positions, theses or internal views on the page.\nResearch input, not advice. Human review before it informs any decision orleaves the firm.\nNOT YET KNOWN and CORRECTION cards as in the model.\nCharts (each stepped, each titled with its finding)\nThree demand numbers: what the chips imply, what utilities forecast, whathas actually connected.\nThe moving forecast: each operator’s load outlook by the year it was issued.\nThe stack: merit order per region, now and 2030, with the demand band laidover it and the crossing marked.\nThe gap: firm additions minus retirements against peak growth, by regionand year.\nWhat new supply needs versus what the market pays.\nSame grid, different hour: where the crossing moves across therepresentative conditions.\nPrices so far, by region.\nPolicy grid: region by intervention type by year.\nThe answer table: region by year - price direction and range, bindingconstraint, confidence, what would change it.Skip any chart the data cannot support, and say why on the page.\nProseShort declarative sentences. Gloss every term in one clause; assume a smart\nreader who does not work in power. One chapter per major region, plus demand,\nsupply, cost of new build, policy, and a closing synthesis. 4,000-6,000 words.\nSeed leads (confirm or discard each)PJM capacity auctions clearing at the cap and short of the reliability\nrequirement; the gap between capped and uncapped clearing prices; ERCOT’s\nlarge-load queue and the discount applied to utility-reported load; FERC’s\nco-location and large-load orders; federal retirement-delay orders; gas turbine\nbacklogs; nuclear restarts and uprates; expedited interconnection tracks; wind\nand solar tax-credit changes; state large-load tariffs and moratoria; federal\nratepayer-protection bills; behind-the-meter generation; demand flexibility.\nDeliverables\nLedgers as CSV (demand, supply, cost, prices, policy) with a data dictionary.\nVerification report: every claim, its source, pass or fail.\nThe article as one self-contained HTML page, ending on the answer table.\nA visible list of what was not researched.\nProcessOutline, chart list and assumption list first, then stop for review. Ledgers\nnext, then stop again. Draft last."
+      },
+      "node_type": "goal",
+      "status": "active",
+      "title": "Produce \"Where the Lines Cross\": a chart-led long-form article on US power supply, demand and price by grid, 2025-2030",
+      "updated_at": "2026-12-07T18:50:58.721118Z"
+    },
+    "a9734b21-4784-4bc8-81d5-ce4e1046a27a": {
+      "author": "Bobby Grayson",
+      "change_id": "a9734b21-4784-4bc8-81d5-ce4e1046a27a",
+      "created_at": "2026-12-07T18:16:54.584244Z",
+      "description": "data/ledgers/commercialization.csv (51 rows) and prices.csv (71 rows; 2 unquoted: one NOT YET KNOWN, one inferred). Price findings applied to scripts/build_series.py and build_economy.py: launch subscription was 12.95 (not 14.95), rising to 14.95 between 2003-08-11 and 2004-02-29; 2 PLEX for 34.99 confirmed 2009-02 and 2015-06 (2010-2014 unobserved); 500 PLEX 19.99 from 2017-05-09 confirmed from archived store; 24.99 from 2022-05-17; .99 endings dropped 2025-07-25 (500 PLEX 25, month 20 inferred). Real subscription in Oct 2026 dollars is now 23.79 in Jun 2003 (was 27.47). Corrections: 2018 Pearl Abyss base price 225.9M USD, closed 22 Oct 2018; earn-out payment status has no primary source; 2022 post says first change 'since 2004'; monocle 70 USD is a press headline (12,000 Aurum per PC Gamer); Nov 2025 '400 PLEX month' never stated by the operator; Frontier terms call tokens testnet-only with no real-world value. Pre-PLEX: time codes from Sept 2004, secure ISK trading roughly late 2006, off-system trades disallowed Sept 2007; no ISK price before Nov 2008 found. Gaps: PLEX dollar prices 2010-2014, 45 and 43 rows without archive links.",
+      "metadata": {
+        "branch": "main",
+        "confidence": 80,
+        "files": [
+          "data/ledgers/commercialization.csv",
+          "data/ledgers/prices.csv",
+          "scripts/build_series.py",
+          "scripts/build_economy.py",
+          "data/ledgers/economy_monthly.csv"
+        ]
+      },
+      "node_type": "outcome",
+      "status": "completed",
+      "title": "Commercialization and price ledgers built (51 and 71 rows); economy series rebuilt on sourced prices",
+      "updated_at": "2026-12-07T18:16:54.584244Z"
+    },
+    "ad68b184-8815-4c45-a55d-84d7e0c0dc40": {
+      "author": "Bobby Grayson",
+      "change_id": "ad68b184-8815-4c45-a55d-84d7e0c0dc40",
+      "created_at": "2026-12-07T17:06:43.158904Z",
+      "description": "Carter, Treacherous Play (MIT Press 2022), chapter 2 read in full from the open-access PDF: scamming is 'social, player-versus-player combat'; CEO Hilmar Pétursson (interview 16 Apr 2019): 'if betraying trust does not have severe consequences, then giving trust doesn't really mean anything', and concedes some scamming 'has gotten out of control' against new players; 'I estimate that fewer than 1 percent of EVE players pursue this way of playing the game'; more players quit after being scammed than after losing equal value in combat; no count of EVE interviewees given; Guiding Hand Social Club and Band of Brothers do not appear in the book. Cases in Carter: Phaser Inc one trillion ISK 'worth around $38,000' (Engadget said $51,677.50); Titans 4 U 850B (Engadget said 800B); 2013 Fountain War thefts of 350B and 130B and spies seeding errors into an enemy logistics document. PC Gamer 2017 (read in full): Keepstar sold for 400B; total about 1.5T, 'around $10,000 USD, though there's no way to cash out'; asset recovery costs 15%; about 4,000 of 5,000 members left Circle of Two. R v Lakeman [2026] EWCA Crim 4 (read in full): para 85 gold pieces have 'ascertainable monetary value' and may be traded 'both in the game and outside the game'; para 46 contract terms are 'not determinative'; para 79 limited to RuneScape gold, case by case. Supreme Court status conflicts between agents: one fetched the UKSC page and reported permission refused 8 June 2026, another saw 'pending' in a snippet. Varoufakis TF2 arbitrage post (read on gwern.net mirror): barter prevailed with no currency item emerging; arbitrage spikes at new releases then wanes. EULA: only an undated Steam-hosted copy readable; current 2026 text, entity name and any PLEX clause unverified. Still unread: Varoufakis's other two posts, Guðmundsson talks and the newsletter archive, Groen.",
+      "metadata": {
+        "branch": "main",
+        "confidence": 80
+      },
+      "node_type": "observation",
+      "status": "pending",
+      "title": "Primary sources: CCP's design position is that trust only means something if betrayal has consequences; Carter estimates under 1% of players pursue treachery",
+      "updated_at": "2026-12-07T17:06:43.158904Z"
+    },
+    "ad7910fc-b325-4a93-9c7f-bc7176d258a4": {
+      "author": "Bobby Grayson",
+      "change_id": "ad7910fc-b325-4a93-9c7f-bc7176d258a4",
+      "created_at": "2026-12-07T18:45:20.453067Z",
+      "description": "article/build.py reads the ledgers and writes article/index.html (one self-contained file, about 208 KB, no network requests) from article/template.html. About 5,870 words, 12 chapters in 4 parts plus verdict and not-researched list. 96 citations resolve to 94 ledger rows (build fails on a missing row), 10 not-yet-known cards, 4 correction cards. Seven stepped charts in plain SVG and JavaScript: price of 30 days in ISK and dollars per billion ISK; subscription nominal and real; money supply indexed in ISK and dollars; 134 rulings by conduct; events by dollar equivalent; convertibility and rule-change timeline; same-corporation kills before and after 2015; plus a static before/after panel of three clauses. Also writes data/ledgers/events_valued.csv. Three planned charts not drawn and explained on the page. Each chart state checked by screenshot (index.html#sheet); in-place scrolling not checked in a real browser. Page carries a draft banner: verification lane G not yet run, data dictionary not written, rules lane agent not yet reported.",
+      "metadata": {
+        "branch": "main",
+        "files": [
+          "article/build.py",
+          "article/template.html",
+          "article/index.html",
+          "data/ledgers/events_valued.csv"
+        ]
+      },
+      "node_type": "action",
+      "status": "completed",
+      "title": "Assemble the article page: build script, prose draft, seven charts, source cards",
+      "updated_at": "2026-12-07T19:02:07.602655Z"
+    },
+    "bc6e747b-54cb-4df8-9b3c-69c9b0b9fd60": {
+      "author": "Bobby Grayson",
+      "change_id": "bc6e747b-54cb-4df8-9b3c-69c9b0b9fd60",
+      "created_at": "2026-12-07T17:35:57.052132Z",
+      "description": "User reply, verbatim: \"yes you may\", to the offered defaults: yes to archive.org and Arctic Shift, yes to the chart changes (three additions, chart 6 as a timeline) and chapter 8, start with ledger work that needs no web search. Next gate: stop again after ledgers.",
+      "metadata": {
+        "branch": "main"
+      },
+      "node_type": "decision",
+      "status": "completed",
+      "title": "Proceed to ledgers: archive.org by command line, Reddit via Arctic Shift, three added charts, chapter 8 kept",
+      "updated_at": "2026-12-07T17:35:57.052132Z"
+    },
+    "bc9a8ac5-4340-40b6-8cbf-2ff883809f5f": {
+      "author": "Bobby Grayson",
+      "change_id": "bc9a8ac5-4340-40b6-8cbf-2ff883809f5f",
+      "created_at": "2026-12-07T17:05:12.374398Z",
+      "description": "Brave Collective policy page (read, modified 2026-12-01) requires ESI checks on all prospective members, valid tokens for every character, and bars names on a shared Imperium blacklist. Forum posters (2024) say practically every nullsec bloc runs ESI checks but spies pass with alts on separate emails. 2017 Circle of Two: all structures sat in one holding corporation owned by the leader. 2023 Goonswarm: the leader gave a ten-year member full director 'because I trust him', against usual practice; estimated three months to recover (mein-mmo paraphrase). 2016: an Imperium fleet commander and director was unmasked as a leaker; the Imperium survived. Spy pay: one ex-Goonswarm intelligence member says the agency would not pay him unless he threatened to quit; a leak forum reportedly cost 1 billion ISK a month. Verdict: hardening partly supported, weak to moderate evidence; survivability may reflect target size, not better controls. Better framing: catastrophic failure depends on who gets director, not on how many spies get in. No frequency series exists. Buildable proxies: killmails where attacker corporation equals victim corporation per year from bulk archives; alliances losing over 50% of members in 30 days from dotlan; sudden Keepstar or Fortizar ownership changes; r/Eve keyword post counts. Not found: any espionage credited with deciding the 2020 to 2021 war or later wars; leadership statements 2020 to 2026. Two mein-mmo.de pages contained hidden text asking for an email to be sent; ignored.",
+      "metadata": {
+        "branch": "main",
+        "confidence": 60
+      },
+      "node_type": "observation",
+      "status": "pending",
+      "title": "Counterintelligence strand: intake vetting is professional, trust at the top is still personal; hardening only partly supported",
+      "updated_at": "2026-12-07T17:05:12.374398Z"
+    },
+    "bdb7db30-334e-4d0a-bc22-c69dbf45f6c5": {
+      "author": "Bobby Grayson",
+      "change_id": "bdb7db30-334e-4d0a-bc22-c69dbf45f6c5",
+      "created_at": "2026-12-07T17:09:43.596877Z",
+      "description": "Deferred: blocked until the session search quota resets or is raised.",
+      "metadata": {
+        "branch": "main",
+        "confidence": 85
+      },
+      "node_type": "option",
+      "status": "rejected",
+      "title": "Rerun unfinished web searches on EVE Frontier and 2024 to 2026 incidents",
+      "updated_at": "2026-12-07T17:09:43.596877Z"
+    },
+    "c0c34c5d-63ad-465e-9708-6a5043a70834": {
+      "author": "Bobby Grayson",
+      "change_id": "c0c34c5d-63ad-465e-9708-6a5043a70834",
+      "created_at": "2026-12-07T17:40:46.416405Z",
+      "description": "data/ledgers/economy_monthly.csv, 283 months (May 2003 to Nov 2026), nine documented splices (S1 to S9 in scripts/build_economy.py). Subscription in October 2026 dollars (BLS CPI-U): $27.47 (Jun 2003), $23.39 (Jun 2009), $20.60 (Jun 2017), $18.57 (Jun 2021), $22.77 (Jun 2022 after the rise to $19.99), $19.99 (Nov 2026). ISK for 30 days of game time: 408M (Jun 2009), 728M (Jun 2014), 1,384M (Jun 2017), 2,027M (Jun 2019), 1,306M (Jun 2020), 3,036M (Jun 2025), 2,442M (Nov 2026). Players (eve-offline.net ten-day buckets, monthly mean; the site does not say whether a bucket is a peak or an average): 6,119 (Jun 2003), 54,762 (Jun 2011), 57,172 (Jun 2013), 34,989 (Jun 2015), 27,609 (Jun 2021), 36,672 (Jun 2026). Gap: no ISK price of game time before November 2008, because game time codes traded through forums, not the market. The 2003 subscription price is carried at $14.95 unverified.",
+      "metadata": {
+        "branch": "main",
+        "confidence": 80,
+        "files": [
+          "scripts/build_economy.py",
+          "data/ledgers/economy_monthly.csv",
+          "data/ledgers/players_yearly_peak.csv"
+        ]
+      },
+      "node_type": "observation",
+      "status": "pending",
+      "title": "Economy ledger built: a month of play costs about the same in real dollars as in 2011, and six times as much in ISK as in 2009",
+      "updated_at": "2026-12-07T17:40:46.416405Z"
+    },
+    "c2024b66-eef2-40e4-895b-3763a8b2e3ec": {
+      "author": "Bobby Grayson",
+      "change_id": "c2024b66-eef2-40e4-895b-3763a8b2e3ec",
+      "created_at": "2026-12-07T16:48:45.319721Z",
+      "description": "Cited in comment 4114791; http://cdn1.eveonline.com/community/QEN/QEN_Q3-2010.pdf, 52 pages, read in full. Money supply 400T ISK (226T on active accounts). Bounty faucet 67T in the quarter, up 64% in a year; top five sinks 21T. June 2010 insurance change removed a mineral price floor. Nocxium up 52% in September from supply cut plus manipulation. Planetary commodities up 185% and 451% in July after moving from NPC to player production. 6.9T ISK of ships destroyed in PvP in July. About 330,000 subscribers. Internal inconsistencies: Table 1 Gallente share 20.5% vs 25.3% in text; Table 6 headers say Q1/Q2 for Q2/Q3 data.",
+      "metadata": {
+        "branch": "main",
+        "confidence": 85
+      },
+      "node_type": "observation",
+      "status": "active",
+      "title": "CCP's Q3 2010 Quarterly Economic Newsletter is the only primary source with EVE economic data",
+      "updated_at": "2026-12-07T16:48:45.319721Z"
+    },
+    "ccc832ef-12fb-4255-b091-4c403c3602f0": {
+      "author": "Bobby Grayson",
+      "change_id": "ccc832ef-12fb-4255-b091-4c403c3602f0",
+      "created_at": "2026-12-07T17:09:43.592785Z",
+      "metadata": {
+        "branch": "main",
+        "confidence": 85
+      },
+      "node_type": "option",
+      "status": "completed",
+      "title": "Build a betrayal-frequency proxy from public kill archives (attacker and victim in the same corporation, by year)",
+      "updated_at": "2026-12-07T17:09:43.592785Z"
+    },
+    "d36429a7-4ab8-40d4-8754-76689eec4ead": {
+      "author": "Bobby Grayson",
+      "change_id": "d36429a7-4ab8-40d4-8754-76689eec4ead",
+      "created_at": "2026-12-07T17:09:43.594421Z",
+      "description": "Deferred, not rejected: comes after the data builds.",
+      "metadata": {
+        "branch": "main",
+        "confidence": 85
+      },
+      "node_type": "option",
+      "status": "rejected",
+      "title": "Read Reddit threads through the user's Chrome browser",
+      "updated_at": "2026-12-07T17:09:43.594421Z"
+    },
+    "e3cc3ffa-cc23-4063-b391-11bc0685f318": {
+      "author": "Bobby Grayson",
+      "change_id": "e3cc3ffa-cc23-4063-b391-11bc0685f318",
+      "created_at": "2026-12-07T17:58:52.495142Z",
+      "description": "data/ledgers/law.csv: 12 cases, 9 scholarship, 3 statutes, 3 theory, 2 regulation, 1 report. Convention check: 0 quotes of 15+ words, 1 row unquoted (China placeholder, NOT YET KNOWN), 8 rows without an archive URL, 61 raw files saved. Settled: Lakeman permission to appeal REFUSED by UK Supreme Court on 8 June 2026 (UKSC/2026/0036); the page's stale status label explains the earlier 'pending' snippet. CJEU C-472/24 confirmed from the judgment (5 March 2026, Second Chamber): RuneScape gold is not currency or a voucher, VAT due; para 28 relies on terms under which game products 'do not belong to the players'. Evidence against 'the licence settles it': Lakeman para 46, Hoge Raad 2012 para 3.6.3, Bragg 2007, Evans 2012. Evidence for: CJEU ruling, Mason, Kater. Gaps: Lehdonvirta and Castronova 2014 not read; Li Hongchen from 2003 press only; Korean reasoning from a secondary newsletter; Lessig quoted from Code v2 not the 1999 edition.",
+      "metadata": {
+        "branch": "main",
+        "confidence": 85,
+        "files": [
+          "data/ledgers/law.csv"
+        ]
+      },
+      "node_type": "outcome",
+      "status": "completed",
+      "title": "Law ledger built: 30 rows, 29 quotes confirmed against saved raw text",
+      "updated_at": "2026-12-07T17:58:52.495142Z"
+    },
+    "fb099eed-5f27-4401-8773-0487f5fe6094": {
+      "author": "Bobby Grayson",
+      "change_id": "fb099eed-5f27-4401-8773-0487f5fe6094",
+      "created_at": "2026-12-07T16:48:56.600594Z",
+      "description": "Inference. One director disbanded Band of Brothers in February 2009 (QEN recorded a 188% jump in starbases destroyed afterward); one diplomat stripped a ~4,000-member alliance in 2017. Real money entered as war finance: a gambling site reportedly bankrolled mercenaries in the 2016 war and CCP seized assets estimated at $620,000 citing real-money trading. Governance was a target too: the 2007 t20 developer scandal led to the elected player council; in 2019 CCP banned a council member for insider dealing, then withdrew the charge and apologized.",
+      "metadata": {
+        "branch": "main",
+        "confidence": 70
+      },
+      "node_type": "observation",
+      "status": "active",
+      "title": "What scaled in espionage was organizational leverage, not theft size",
+      "updated_at": "2026-12-07T16:48:56.600594Z"
+    }
+  },
   "tags": {},
   "themes": {},
   "version": 1

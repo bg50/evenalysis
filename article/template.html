@@ -75,7 +75,7 @@ svg.chart .note{fill:#444;font-size:12.5px}
 svg.chart .grid{stroke:#ecece9;stroke-width:1}
 svg.chart .base{stroke:#999;stroke-width:1}
 .scrolly{position:relative;max-width:var(--wide);margin:56px auto 0}
-.scrolly figure{position:sticky;top:44px;padding:14px 0 10px;background:var(--paper);min-height:70vh;display:flex;flex-direction:column;justify-content:center}
+.scrolly figure{position:sticky;top:58px;padding:14px 0 10px;background:var(--paper);min-height:70vh;display:flex;flex-direction:column;justify-content:center}
 .steps{position:relative;z-index:5;pointer-events:none;margin-top:-30vh;padding-bottom:28vh}
 .step{pointer-events:auto;width:330px;max-width:86vw;background:rgba(255,255,255,.96);border:1px solid var(--ink);padding:14px 16px 6px;margin:0 0 78vh 8px;font-size:16.5px;line-height:1.48;box-shadow:4px 4px 0 var(--wash)}
 .step:last-child{margin-bottom:0}
@@ -111,6 +111,8 @@ code{font-family:ui-monospace,Menlo,monospace;font-size:.86em}
   .col>.card{position:static;width:auto;margin:6px 0 10px;display:none}
   .col>.card.show{display:block}
   .step{margin-left:auto;margin-right:auto}
+  .draft{position:static}
+  .scrolly figure{top:6px}
 }
 @media print{.draft{position:static}.scrolly figure{position:static;min-height:0}.steps{margin-top:0;padding-bottom:0}.step{margin:10px 0;width:auto;box-shadow:none}}
 </style>
